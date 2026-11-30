@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-11-29T20:31:33.285245+00:00",
+    "generated": "2026-11-30T08:24:09.613479+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,19 +23,19 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "43"
+      "value": "42"
     }
   ],
   "live_data": {
     "news_articles": [
       {
-        "title": "Conflict in Ethiopia | Global Conflict Tracker",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
-        "domain": "www.cfr.org",
-        "publisher": "Council on Foreign Relations",
-        "publisher_url": "https://www.cfr.org",
+        "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWZjWVFZUHJPb3Rma2xpVk5PUHZnRWs5d3hMRl8wQXNRX2NBOEVRdHlVaEhFTFQxS1pQREF2MG0xY2dXOFcwbTlYa1hjZFVqM1ZRSmJqaEthRk1yb2g3MHA4U0hwMGV4bWprM3d0cVR1ZTZqZEdacVhaS3V0aHo5UzF0SWxsOW1ldnBTck9LcFRDVGhxc055RTVkeklkY2lPYUlKVTVMZ3VTX1BqZGUtM1FR0gG3AUFVX3lxTE1Eekh1YmtKZ0JNSVA5U1VUUDNQR3J4cmw3SDF4Q2dLSEh4akxWTERkQmhxU1ZsRDBlSHpWLXpmUEFWSUwxdDYwbEpnejN4T3BxRkxRaHhsSkNDMW5YSkxLRzhGTnd2VjgzTlYySW5OcnNLWlc3d2xNOUprTnBCSVFJT2puQXlQbkl4b04xUWxTSHNYNHNuU2RJdWdmZlVDaWZ5aXpiLVJncWFvQVJPVVVTX2Y0Q3lFZw?oc=5",
+        "domain": "abcnews.com",
+        "publisher": "ABC News - Breaking News, Latest News and Videos",
+        "publisher_url": "https://abcnews.com",
         "language": "",
-        "seendate": "20261123T234500Z",
+        "seendate": "20261130T063310Z",
         "source": "GoogleNews"
       },
       {
@@ -49,13 +49,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMElsVW1iY2Qwd3Zob0xzSHZqZEk2cWo1aTZuWUs5WjNXb25SOGxQS0c5bE1OOGlxVGMtWW9kcDA0MEotaGFQSmxydkxKRmZscmlkZnNmOXJ4Z285Ni04ZWV6XzVKdmF5eEpqMlhLOVE1dWEtaXh2UUM5MGhHRjM2WWJQNlY?oc=5",
-        "domain": "www.nytimes.com",
-        "publisher": "The New York Times",
-        "publisher_url": "https://www.nytimes.com",
+        "title": "Conflict in Ethiopia | Global Conflict Tracker",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
+        "domain": "www.cfr.org",
+        "publisher": "Council on Foreign Relations",
+        "publisher_url": "https://www.cfr.org",
         "language": "",
-        "seendate": "20261128T205935Z",
+        "seendate": "20261123T234500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxnQXV1NXEtLVQtWTIwOG1ZM0NJT2hQNWl2cUpJVGZxT095ZHhVaVptUGRfOEJjYVRHUWc4NkJVYWhNMmtkc0E4WWxEQjMwLWx0aEpBX1pOUkNRWUVQUXdaOEwwOU5HcUx0dGZPcnM0M3VWOERlYzgxS3dxcUZTZ1JsYmlFNVVndTRZeXNyYkNHZzdkdUlmQzNBVm8xelhfWE1kSzFwNmtkYmcxUldXZGNB0gG3AUFVX3lxTE5fZ25VMnJGWHlJYm05LW43cGhySVZZYWREdWVrMDA4czhyR2tBN2V5Z2d4X3pMbXFuM1E5dDk1OVllaS1xcW5sRmQ3Yi1EcFc0cHQySlNBLV9OSkVwUU9FMi15ajg3aG4wUFdCRnQtcU5mdDVUcWdHbURwU0kwbXpDRzlCbjVzREdOcmRSVHhTTVZtRk5ORFpid1FKRXVPV1Y1Z3FzMVpsQS13MExNYi1yeDVZNGdJbw?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261130T061244Z",
         "source": "GoogleNews"
       },
       {
@@ -65,17 +75,27 @@
         "publisher": "Blizzard News",
         "publisher_url": "https://news.blizzard.com",
         "language": "",
-        "seendate": "20261128T010624Z",
+        "seendate": "20261128T010642Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Myanmar air raids kill at least 70 civilians, including children",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa2djNTYtMXRmUUthbEw3cVBudF9ldTVzVDAwOVE0MDZpRHpfMkRQNWtjTGpVNkg1S0NLZTkybmp4Wk5HY1RsempKSnJMRFhyN2FzQzU3bi1WR2gxX3dFdXMxWk45a19FaHczRVJGUzRlaVItRFRhUnBaTUlVUm14MmlBclM2U3ZjdTJhUWdieDBCaTN3dGYyXzdaTWZRUzJYVk1GeTNsYzTSAa4BQVVfeXFMT0VSZFhtQm0zYmdkQmJJdFBuc0cyQTNwRHJYaGt4VFlvM2FYbXp4WUl2RE1qUHRCZ1VfRllMbFQzZDNmaGlrRnY2ZWxyWU44ZndtTFhSb0tncVoxOVFOUnhuYzBOUGlMM210enZEazNDOFEtQ3BsaTl6eWdoM1ZYcEhTcTY5RXlYY0FHQnZ1RUZiN0w0NGJ2THg0blVraWVXenVYaldHcU1wTTB6MDd3?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
+        "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMElsVW1iY2Qwd3Zob0xzSHZqZEk2cWo1aTZuWUs5WjNXb25SOGxQS0c5bE1OOGlxVGMtWW9kcDA0MEotaGFQSmxydkxKRmZscmlkZnNmOXJ4Z285Ni04ZWV6XzVKdmF5eEpqMlhLOVE1dWEtaXh2UUM5MGhHRjM2WWJQNlY?oc=5",
+        "domain": "www.nytimes.com",
+        "publisher": "The New York Times",
+        "publisher_url": "https://www.nytimes.com",
         "language": "",
-        "seendate": "20261129T173730Z",
+        "seendate": "20261128T050119Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXN5d1YydXFMTXpWR3J6TDVJUmdBbVZ6ZE1KZ0pTY0FGX2huUUxwdVl6d0QzZ2VGUWx3b1BWZTJqZ2pjLTh3ZXQtUy0zdWd5ZkE0REJWbnBra3ZMV0t3UE5qNEZTVUQ3RXhFcU5Xa0prZWlPX1VYWXZRZXFvZ2ZoY3M3azY?oc=5",
+        "domain": "www.cnn.com",
+        "publisher": "CNN",
+        "publisher_url": "https://www.cnn.com",
+        "language": "",
+        "seendate": "20261130T050130Z",
         "source": "GoogleNews"
       },
       {
@@ -89,33 +109,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Yemeni military claims 723 strikes on Houthis; says militia killed 3 civilians",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHI2V25TaC11WnFfZW5IZF9lekFhX2VyODE1TDlZdkw3V3I5M3pXUVRuUWo5WEx3UTZpcUJuV0xMZHVTNDdPM2dKQlBCM25kS3piMFVNS21RQm5wcUdqMDllZ3AyMVFocEVtakJJb1NBUU42RXVsUGkzYzNrYV9GOC0wSkduajl2RUVkSUd2SmJrVmVyRzEwQzdlbzg2RWRYMFd0WFhNQm5naUhvZXNWU2l3S2tvY1F0NWRsMzVjbw?oc=5",
-        "domain": "www.arabnews.com",
-        "publisher": "Arab News",
-        "publisher_url": "https://www.arabnews.com",
-        "language": "",
-        "seendate": "20261129T161143Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Humanity and agency in the world’s conflict zones",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGE4aThXeTZpU3pKYk5pTU95ZDF0OTlPQzJRcWhHUFdRN21HM1ZMa1pUM2hqY3pQaDJnYjhVOEh4NmUzdzFfbU9wRjRjVUlydXRBZW1RUTYxMmdTXzNmZEhPbjNGTkxGRFlocHphcHVUa3FiYXpUYkpIa3BtMHZCLVh6THN6UkdTeXNjMFZlMFBMLWs?oc=5",
-        "domain": "www.csmonitor.com",
-        "publisher": "The Christian Science Monitor",
-        "publisher_url": "https://www.csmonitor.com",
-        "language": "",
-        "seendate": "20261127T050000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3dSWkFsd29lZlptc2JNTGg4VGpDZzR3dlZ2Z2NzWWtTbUpfQUtWWTZ4aS12WFFMWEtxME1mQUFCN0QyN1lKaER1WUMwMFByRU9hcGxLSFNVR0NHRGdDY29pYWhlOUJ4OXVaMFV0UllpM3p4cXp1dHJoREs5azFWRUdSbXRoTTJCbEpQY0NMNk9uRXBSd1Z4T2JQRHI1TmpDUV9sR1ZBc0tlUWdPcFR5alhQbWgwTXlpVnhzS1BfR2prZ9IBwgFBVV95cUxQa09ZcUtJOFhHTENIRG83bEZRZkFSSDVRbXNVS214TzVKMHB5SXo0RVRjSndIZ2MtaEk2ZEpCeURleXNIV1ctOHE0cDJOWFBYcDlrZWExR1FROWhSb3dYdnRpTl9zSVlBZS0yWkZ2SVEwTGtldXV5ZVp1SVUtQVhXdFZvamtzU2dmVHNFa0VWbE94b2ZhOTRiMjVVR3FGZDZWVy1iemhOWmgxUDJycVUxUTFZM0Z2NEw3YWJJNjVaQzYxdw?oc=5",
+        "title": "Saudi coalition and Houthis trade strikes as conflict flares",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzlyVTYwUHV5bm1wby1GUUpjMHhMendtclRtdktCbm5LcEZ5Z2h1Q3ZlSUhoTG1ZemJWR25YSUZIc0VmcVE4RHpKcnpHM1RKQlhiRXNXcmc3RkVsbDRXR0VhZExBdXVqLWFDbmRRLWxPQUtTNHJnQkhjdUVaemh5X21rYmZMUDdVRGRWazFPaW5zYmpaSmpDczgyTXhXaWpqM3drak56ZTk4dUZzeWVqdG9xMEU1bVczdWhtQkUySm5kQmJI0gHEAUFVX3lxTE0zMTNrOXVwRzlBMDVaMVoxUzJ0RkREaFJDbkZTd3pOcHE5Q0E2Y1N2TGtLYXBERjBTOGk1aWR1c1JjalU2eVJyMVNJOEhrRC03anMtaXZnWF9SU1l3bmN0QjB5WURRN3l1ekVOMjRtR3p1b2Via0E2WDBWZmRNRDJiN1dIOGp3ajdUSEszNXdlRjlzMjNYSDRtYWsxTjAxV0E3aTltd0xrYmRpQ3FmUFA1enJPaXRBSndKYU9aZFNiZE1odGs?oc=5",
         "domain": "www.scmp.com",
         "publisher": "South China Morning Post",
         "publisher_url": "https://www.scmp.com",
         "language": "",
-        "seendate": "20261129T150603Z",
+        "seendate": "20261129T210843Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Extreme Weather, AI Threats and Conflict Put Workforce Safety at Risk in 2027, Reveals New Analysis",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWw4NGxyUEhyY1VrdDJwN2lKcTRzaDNUeFdkRnYtMVRCUkJ5cktMb2dIN2p5bnRPRHItam5NY0lFdlRGQVdldEVvdXp0NmNHZ1U0dm52LXVhMFZmNlF2UjJ5Zlh6bzhnNGhkelJFdVhQTk9QN0hvNlcwUEFhWHZEWXY5OXg5SlAzdm9ZanBjYUxNeVdrWXg5YkpoVWVaVnE3YlluT3V4X2pMYlJTQVNCekNhZXlqdzZQVzB6VGRGT0NqQ3FaYWpyaXZfRHc3bkk2aGo3VUt3?oc=5",
+        "domain": "www.fairplaytalks.com",
+        "publisher": "Fair Play Talks",
+        "publisher_url": "https://www.fairplaytalks.com",
+        "language": "",
+        "seendate": "20261130T001647Z",
         "source": "GoogleNews"
       },
       {
@@ -129,73 +139,53 @@
         "source": "GoogleNews"
       },
       {
-        "title": "President Donald Trump calls for end of Russia-Ukraine war as conflict continues",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMWhLNVFMa3gtd0VhcTJkVlNRNVJxdmE2amlmSWV3Z21LQlR6aEh0dDN0QVZ5RzhFYmE1VGd3ODZzZGtVNTBtMEpzQndzZWdVdTJwbU9FN2NkOFExNjI3MUg2eHBnd3BhcUxrckRueEhQcFJCakJBY1BYWkU3SE5GMG5pOXg3VXE1ZVdxQXNzaTZJYV9pMll5S2lfV25aQ1pRTGc5RHZhOW9LeUVvektTV0psRlF0WVZKeVVNSENyRmdmRy1LbEZvcWJNdTFSVWc?oc=5",
-        "domain": "www.whio.com",
-        "publisher": "WHIO TV",
-        "publisher_url": "https://www.whio.com",
+        "title": "Iran's winter of discontent: blackouts, soaring prices and fears of renewed unrest",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BSDgtN25MeHE1MW8tMmJVVlBWUkM4WXlPbDBrX3JicjZjTHpSX1VfeWNodkZGWXY2UVhZM0pqeGwwOExCczZ1RFRndGp4bzR4MWdaamxB?oc=5",
+        "domain": "www.ynetnews.com",
+        "publisher": "Ynetnews",
+        "publisher_url": "https://www.ynetnews.com",
         "language": "",
-        "seendate": "20261129T145630Z",
+        "seendate": "20261130T065034Z",
         "source": "GoogleNews"
       },
       {
-        "title": "OSMRE Submits 30 CFR 705 Conflict Rules to OMB",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3ZfNHVMMTh3SlAwbzdqek9OMmdYR1JBM0NMY05NWWRRQTFfTjNmLWFwVmk2U0JwaGItQ2hnZkVIcU9OaVdWV3lraXd5NGJtWlM2d244eTVaT29aR19HSTFkeGhMU0laS3d3UkNSRWNmY0Z4VjZPc0xjclVlQ0hJSVMxUVRQZFZGc2c4M2NaandPMThZUEdGUG13bGwtd0I4cGtJM095VFNUcUY4bVE?oc=5",
-        "domain": "casrai.org",
-        "publisher": "CASRAI",
-        "publisher_url": "https://casrai.org",
+        "title": "Fuel and Munitions: How South Japan and South Korea Could Sustain US Forces in a Taiwan Conflict",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVJrY2h0THlrQWM4b29OSy1fVHljaUNCX0trRjdNdXdrWDVQXzZjWThLekFxdWVtSHA2a3BKWGp6UmFwdDZIcFZLOEZOVmljNmZyeTB0WlhFcDFsM2J0bHJTVExwWV9XaGRTT09GcE1EejJlbUFzeXljQUp4REFrc0dRTmlGZk1xT19GOU9QZURZUTNKTU5mcW9IWElXNGNlQmIwTi1Ya3dnTVNsbGFMeXdxRDhlYzQzVzhMQ3ZiSjZNVS1uTGhPdkVBdU9zdDA?oc=5",
+        "domain": "moderndiplomacy.eu",
+        "publisher": "Modern Diplomacy",
+        "publisher_url": "https://moderndiplomacy.eu",
         "language": "",
-        "seendate": "20261129T104301Z",
+        "seendate": "20261130T030028Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Two Killed in Bangladesh Clashes as Political Tension Escalates",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWxhdXVBckQ3Z2p5dWVpam8ybUVaSHFXZHg5LVZVNGJRZ3RUOXF5bE5NUUx4WUFkNjh5X1p4MGp3Zzg2a2xKMHZ6a3dBejIwX2h6NFNSdkxBd3oxWjFaNWVicW9HbDFoV2NaclBHSmJKMEJ2UjN6MVZDbWl3THNLVzF4Y2xRMmc4UV81TDFuQUh3azVDZ2ttMWczRWk2ZU9yZHE1eGtNSFpDSmFWVjRSUFVaU24?oc=5",
-        "domain": "www.bloomberg.com",
-        "publisher": "Bloomberg",
-        "publisher_url": "https://www.bloomberg.com",
+        "title": "Egypt, Libya condemn Houthi militia attacks on Saudi Arabia amid regional tensions",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJeDdmRzF5YldMMlkyZzdBMXd6Ql9Bd3ZoQk5WS1MyTlZJNUNJOTJhZE1jdlVBSkRuZGNVOHBSakx2WnZwejUyNVh0TTdsd1BTNjRj?oc=5",
+        "domain": "sana.sy",
+        "publisher": "سانا",
+        "publisher_url": "https://sana.sy",
         "language": "",
-        "seendate": "20261129T191347Z",
+        "seendate": "20261130T080650Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Myanmar Conflict",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmNabHpxMjhkVTAtRWgtTG91VUJZY0tYRmNvZEFXQVRqbVpOaHM1YzlxcmNkYzkxUjdzNlpHWnp5aFMybnd3T3NkdVFUcTBmWWhncElPbEc1aEpwUjZlSHdQQk5uOVk0bnpTZTdENVF3SnVUUkJ6c1RWQmtmSzB6QmR6ZXRfUkprbXVzdG1DYVZLVEptOE5DdlgxUXd5VlY1WkxCWA?oc=5",
-        "domain": "www.wvnews.com",
-        "publisher": "WV News",
-        "publisher_url": "https://www.wvnews.com",
+        "title": "DW News. . Two people have died and dozens have been injured after members of the Bangladesh's banned political party, the Awami League, held protests in support of ousted Prime Minister Sheikh Hasina. Police report the two people were killed in clashe",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOazVVeTZMNzNKVTl5RDZ3TGtDR0dXNDVkODl0M0hVTlE1RXZGaEpUSUdMb1pGQ2VYU0NyaUkzM1djc2p3c0M2SFBFNG9ab2xNaDJEbkl6dXg3ODEwekJkaklVMjZVdldFSjJtV3MzTzZlVHgyckdGaUpRUF8ySklPZjRzdWNkT1VzZWF6RDQwUlFlYUpLTEhCSzg4a255djZ6WC05c2U2TGpGLTdOLUdjR284MTNIeVNORy1XWXhralRNc29EbmRlVjhTZkpnYjFSSlhxM2dIWnlKakl3ejVuaTl3?oc=5",
+        "domain": "www.facebook.com",
+        "publisher": "Facebook",
+        "publisher_url": "https://www.facebook.com",
         "language": "",
-        "seendate": "20261129T071402Z",
+        "seendate": "20261130T050020Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Pakistan deploys troops to Saudi Arabia amid escalating Houthi militia attacks",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9icGZ6VG5wZ0V3cGE1SWs5MGYwTnlkSnJiZ0dyRmxHRHY5NmJjRHlvNnlBQnJ0RWFyVS1qdU03X2MtQWpqOWRhdkF5NEJyV3VQU3hoakw2Mlg?oc=5",
-        "domain": "www.trtworld.com",
-        "publisher": "TRT World",
-        "publisher_url": "https://www.trtworld.com",
-        "language": "",
-        "seendate": "20261129T112409Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Retiring Kansas water engineer anticipates more legal conflict as resource scarcity grows",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUXlkS2praTJnTFRlNWlOWFR3dGpCWWxROElaV1BZZU4yeWM5STY4b2IwWEpabXJFQkdKY0NrWFBzbFpaVERJaHdrclFIdzRFbkxqalVnd0pBTzNlTXpXdzV0V2dCaXB4b2U3QldraXA?oc=5",
-        "domain": "hayspost.com",
-        "publisher": "Hays Post",
-        "publisher_url": "https://hayspost.com",
-        "language": "",
-        "seendate": "20261129T113812Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Israeli settlers assault Spanish journalist as troops stand by",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYWx0UnV0OS1PTDZIV0MzV19zOEhJckdTNjFjcnpzWUVnVGp2d1ppR3pnSG1XNmZWMWhBMTIxWXc4b21TZTgzbjlDSkY0YlNxUUZDVmxjb2YwelZ0TmxaN1Y4cGNLUmFfelNvRVgyWFJ0LUJ3Q29lQkxwcF9xbTFCcVZ6STVDN0lld2p3bjF6Z0ZHS1NRM1hpVHZ4T0w1bDh3Y0tEanVjZ9IBrAFBVV95cUxNemlULV9SNEhROGNIRkRoa1gzS1U0T0VmOU5HN3pKbW9HQ3ExbDF6MjVqb2RzLUk3TWtGMTJCaVlEaE5mUF9Hdy13VktHYVhMeHR6U1NKNTBoZXBwT3hPOVB5NVA3dlhpUkQ5S0c0WlN1d1VEV1UwWHRjekZYMFh1TkxKa0xCQlptM1Q0bVViVlJKTGNzSk9BdmVUcUoyQVN2UElISHZpVTZTZGlC?oc=5",
+        "title": "Myanmar air raids kill at least 70 civilians, including children",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa2djNTYtMXRmUUthbEw3cVBudF9ldTVzVDAwOVE0MDZpRHpfMkRQNWtjTGpVNkg1S0NLZTkybmp4Wk5HY1RsempKSnJMRFhyN2FzQzU3bi1WR2gxX3dFdXMxWk45a19FaHczRVJGUzRlaVItRFRhUnBaTUlVUm14MmlBclM2U3ZjdTJhUWdieDBCaTN3dGYyXzdaTWZRUzJYVk1GeTNsYzTSAa4BQVVfeXFMT0VSZFhtQm0zYmdkQmJJdFBuc0cyQTNwRHJYaGt4VFlvM2FYbXp4WUl2RE1qUHRCZ1VfRllMbFQzZDNmaGlrRnY2ZWxyWU44ZndtTFhSb0tncVoxOVFOUnhuYzBOUGlMM210enZEazNDOFEtQ3BsaTl6eWdoM1ZYcEhTcTY5RXlYY0FHQnZ1RUZiN0w0NGJ2THg0blVraWVXenVYaldHcU1wTTB6MDd3?oc=5",
         "domain": "www.aljazeera.com",
         "publisher": "Al Jazeera",
         "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261129T160435Z",
+        "seendate": "20261129T173848Z",
         "source": "GoogleNews"
       },
       {
@@ -209,6 +199,76 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Israel approves pilot entry of foreign forces into Gaza to disarm Hamas",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNGNOLWx2LUlQR2NrdUI3Nl9xRjAyUUJJSy1vUVAxZmszd2hXQktOYmFHRnpsc01wX2liQkRPcFFSUEplSXk0c2RFVTJBZnR5UkRiSXJFQTJOeGF3LUllWkpRaVdFem1WdDdydE9NWmp5R0RraDNWei02ek1Zc2ZXbXVkNHNiaWhuSzdrQ1NhekQyN2owWi1FN19kdWtUQ0d5ZVE4Q3EtYWJUR1IyZjdDbEhDYWbSAboBQVVfeXFMUDN6WVZCcHBGeldxMUtJalN3N09iMlFZcUlfQ0RsVDhWa3NiVUktdWQ2WGlJUGtYTU5PbHNfWUEyOTBiSGR0c01XdnI4UlFXR242djJiRWxHOEdwTjBVdEJSbUd1V1JCU2t4SmwyckVBb3pVWGtXSHhUWkJWNUN6dkhuaWl1M2UwRXhyQ3BpM0xGeFV3QkRKT1dEUXVZQ28taG1KcG80YlVRZURhcEZDdi1XdVhaNjlKdXhn?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261130T054934Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Oil heads for first monthly loss in five on Middle East exports",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
+        "domain": "www.reuters.com",
+        "publisher": "Reuters",
+        "publisher_url": "https://www.reuters.com",
+        "language": "",
+        "seendate": "20261130T014300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Drug Shortages in Conflict Affected Libya Expose Critical Global Monitoring Gaps",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQVV5UkRtVXBqNHZsaEFNNWJUUi1xTW9ZMTRTb0RCZUdKTG5XS3JvUmlCeVJHQzJvUnhSU1pLZ3Z6cHFCd1VtYVNRc211bG1Db05yNnloaGM2ZzdLcXVEMHpmUUVodVJxZWtYU3JBSFBYRTRYdl9qcThlbDljWm9zOVZhVXNjX2t3VGlNRzNrTDRxcGdNa0l1WVp3ajAxNVpKLWRxSVF2TGk?oc=5",
+        "domain": "bioengineer.org",
+        "publisher": "Bioengineer.org",
+        "publisher_url": "https://bioengineer.org",
+        "language": "",
+        "seendate": "20261129T214858Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3dSWkFsd29lZlptc2JNTGg4VGpDZzR3dlZ2Z2NzWWtTbUpfQUtWWTZ4aS12WFFMWEtxME1mQUFCN0QyN1lKaER1WUMwMFByRU9hcGxLSFNVR0NHRGdDY29pYWhlOUJ4OXVaMFV0UllpM3p4cXp1dHJoREs5azFWRUdSbXRoTTJCbEpQY0NMNk9uRXBSd1Z4T2JQRHI1TmpDUV9sR1ZBc0tlUWdPcFR5alhQbWgwTXlpVnhzS1BfR2prZ9IBwgFBVV95cUxQa09ZcUtJOFhHTENIRG83bEZRZkFSSDVRbXNVS214TzVKMHB5SXo0RVRjSndIZ2MtaEk2ZEpCeURleXNIV1ctOHE0cDJOWFBYcDlrZWExR1FROWhSb3dYdnRpTl9zSVlBZS0yWkZ2SVEwTGtldXV5ZVp1SVUtQVhXdFZvamtzU2dmVHNFa0VWbE94b2ZhOTRiMjVVR3FGZDZWVy1iemhOWmgxUDJycVUxUTFZM0Z2NEw3YWJJNjVaQzYxdw?oc=5",
+        "domain": "www.scmp.com",
+        "publisher": "South China Morning Post",
+        "publisher_url": "https://www.scmp.com",
+        "language": "",
+        "seendate": "20261129T150603Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Yemeni military claims 723 strikes on Houthis; says militia killed 3 civilians",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHI2V25TaC11WnFfZW5IZF9lekFhX2VyODE1TDlZdkw3V3I5M3pXUVRuUWo5WEx3UTZpcUJuV0xMZHVTNDdPM2dKQlBCM25kS3piMFVNS21RQm5wcUdqMDllZ3AyMVFocEVtakJJb1NBUU42RXVsUGkzYzNrYV9GOC0wSkduajl2RUVkSUd2SmJrVmVyRzEwQzdlbzg2RWRYMFd0WFhNQm5naUhvZXNWU2l3S2tvY1F0NWRsMzVjbw?oc=5",
+        "domain": "www.arabnews.com",
+        "publisher": "Arab News",
+        "publisher_url": "https://www.arabnews.com",
+        "language": "",
+        "seendate": "20261129T161143Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Israeli settlers assault Spanish journalist as troops stand by",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYWx0UnV0OS1PTDZIV0MzV19zOEhJckdTNjFjcnpzWUVnVGp2d1ppR3pnSG1XNmZWMWhBMTIxWXc4b21TZTgzbjlDSkY0YlNxUUZDVmxjb2YwelZ0TmxaN1Y4cGNLUmFfelNvRVgyWFJ0LUJ3Q29lQkxwcF9xbTFCcVZ6STVDN0lld2p3bjF6Z0ZHS1NRM1hpVHZ4T0w1bDh3Y0tEanVjZ9IBrAFBVV95cUxNemlULV9SNEhROGNIRkRoa1gzS1U0T0VmOU5HN3pKbW9HQ3ExbDF6MjVqb2RzLUk3TWtGMTJCaVlEaE5mUF9Hdy13VktHYVhMeHR6U1NKNTBoZXBwT3hPOVB5NVA3dlhpUkQ5S0c0WlN1d1VEV1UwWHRjekZYMFh1TkxKa0xCQlptM1Q0bVViVlJKTGNzSk9BdmVUcUoyQVN2UElISHZpVTZTZGlC?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261129T160435Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "President Donald Trump calls for end of Russia-Ukraine war as conflict continues",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMWhLNVFMa3gtd0VhcTJkVlNRNVJxdmE2amlmSWV3Z21LQlR6aEh0dDN0QVZ5RzhFYmE1VGd3ODZzZGtVNTBtMEpzQndzZWdVdTJwbU9FN2NkOFExNjI3MUg2eHBnd3BhcUxrckRueEhQcFJCakJBY1BYWkU3SE5GMG5pOXg3VXE1ZVdxQXNzaTZJYV9pMll5S2lfV25aQ1pRTGc5RHZhOW9LeUVvektTV0psRlF0WVZKeVVNSENyRmdmRy1LbEZvcWJNdTFSVWc?oc=5",
+        "domain": "www.whio.com",
+        "publisher": "WHIO TV",
+        "publisher_url": "https://www.whio.com",
+        "language": "",
+        "seendate": "20261129T145630Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Famine expect to rise due to global conflict, El Nino, warns UN",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeWZmSFR2U1RwbkN6Z2dtRm1sWnJZdVBya1hHTk9MdXI0LUotYVZaLXNjRzNwY0FmeGJEMmtCMkVja3k1VVlqbzRoM0dhYnJIeUFUbWJ6V2tPTm5OTFkzZDVRN3pGZ3hfNHVfdUFzY3lKcXg4UUo5cGxUT1ZqV0dFSmd2OHAxcWFRUUpPY0ppLUFVSDlBQzlKT214NmFibmNKV1BTTHhB0gGrAUFVX3lxTFBieV9WWnVUUFB4M29oWXhOUmhrVEpFV3M2eDZwX3dYQlNSSU54bUtyVkl6U0FLVl9VQXNtZGhha2ltWVhFQ24yWG1JRHdRR2Z2a2h4NUZyeVdOLWNMWGdFQ3RJNVVqeUZtVEthQnk4dVJ5TW9YelFUelRnT29KZ0VudGduYmRyUzJsOVJCWEdrYlZBd0JMYjg2RmdEQmc0MVhXb2MwaXVnaW1QMA?oc=5",
         "domain": "www.aljazeera.com",
@@ -219,43 +279,93 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Mozambique: Govt to involve women conflict victims in peace, growth decisions",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWUpYc1pZYW5CVzdCVUFndFlpMDhLeVZpUkM4TVFkT3JoNHhrdlRIU20tY29iRzEyM3lDalB0VEgzd1I3anN2QndsSE5tZzB2WHJON3RpbXdiRDM0MVlDR3p3b1psS1pCSldNanZaTWFwY0dCVC1EbGgwN21xMWNUUEpLRWxfTDBRTW1PWEZmMHdNSVpGaXJROW1ueDRGR2szWFUtUg?oc=5",
-        "domain": "macaubusiness.com",
-        "publisher": "Macau Business",
-        "publisher_url": "https://macaubusiness.com",
+        "title": "Israel to seek death penalty for Palestinian in first case under new law",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlNBemZjemszenJFT0pNNDdoakNKY1k5MkpDMExRQmNKb1RGWE5ZM1FHekwtWHpiaXVKZFIyWl8tMkFURGhTWnNRVV9iam9FanpFUXVzQmNDMWoyeG1raFhONTlhSC16TDdjSmMtZ1JuRkJEQzhFTUxlMjFkUjBNbjRpbDRRUjFCNWwtRER6cENuYTc2eTJMX0lQZDJ4VUxLSm9EYm44MG1la1RfWUMxaHZGZl_SAboBQVVfeXFMTTVHQkZneEx5YzN4OGVlWHlyZ185T3pzTnZoc1NzVm9iUERTVkhYWENiZFgtYUtLX1dlc28zUE1qOFpvNHY0WHZvNjJMZ3J3b1FDc19sbzZmc2d0Z1FleXlKRnQ4LXlaOVZPT3dxNmlOZnNIcFhIREFqaV9tVkx0blJMcTk5SS1fem5uaE5weGx0UlNBWFVhcDVheDhudjc0UnpWRTVqWTluVFFVeFNOQjZiOUZHRmROUFhB?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261129T181130Z",
+        "seendate": "20261130T020751Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Italy's Meloni warns Ukraine against widening conflict with Russia",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44d1JXTC1KeF9td2pBMF9kYzhhRUs1XzBNVThGMDlZQ1FJUVlUVGVCNTY0VXV4cVpfNl85NFlXVXJFU2NsRHgwSHF0blU5eGw1MVMzN253?oc=5",
-        "domain": "www.foxnews.com",
-        "publisher": "Fox News",
-        "publisher_url": "https://www.foxnews.com",
+        "title": "New anti-Hamas militia apparently established in central Gaza",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbUpQNXdXaFh5cDBldWdSbFVWR1pwYUlIZnZsczRBZFpFTHRsWTVOM0c1SFhqVTctYVVnOU1ObTNiOEVSMVQtd3F1U29ldVVYM2VGRC1GcVFhVXdMVVM0OG9mSnFoaFV0Y2lHcDEteDJNdDc0RHZDODBKdFpYTlIxMFk3LUMwTkVDdzBPejlUOVg4MTNYeFVhcGJzMGNyRjgtbHRUd3Q1R3ZDc2c?oc=5",
+        "domain": "www.timesofisrael.com",
+        "publisher": "The Times of Israel",
+        "publisher_url": "https://www.timesofisrael.com",
         "language": "",
-        "seendate": "20261129T191455Z",
+        "seendate": "20261130T054109Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Pakistan deploys troops to Saudi Arabia amid escalating conflict with the Houthis",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFJaTTFrUmp1MmRDV2hGRnB3U0VaSUhDbUgwZmRRTlY4dy02MUM0UjNPYTRlbnZCT2k3MUk2aHZDeWlockNVQ0dObnV1UXJzdVFtY21iS19OV1VpcTJiZV8tZ05abTVTTExqQ0JnRGp5VjdYLWg1Q0p1NTFaYVk3dGNURFAxaVVoYy1pb1VldEZRRXoweXBKVHNZdWhmUkhVUVpmUVlDTdIBpgFBVV95cUxQeFlXMG5VUHJaM1JlTUJHUldRVnhKUWEycTZieXFCalZCZmxxYWNnZHg3dFgycmR4UFF1S1p1OUYwUlVWSklYWG5xQTlhMThaZ09RZjE3ZWxsMGdTb29GNVFNQnQ0S3B4U2JlQkpHY0JqY0hNYVBHR3VSQkFQVFU3bHd6bFdJbDMxTUt1a3ltNHhqVHl4a1dOV0tQdWJLZUlneW1VdHh3?oc=5",
-        "domain": "unn.ua",
-        "publisher": "Українські Національні Новини (УНН)",
-        "publisher_url": "https://unn.ua",
+        "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSG14Qko1WnVJMFZpazN2T3lPX0tqQVk3Snk2NG1tclp1bzB0Q01XazFtbmtPeS1FbmJkdnByV296a09VWE92WFRXZzR1SHFyNzlEOWE1QjRMNV9hS1FMRE5rYUtTMjg3RWhGZ1QzUUJIeExXSEo1NmU5TlRCa1FTMGNPZEJzLW9pUEg3TGZTTDJyME5ZZnQyUVVWSVFVYWpDWk9FNXpJbC1nUHNwUG55d1M4a2tKSldaMHoyRWhRMVlPYzdNcU9TSS1mMVdEMUE4cEx2U3AybGxTQ2k1QUxWYm5xSkZkcUNaa3VqQ3BCRUNjcTB4b2VTeXc2M2hTWXVP?oc=5",
+        "domain": "www.heraldbulletin.com",
+        "publisher": "Herald Bulletin",
+        "publisher_url": "https://www.heraldbulletin.com",
         "language": "",
-        "seendate": "20261129T172805Z",
+        "seendate": "20261130T054028Z",
         "source": "GoogleNews"
       },
       {
-        "title": "'They Hanged A Freedom Fighter': Sheikh Hasina Slams Bangladesh Unrest",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRHRZZXZ3SF9ZVTFyOUgtY2l4bnA5eW42dVQ5RmlBSWtwa2l1YUpLaC15SURQU1Jkc0dVTTAzMm9RNmFxSmNZeEFYZE5BdXhrU0dpMDl0dFQ2NXJaN1lRNzFuN2phYWp2NW1kanh1dGZFWkxlcVJCYVFOaHBHRFA2emxxWW83MDhWTHhTTnBqODJsc1JZRXBMN0RYSEUySWsxc1pGd0lCZmlzaFhRcDc00gG3AUFVX3lxTE9pck81ZUlPV2NvOHRCOXhWVnFEQmJEMHNJMkMwcDJPUEhoYW9KTlRlSmZyT1pGX0FWbGhPQWdKZkhOa0lSeHdoVUlDbEpNRVZ6S2dkNTJrZkRZZWlnZHRMSW5KenowQm4tbUpDLWR1UUpXejNHTWU5WTE2bTBjMGlFOFNoQy00d0o3dmJ6MVdaWUtyRDdGeGh4Z080TjNoNi1LMEIzVXM4Tkt4bUMxaURMc1Zmb0JTcw?oc=5",
-        "domain": "www.ndtv.com",
-        "publisher": "NDTV",
-        "publisher_url": "https://www.ndtv.com",
+        "title": "Codan shares surge 11% as conflict-zone demand drives second profit upgrade",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMTZudW9hTUQ4V3l6NWNuWW5BekJnRFItMmRYY1dNWnVFWXdxZXc2ZEFDeVg4dmJ1Z0NsMjBRVW9aYWdXMUxoRUtzakItUVFtN2NtLWgxb2pKdU5TUUN1NkRaOUNmcmlZd2x5ZnZSZTJvVGZISUUxcVFaclJOSUtnTFlmNk8xZw?oc=5",
+        "domain": "au.finance.yahoo.com",
+        "publisher": "Yahoo Finance Australia",
+        "publisher_url": "https://au.finance.yahoo.com",
         "language": "",
-        "seendate": "20261129T160454Z",
+        "seendate": "20261129T235500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Airstrikes in Myanmar kill more than 70 people, opposition groups say",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTdpaXBOOWFFSEdSdlNSNTRWWUtTRGxUelJvekFTZ3preEhfWWxFNHpTUUs1QlJEYWd4c0EwSFJBd1NrYnFIWGx1dktEUnRxU0txejNPbzdjUy1LSmZNZi1kYkpqNUI4dmQzQlF5MVRKQkxBRjc1Z1QtUm9ucUhpV1FoOEtGZS1aRFlwMmZiX0xxMldaT3Z5aHJWRE9GWmVqclY3QTdENExwNV8ta0tzWU0tdWphOUtzdXo3Q0ZPcDlNb3dTMGc?oc=5",
+        "domain": "www.audacy.com",
+        "publisher": "Audacy",
+        "publisher_url": "https://www.audacy.com",
+        "language": "",
+        "seendate": "20261129T155700Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "F1 Proves Doubters Wrong as Qatar GP Concludes Safely Amid Middle East Conflict",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTU10SlBncTg1NDVTeDE4cDl0VGMyOUg1VE03VVIzakU0V0FwYmZUZFRVSkZvTkM1eGV2eVFJS3pjcEJHU3hNanZEOUZvLWFYNzRqZ2wzSlE1SEdldnEzVTBKZEFTT2hvYXNOT25Lc2Z1Si16NldTS0VESWRLSGtrVHRkUjE4eEVIS1E?oc=5",
+        "domain": "sports.yahoo.com",
+        "publisher": "Yahoo Sports",
+        "publisher_url": "https://sports.yahoo.com",
+        "language": "",
+        "seendate": "20261129T195505Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Algeria Wants to Replace MINURSO After Half a Century of Fueling the Sahara Conflict",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbjhseHlTS1UyN3hBbXdzUVhqc09HcjJqbFREMmZQVHV4WlRFdXJpeVhGOTdzNmYwLUtLS0hXYnJNMzkzcEwyQ21zekdXM1M5TngxWndhNVNTQV9mb3c0aGhNckFIcTd2dFZMOUJSNmhGLU52OU9iX2hCdVFqd3hIU2lHR3BYbEVCUE1FRXlabzBRVmlwdTA0YUthRU0xU0w5LURuS0hsTERNckpvWHFxMVBTeUd4RmtidnUtRDJaZ05ETFduZWlQaTJHYnlGQzNXMXVBTlE0Wm5rY04zZnl3U1NjWS1OMjc5UGI4c1Vya3Q?oc=5",
+        "domain": "www.atalayar.com",
+        "publisher": "Atalayar",
+        "publisher_url": "https://www.atalayar.com",
+        "language": "",
+        "seendate": "20261130T073000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Russia Imports $120M in Chinese Goods Tied to Decoys to Waste Ukrainian Munitions",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa1VSdlVKQ2RfOVR3ZDNMb3o5YU9Rak9jQkhpSjRTX2RpTmN1Rk1lQnlEODh4WmR2amZUQVc0NTR0d2RaWGttdFVoSFFVZ1g4X1IySHRZZnJYSlM4VG5mTnRLc0g1dWVGVG90eUlFeW5mUG9kTC1EZzY4WmNOUm9SV28yeGVtdEV0MUF2VWd0OXR5TldnZzhNS3dJMUEtZktGWVJwWQ?oc=5",
+        "domain": "www.sofx.com",
+        "publisher": "The SOFX Report",
+        "publisher_url": "https://www.sofx.com",
+        "language": "",
+        "seendate": "20261130T051855Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia",
+        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcFQta2FBZ25GbEF4ZUl1Y3BnRWJkT2M1Y2ZkZ3hLbXFUZkVVWnZRRTlhbkFXSHI0QjZOLWdMWVdzU2dvMS1GdjVxUFVmZ0gzY3N6ZHBabS0yNjZVS3R3aHFXMklLalVmcnVwRi1pYjFqT1c4TDRjWndHVFhuRzExMXVFYkZQamR2V3RuTWJFcDV2bUhLVGRWZEFZUWF5ZU5EWmNCdzlFYWhMM1pVSEFIeWVjZmhTNmRjSTJTOFpJVzUyamhaYlBPNVVoMmNxYUpINnhrYWV1UHVnWk1hTXZQRklIUVV5TUN1Y3B5UEVMNA?oc=5",
+        "domain": "www.eagletribune.com",
+        "publisher": "Eagle-Tribune",
+        "publisher_url": "https://www.eagletribune.com",
+        "language": "",
+        "seendate": "20261130T054028Z",
         "source": "GoogleNews"
       },
       {
@@ -269,23 +379,63 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Myanmar Conflict",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1ZMY3J3RnRldHZCM19PaEE2SHE4bEpBQ2VhbkpEb0ZCczUxY0VJeGJNTEkxVU10ZUoydGdFNkF2QV9wNmdmRmJ3eENPWWIxTFFnb1FIbzdaLTNPVTJaclZYN3lNOGo3RUl4QU9qQkpObXhWb0RzYnp0Zi1zZXNVMzh3SEY0VWFwcmo0cGtBZXJvUndpZHdFRVlxdElyVXJtZ3FxNA?oc=5",
-        "domain": "www.wvnews.com",
-        "publisher": "WV News",
-        "publisher_url": "https://www.wvnews.com",
+        "title": "Two Killed in Bangladesh Clashes as Political Tension Escalates",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWxhdXVBckQ3Z2p5dWVpam8ybUVaSHFXZHg5LVZVNGJRZ3RUOXF5bE5NUUx4WUFkNjh5X1p4MGp3Zzg2a2xKMHZ6a3dBejIwX2h6NFNSdkxBd3oxWjFaNWVicW9HbDFoV2NaclBHSmJKMEJ2UjN6MVZDbWl3THNLVzF4Y2xRMmc4UV81TDFuQUh3azVDZ2ttMWczRWk2ZU9yZHE1eGtNSFpDSmFWVjRSUFVaU24?oc=5",
+        "domain": "www.bloomberg.com",
+        "publisher": "Bloomberg.com",
+        "publisher_url": "https://www.bloomberg.com",
         "language": "",
-        "seendate": "20261129T071336Z",
+        "seendate": "20261129T191347Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Coalition says it hit 19 Houthi targets in Yemen after militia attempted attacks on civilians",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbWNDUlNiSVc1ZHE5WHNOcUdEU2dFb3locGswZkgzQVR2RnJHNVM2MEVQdG9RTzhJWlJoRmloOXRJTWJvWVR0OWdQQ0x1MUdyWUFNYXlHMUpST1JZSWsxcTJTX3JJaENCSURGcW9VQ0lWNUpjVEN3bXdSZzhrTDFyZzVZMHFXd1JZSW96ZVRydUhLRXZ2dWstcmotcnVtM0tUVmZLZjg5UWJYeFNic1lnQkpPbHpHWlUzOEswMU4tUHdzWlV4OVRTZXVlOUU3T0FQcDc4?oc=5",
-        "domain": "www.arabnews.pk",
-        "publisher": "Arab News PK",
-        "publisher_url": "https://www.arabnews.pk",
+        "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdDltaEc2aGhCd0RBOHdKeUJZQjJNdWRPRENVdy1DUDg2bk9VMkRlRHc5VnRVNTY1a0tvU3dwSDIwODR5YlBJX1dtTjRySW45b2o4enpaTU96Z0tJWXdsMXlDZC1LQUVyendxWms0b054U0YzWjlBMmROSXlLSmxFdDNnVHBQVU1UeDU1TTc1eHdkVWZTQ2c?oc=5",
+        "domain": "www.tdtnews.com",
+        "publisher": "Temple Daily Telegram",
+        "publisher_url": "https://www.tdtnews.com",
         "language": "",
-        "seendate": "20261129T194804Z",
+        "seendate": "20261130T054028Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Bangladesh Garment Factories Fully Reopen After 18-Day Unrest, With ¥68 Billion in Losses",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5seFFmempETGkzdWNZM04tVlNQRVV5UWwzbS1JbnN2dWluMjhpU1gtOUFJMkRtRGl3amtwN0taTTFNcmJJdmFrUlNMTVdJY2c4b2VtV0NUVGlaTHFzc3FMN1ZOdlVrcVVZWkhKS1FsLWZ3ZUVGaGc?oc=5",
+        "domain": "finance.biggo.com",
+        "publisher": "BigGo Finance",
+        "publisher_url": "https://finance.biggo.com",
+        "language": "",
+        "seendate": "20261130T070500Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Libya ship attacks: Keep war out of Mediterranean, says Italy to Kyiv",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2wxSDN5bkFBNTBlZWhxTldVVXphSm1nR1BxWU9fZmZsZW84T3I1OFVHckxVNDM3c29OQ3dVZGsyNl83dkl2eFprc3owejZZbDdpUXFsZjZxUlh3VG5DNXd2WHdrS05VN1ZndklRMDZBOWU2NGo1Q2ZGRVdaczBTSkxxWV96MlNiRVF0elRYY2JKVWJuQTV0anVQMFhnQUJrd210OVkxS19sc01SX2podW5vRXViZw?oc=5",
+        "domain": "shippingtelegraph.com",
+        "publisher": "Shipping Telegraph",
+        "publisher_url": "https://shippingtelegraph.com",
+        "language": "",
+        "seendate": "20261130T020335Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "CDA: H1 guidance rises sharply as conflict demand lifts FY27 Communications growth expectations to 50%–60%",
+        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNa01sZ3NxNVJ1ODlRSjl0eTRWS29tUm1xUFN4LXFBSEpjOW0xNjZ5NnFCOG9KNy0zV1Z5Y2djTzN0VjdkakgtQTNrcHQwM2h5dXZzRlI4UlRWVlhRSjlMS3RmbUlFNVgtUTEzaWk3VE1hbjB1N2E5V3VJZ1N4S1lVYm5BQjRPbGlEdHR1dThjcnhpdUhYSVRWdklCdTBJUi0ydHRHQ2t3ZkwtZG93NjQ4R2M0a3VpN01aRkcxMTR5ejNrZjhFajVEX0Q4WVg0WDhJUVE5b2xNMDE1R1pRMDJLSXl0eVRUMzVMZWtTZlhOMG9mZDQ0Nkw1NVkzYlgwMWYwRm42clNTWGViME5HQWM1UENNS1U?oc=5",
+        "domain": "www.tradingview.com",
+        "publisher": "TradingView",
+        "publisher_url": "https://www.tradingview.com",
+        "language": "",
+        "seendate": "20261129T230350Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "OSMRE Submits 30 CFR 705 Conflict Rules to OMB",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3ZfNHVMMTh3SlAwbzdqek9OMmdYR1JBM0NMY05NWWRRQTFfTjNmLWFwVmk2U0JwaGItQ2hnZkVIcU9OaVdWV3lraXd5NGJtWlM2d244eTVaT29aR19HSTFkeGhMU0laS3d3UkNSRWNmY0Z4VjZPc0xjclVlQ0hJSVMxUVRQZFZGc2c4M2NaandPMThZUEdGUG13bGwtd0I4cGtJM095VFNUcUY4bVE?oc=5",
+        "domain": "casrai.org",
+        "publisher": "CASRAI",
+        "publisher_url": "https://casrai.org",
+        "language": "",
+        "seendate": "20261129T104301Z",
         "source": "GoogleNews"
       },
       {
@@ -299,33 +449,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Saudi-Led Coalition Open To Ending Houthi Conflict \"Tomorrow\" If Group Agrees To Peace Plan",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRWtaa0R2dU9USWNnb1FqSUhNcHFwNU5GWjN2QmhQczhLOVo4WTV3ZGYwdDNkZy1pd1lXRm5GTHJINFB6V081VnVoeG45RzB1cVNOX0dkal9jczN4XzhzWGVjTEFkNDk1QmRXeFhkb0czTV83aUFtemR1MGFiaVNkaGNfMHMzWnQtSTdWb3Vjd2Rwdw?oc=5",
-        "domain": "www.yahoo.com",
-        "publisher": "Yahoo",
-        "publisher_url": "https://www.yahoo.com",
+        "title": "Pakistan deploys troops to Saudi Arabia amid escalating Houthi militia attacks",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9icGZ6VG5wZ0V3cGE1SWs5MGYwTnlkSnJiZ0dyRmxHRHY5NmJjRHlvNnlBQnJ0RWFyVS1qdU03X2MtQWpqOWRhdkF5NEJyV3VQU3hoakw2Mlg?oc=5",
+        "domain": "www.trtworld.com",
+        "publisher": "TRT World",
+        "publisher_url": "https://www.trtworld.com",
         "language": "",
-        "seendate": "20261129T124951Z",
+        "seendate": "20261129T112409Z",
         "source": "GoogleNews"
       },
       {
-        "title": "El Niño adds new hunger hotspots as conflict continues to drive risk of famine warn FAO and WFP",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcGJoQ0VZVjF4R1ZQWXMxSGJWWFNmYlJiNWlPdUU0SkxMd3hxV0NNZEdkZFdWYzdJRDhSS1FoNTZKYzJNX2phTm9hSjFXenpsTS1tcC01Ujk3V2Y1ZXlqYmdoeWdTVVR4RkZBZnAwRlVVYXlXT2ZVa285TFUxN0NGSFZsVUJHUnk4ODg2dUNCRVotYWEwWm1sVFEzVDI3cEJhdDVmU3FQaUpLbXl3eGhRX3dPSDJfWXhPUk9GOFA1MA?oc=5",
-        "domain": "yubanet.com",
-        "publisher": "YubaNet",
-        "publisher_url": "https://yubanet.com",
+        "title": "Italy's Meloni warns Ukraine against widening conflict with Russia",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44d1JXTC1KeF9td2pBMF9kYzhhRUs1XzBNVThGMDlZQ1FJUVlUVGVCNTY0VXV4cVpfNl85NFlXVXJFU2NsRHgwSHF0blU5eGw1MVMzN253?oc=5",
+        "domain": "www.foxnews.com",
+        "publisher": "Fox News",
+        "publisher_url": "https://www.foxnews.com",
         "language": "",
-        "seendate": "20261127T180149Z",
+        "seendate": "20261129T191455Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Myanmar Conflict",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdFlKYjRkRHZGeWxCbUZNUWRnX0JDS2ZBVFZfUFpna2R3VVBCTG1YVEhtLXBWbWRfX2k1TndveVZoNHNabVVOd1NNOEdlVkdjWkVYUFN5SE5jUElWUmc2eGNXQzExb19uWHZqaFRuVmNZcHZjbWdpMXd5NHp0V2NEWmNtaThhdERIMUVWSC1lRDNjNlhibXRWQ1ZoTTNKd2tmYnVreFFzSU5TaTV3Q0JN?oc=5",
-        "domain": "www.goshennews.com",
-        "publisher": "Goshen News",
-        "publisher_url": "https://www.goshennews.com",
+        "title": "Retiring Kansas water engineer anticipates more legal conflict as resource scarcity grows",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBZUXlkS2praTJnTFRlNWlOWFR3dGpCWWxROElaV1BZZU4yeWM5STY4b2IwWEpabXJFQkdKY0NrWFBzbFpaVERJaHdrclFIdzRFbkxqalVnd0pBTzNlTXpXdzV0V2dCaXB4b2U3QldraXA?oc=5",
+        "domain": "hayspost.com",
+        "publisher": "Hays Post",
+        "publisher_url": "https://hayspost.com",
         "language": "",
-        "seendate": "20261129T071402Z",
+        "seendate": "20261129T113812Z",
         "source": "GoogleNews"
       },
       {
@@ -339,206 +489,56 @@
         "source": "GoogleNews"
       },
       {
-        "title": "One killed in Bangladesh clashes ahead of ex-PM Hasina’s avowed return",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOREJsRGVVT3Etdml6dGZTS2prcHU0ZW85VXp4eXJ0UzVsVUhSU1ZNQkY0U1NRZTNqWGtibVA0cm1uWXlibFVmbTZnTEFHSGFjLW84MDBZZ0pyanIwV3FHVXlDb1NVS1J5ZmRudFdoY2EzSGZva3U3MGJkX19fOWM2dXcwdUMxTlV5OGpUcVlkRHNrWG82VEpEeW1mTDFiLXAwTXc?oc=5",
-        "domain": "www.japantimes.co.jp",
-        "publisher": "The Japan Times",
-        "publisher_url": "https://www.japantimes.co.jp",
+        "title": "Russia-Ukraine conflict: 6 dead, over 20 injured as sides trade drone strikes",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2FpVG03a2xkRlJCSU95Y2tVOVFXWkRtS0M5dGhnbkFqM3NXcmV3eDRLbjJIMHltd184aFppS0syaExOQ0R5YXg3enNZTWEzanRnTjJ0TldLV2dhUy1hVGNtRnVQQ3JQeDNoRXJTeHd2c0pqSlZwQ01JUFhwS3p0bllFVHJiVUs5X2lJUXlXODZPdmotWGNFTGtKendNMERkTlVkQnB5S3ctS0FTTENfTTJoMA?oc=5",
+        "domain": "globalnews.ca",
+        "publisher": "Global News",
+        "publisher_url": "https://globalnews.ca",
         "language": "",
-        "seendate": "20261129T090600Z",
+        "seendate": "20261130T035056Z",
         "source": "GoogleNews"
       },
       {
-        "title": "The Church in the Militia’s Line of Fire: Sudan advisory board report documents ‘RSF attacks on churches’, Radio Dabanga cited as a key source",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQbUo1OWdUbGU4RG43UDAyTkhNREVWNmFZRnl4VTRIWFplajluQnoteEppUTNVM1R4M2VER2RUNG5LUGFCLVpEQzUyUUdlVWtkVTl0dUZXQmxib1BpTjhmdHZzNUhVeW5XNkJ1dzVIVTY1VGUzUUVmNzVrQ1hVUHpQcnM0NjFtTGJUMC1nZ01qM3FrTUxfdmVIMjJXRUVyXzFxOHFGS1Y3NnZocTNoY0w2NVUyck5HRTZ2cHI4QlJ2YnZNeWNrLVY4TW5KUVFsc1IwVG5xSzhwS1BLZm1wQTFHRUNzYklWelczMkxEYUdsZDJhcFpXQ3hnTVNDcHJ1cFhtVzFla1J1WHk0LUhaUkt4MTVlVkE?oc=5",
-        "domain": "www.dabangasudan.org",
-        "publisher": "Dabanga Radio TV Online",
-        "publisher_url": "https://www.dabangasudan.org",
+        "title": "Coalition: Military Response Carried Out Following Terrorist Houthi Militia's Attempts to Target Civilians and Civilian Objects",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VOEJjTHI4RE9HWWhwZExWRHNwWFE2MktNVXlvc2pTT0pZazZGelY3M3JoWDBYQzBuUy1HSkdxajNlbUZpdmZTSzB3?oc=5",
+        "domain": "www.spa.gov.sa",
+        "publisher": "وكالة الأنباء السعودية",
+        "publisher_url": "https://www.spa.gov.sa",
         "language": "",
-        "seendate": "20261129T190709Z",
+        "seendate": "20261129T215904Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Iran-backed Iraqi militia prepares for renewed US-Iran war, report says",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nbnlBSmI3TzRsT0NlQ0RKNDJta0Z3MVIxclNKTFFEX1IyRlN1MW9VRUZTbVN6d0dOVnNSaW92ZFpEaFRTeGQ0N0FLbDNkRmRvVHc?oc=5",
-        "domain": "www.iranintl.com",
-        "publisher": "Iran International",
-        "publisher_url": "https://www.iranintl.com",
+        "title": "SpaceX rejects US media report that Iran used Starlink during conflict",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNXzdFTV9UZHJzZG16MmpBLTVVeEtRLTFaT2lvU29FS0N0Y1R1WlI3WVhVZUhiem1tTi1xLUxsa1dRNThwb1pScTRid1ZZbkV1T2ZBZWlPalQ3LTdPWVRuTFNOR0Qxb1VQWWZqMndxYnVWR1lWUG5iaTN5Q3VVWnNDYXhxM2V1U2Y1bE5sVi0wd3JZMm1aVHZWOURLQkw1YXVrM0tRcC1vWl8?oc=5",
+        "domain": "www.zaobao.com.sg",
+        "publisher": "联合早报",
+        "publisher_url": "https://www.zaobao.com.sg",
         "language": "",
-        "seendate": "20261126T002253Z",
+        "seendate": "20261130T024603Z",
         "source": "GoogleNews"
       },
       {
-        "title": "The Real Cost of Semafor’s $100,000 Speaker Booker Conflict | Analysis",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3hNSXpxYWRVRmpveUE5Y3dRUmVCTWh4d0RXWkNpdjRaR0lzMC1qby1RYjY3ZXZ3Snh5OE9XWmJwREQxakZER2xoX3Z0WGpKSTJlRE1KZHhkWDdPbHVhWVFEMXdwOUFPSzR6Tlp2UklKWVZVcXB3RS1HZExRcnVfU1paeTBWdmY2eEh2ZV95cmNlVnM0ZlZFODNYTWQ1cVBKVHE2NnNDZzN4U3pGNjE4?oc=5",
-        "domain": "www.thewrap.com",
-        "publisher": "TheWrap",
-        "publisher_url": "https://www.thewrap.com",
+        "title": "Pakistan deploys troops to Saudi Arabia amid escalating conflict with the Houthis",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUFJaTTFrUmp1MmRDV2hGRnB3U0VaSUhDbUgwZmRRTlY4dy02MUM0UjNPYTRlbnZCT2k3MUk2aHZDeWlockNVQ0dObnV1UXJzdVFtY21iS19OV1VpcTJiZV8tZ05abTVTTExqQ0JnRGp5VjdYLWg1Q0p1NTFaYVk3dGNURFAxaVVoYy1pb1VldEZRRXoweXBKVHNZdWhmUkhVUVpmUVlDTdIBpgFBVV95cUxQeFlXMG5VUHJaM1JlTUJHUldRVnhKUWEycTZieXFCalZCZmxxYWNnZHg3dFgycmR4UFF1S1p1OUYwUlVWSklYWG5xQTlhMThaZ09RZjE3ZWxsMGdTb29GNVFNQnQ0S3B4U2JlQkpHY0JqY0hNYVBHR3VSQkFQVFU3bHd6bFdJbDMxTUt1a3ltNHhqVHl4a1dOV0tQdWJLZUlneW1VdHh3?oc=5",
+        "domain": "unn.ua",
+        "publisher": "Українські Національні Новини (УНН)",
+        "publisher_url": "https://unn.ua",
         "language": "",
-        "seendate": "20261127T183000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran conflict helps stir Gulf demand for bunkers and safe rooms",
-        "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUTkxQ1U0dHhhSDRQOW1HeF9SYmhFc0FpNG5QbVU1QmVlODltcFdrQkcyUldtMnBpLW5PYWRiVGlBWHBGVzZYY3RPekNLX1BjZnp4cndIOHZQdHo4Ql9nM0owQ1ZyRTREMDNpUHdVbmJ2eVl1aXMwNzJ3a0M5aW5zTkdzZ01iaThpcTJwRTRDdFNXSDk2b1JJQlR6bGFyaWRtTDMtcXhlY3pxTHcySzl2bVMyZC1XWUJaR1J5OVpCZy1DNzdtZldVT1NhenFNYTMtWld2aXlSeGdfVWpCdW1mT2FlYVFBUWkwaVlPOHpSSTdRMmZyNFpYb1c2NWxEcWpQa1VTSkdYR0FTbHNYU2U1eW5JRXJhOF9OZzhhc29oeGlFRmg4YjhWRHN4Y9IB4AFBVV95cUxOWjZJQjhNSUltWmVBQVh3RFhBR05icnlyU1FrYmJ2ZTd5bWF5cmNHcXFvRGRrNW1CSTBWZUNXSnFUWWJxUTNhN2xtY2J2RmU5VGM2SDE1RF90NVphLXdJT3ljT1hGcklqdHdwdmkyYkpzQkJnbDJaeGpaVVFXZldPMEtYWThodGVmR1dWODhweFhxQmpwNGYyMV9heFk1RlRYd3huMGQwVkhJbW40bTZuWnBzQ2gxaWlUUWNzRUFMRFNRQU84Q1FwVElyUWVpekxXcXdQRXRUMXF1cXVnMEtYUg?oc=5",
-        "domain": "timesofindia.indiatimes.com",
-        "publisher": "The Times of India",
-        "publisher_url": "https://timesofindia.indiatimes.com",
-        "language": "",
-        "seendate": "20261129T191400Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "DR Congo Ebola outbreak: Unrest fuelled by armed groups holds back response",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBqQ01qb3lwNWhSR0VzZy1pZ2Rxa0VKNllXa0FOaGVJeWg5bnROUm9VaGZhODYwbnQ0Rl9VbXd3THBCMU5LR2tyQkVUWVl1cmFDZV8xckVvaw?oc=5",
-        "domain": "news.un.org",
-        "publisher": "UN News",
-        "publisher_url": "https://news.un.org",
-        "language": "",
-        "seendate": "20261113T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Khanna Rejects the Conflict Charge Over Nvidia Stock and Refuses to Disown Uygur's Endorsement",
-        "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9seXpSc0JIUEFZYU5zRVo0eERBU2pSM01sWEwxUGN5bFRZWFBjNTdXRzIzMndIa0dsSWhJ?oc=5",
-        "domain": "t.co",
-        "publisher": "Howl.Link",
-        "publisher_url": "https://t.co",
-        "language": "",
-        "seendate": "20261129T194545Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Gulf Conflict Risk Becomes a Winter Planning Constraint as Overflight Politics and a Strong El Nino Squeeze Operating Margins",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iOFR3bmRlcjlZQk1KWmhlcE1PdXlzejV6OTVka09zSXR4SExLNWstaTRTdnVtV2tpY3MyTWZwaF9EUW0tUDRWU1dGeF8yaW1wR0JZa1NmdE4zMzRXZTFRdEdYTGx4SEVlWUFKaDRGaGdUeXc?oc=5",
-        "domain": "avi-go.com",
-        "publisher": "Avi-Go",
-        "publisher_url": "https://avi-go.com",
-        "language": "",
-        "seendate": "20261128T223638Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iran Conflict, Congressional Stock Trading Ban and Trump's OPEC Moves: Top Political Stories of the Week",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb1YydVEza3Zqb2RMVjdrOFMyZVhsSFVSMXlpZzdLTm02WWFKbzVucGtBd19nZEx5SFQ3RnJBYUVvQU1YbzdSUGNZc3lOZmVBckFNZ2hIaFBTMDQwXzl4YmFZWlFxWjNwLUg4SDY2U2dDWWc4S0RNaldCbHBCbjFrUDJUeVZJaTgtamoyX3hqZUszVS1Wb2VoWDJtTW9uSmVpdmR3bmxORnpuZ2FOYUpIU2RzYw?oc=5",
-        "domain": "www.benzinga.com",
-        "publisher": "Benzinga",
-        "publisher_url": "https://www.benzinga.com",
-        "language": "",
-        "seendate": "20261129T100006Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Dozens reported killed in series of Myanmar air attacks",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNczgzakJjd3NhTm1BUU5JSHVTdmpvdVpSM3p3cGNSaHJDYllJM0hlUWZNc3dzTDQzNHc5N3JfcnFObmxtSnV6U1l5U3cwN3R1MDZUSlE3SHZlemtwWU5GWjBJMkFNYWxPMkVwbnFpeVlVODVHNVJxTXI3SHFsTC1MRHYtcGZST3RhaWtSbklQS3dJV1liTHc4enV3WjFhUdIBowFBVV95cUxOWmctTnZpZWUtcG0tYnluTDJVNm1YN0pBYXJxdFZDaldfX3ZrcWh2dGE2azJUeE9WaWhMS2VRRDl3VmlDdGotSjNIZHFoSk5lSlFVT3pyTVNyX0RCOGZCSUx0dnh5UW5sQ1BLeWtJMDc4N0ZucC1fQnREWU9kcEg1QTFqWHBuVTRnaTh1eGVTX0FzY094T1V1V3RDbzdCVDVrMFM0?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
-        "language": "",
-        "seendate": "20261128T174618Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "South Sudan: a country of conflict",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVXhXOFR3SFIxZWlOekNqQWpmS1loRFJOaVZZX2dZR1BiUzg5WmVjM0VfWm9seThha2c5UVl0TElWaFQ2UjJwSTJnbk1rNTJqVk45R1p3aW1YVC1BSkJhbnE1Z1U4SW1WbGlGZl90enRyTWs0WXUzajJKbmJEMENkWGFUeF9TYlFVTkZvaVI5Tl82NGxR?oc=5",
-        "domain": "www.independent.co.uk",
-        "publisher": "The Independent",
-        "publisher_url": "https://www.independent.co.uk",
-        "language": "",
-        "seendate": "20261128T150100Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Russia says Zelensky is sabotaging peace talks, but Kyiv points to Moscow's rejected ceasefire proposals",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaC1JSm5WWWdvX0VQYmdDWjB1MkFpenVNTG1pdFlvUkl1eVQ2WEFBTHlrbF94eWkzbXRJNnQ5ZnVuaGIxVWlEeEhmb052eUZFRnVXTEJVQzhvb1JDYXN1RU1pWmZFSi1yQmhiVDc1X3hnM2kwLXFUQi1fajRlZFBIdF9n?oc=5",
-        "domain": "www.latintimes.com",
-        "publisher": "Latin Times",
-        "publisher_url": "https://www.latintimes.com",
-        "language": "",
-        "seendate": "20261128T050823Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Belarus Tests ‘People’s Militia’ Near Lithuanian Border",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWIwQmZwNVRDTlI5OTFhOHA4VDdVTkVfY3lqUFdsdTFka29xdGtnVWU0aF9CdEQwLVlUTDNrT0dFRDlGTzluQzkxVDlrdEJ2LS1EaXhxMVpBUDY2dXhQQUFJMUlueVk0aVoyRlJPc1EyVlF0WTdMdXN5d09oWFlnUUo1ai02R09aTU9weHhR?oc=5",
-        "domain": "militarnyi.com",
-        "publisher": "Мілітарний",
-        "publisher_url": "https://militarnyi.com",
-        "language": "",
-        "seendate": "20261128T151025Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "“I’m in Terrorism” – The Ethics of Studying War",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBxR0hHSVIzTjFLRURNa0tUUlVnXzBLUzkyVk8tb19jQmQ2aFNpYkNiOW43YXV4VU0wa2FPTmhjSnRTVmhsWGlGQWs2b3hralpNRGlubGFfNXhwNW9MdDVNZFZnSTdlbTdLdW0ydWFQNEVBZ0wxcWpQNlB6QQ?oc=5",
-        "domain": "roarnews.co.uk",
-        "publisher": "Roar News",
-        "publisher_url": "https://roarnews.co.uk",
-        "language": "",
-        "seendate": "20261129T040649Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Threat Status: Is Russia preparing for a conflict beyond Ukraine?",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSm1PbjBmd0dBMzYxZjVUeDRWS0pxeEY4d2N2bWdzSlljdU5JOGNVUWR0U0dIWV9xMjVQajhaa2Z1MVFWSkJIa011R0tUZXBhZkVDY3YyaGFqM3E4X3VKWkwzOWRGeGt0eHJjYUlQZTJFNWlNZzJlODFHMWozbXBQLXJqZ3VsR2RaeE9oNGM5NURTbkJzVzAwRUx0MXZEUm5NSzczdkY1OA?oc=5",
-        "domain": "www.washingtontimes.com",
-        "publisher": "Washington Times",
-        "publisher_url": "https://www.washingtontimes.com",
-        "language": "",
-        "seendate": "20261126T194202Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Aramex CEO on navigating Middle East trade disruption and finding new routes for growth",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OVHc3QTlJNWtSNlNZRUpOcktjWTZ1czZ4dlpCZjJXQU5Gdk5iQnFkck9GN01LazV3Y092TDg3WGY5bkNWUkNMTm15cGJVT2tBMnhQOS1BNUw4aVVTSTRxeE9uc3hId2dQNHJ4aUk3d1I?oc=5",
-        "domain": "www.cnbc.com",
-        "publisher": "CNBC",
-        "publisher_url": "https://www.cnbc.com",
-        "language": "",
-        "seendate": "20261128T020000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Bill Simmons Hints at Kawhi Leonard's Mystery Suspension Under Conflict-Free Agreement With NBA Amid Injury Absence",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQeEVhU01HNDJMTnNDMk01dm84Mm1hcHJIRGV5WkpGckZZWWxEMkpkaldWbDcwMmloZTFwaGwwZ0d6T2tBc0paMV9ESEtZOEJKTFB5ODhuWFBQTXpzUkZGZ2dLZ3R1SHdrdVB4a3BZeE5OeU1IOE1QQ3k0UnJUN3Y5amFYckhkZWJ4VVYwSnJ1QkZoX2ZVSVRYZHRGN3h0cmJQSU9McGhMdWlWb3l1V1NHSFBFN2c0NUkwQlBxUEF3UEs2cE14b0lzNXYtRXQ4TnQ4Rm9MU1dpMzE2Nm1ic1VEQXFjZ19rXzh6dXRMQWhMMVNnMHFjT1RteGFwcndNeTBuVkVBemJXVy1tbkI2cHVDNmx3?oc=5",
-        "domain": "www.newsbreak.com",
-        "publisher": "NewsBreak: Local News & Alerts",
-        "publisher_url": "https://www.newsbreak.com",
-        "language": "",
-        "seendate": "20261129T120403Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Exclusive | Inside the Scramble to Avert Conflict With Russia in the Baltic",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWXU1WDdhS2huZHA0c0owNzRTTVpyZklia2VLbWNUMk1nWk52TFlieHdwZ2dNSEZ5LUdKTl83WU9iWkhwTHFWVHg4RkpudTM3WjlFa1lzbnY5YThqOTVyNU11cThCWWp0aTJGeU1wTVM5akVzeWRuQzMyaTROaDVXREdTOHRsQ0luM3VKME9DODhRZFVJLWxZSmEyU1VlbWlmME9YbEVBbGY?oc=5",
-        "domain": "www.wsj.com",
-        "publisher": "WSJ",
-        "publisher_url": "https://www.wsj.com",
-        "language": "",
-        "seendate": "20261125T185200Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Myanmar Conflict",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0ItRklYaTlWQnVEUlZRUEdYZDN3UF96bHh0TXdIaUdHR1ZGb1VJSUlxR1lMYkY5Rmk3NHFxR3g4NHo4Z1hCN090WDhFOHF0YnlCSTNFcWs1X0JrNFRnQ01fczdGb3Y4VG9jQnBjUmRjNUFOcklOMEFXc3dTWWxnWS1hMXZ5T3ltdm1LQWRGR1N2VldfektrTmtJdGdLZlRRelMxUEJ3?oc=5",
-        "domain": "www.guardonline.com",
-        "publisher": "The Batesville Daily Guard",
-        "publisher_url": "https://www.guardonline.com",
-        "language": "",
-        "seendate": "20261129T071336Z",
+        "seendate": "20261129T172805Z",
         "source": "GoogleNews"
       }
     ]
   },
   "events": [
     {
-      "title": "Conflict in Ethiopia | Global Conflict Tracker",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
-      "domain": "www.cfr.org",
-      "publisher": "Council on Foreign Relations",
-      "publisher_url": "https://www.cfr.org",
+      "title": "Tide shifts in Sudan’s war as commanders defect from a notorious militia",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcWZjWVFZUHJPb3Rma2xpVk5PUHZnRWs5d3hMRl8wQXNRX2NBOEVRdHlVaEhFTFQxS1pQREF2MG0xY2dXOFcwbTlYa1hjZFVqM1ZRSmJqaEthRk1yb2g3MHA4U0hwMGV4bWprM3d0cVR1ZTZqZEdacVhaS3V0aHo5UzF0SWxsOW1ldnBTck9LcFRDVGhxc055RTVkeklkY2lPYUlKVTVMZ3VTX1BqZGUtM1FR0gG3AUFVX3lxTE1Eekh1YmtKZ0JNSVA5U1VUUDNQR3J4cmw3SDF4Q2dLSEh4akxWTERkQmhxU1ZsRDBlSHpWLXpmUEFWSUwxdDYwbEpnejN4T3BxRkxRaHhsSkNDMW5YSkxLRzhGTnd2VjgzTlYySW5OcnNLWlc3d2xNOUprTnBCSVFJT2puQXlQbkl4b04xUWxTSHNYNHNuU2RJdWdmZlVDaWZ5aXpiLVJncWFvQVJPVVVTX2Y0Q3lFZw?oc=5",
+      "domain": "abcnews.com",
+      "publisher": "ABC News - Breaking News, Latest News and Videos",
+      "publisher_url": "https://abcnews.com",
       "language": "",
-      "seendate": "20261123T234500Z",
+      "seendate": "20261130T063310Z",
       "source": "GoogleNews"
     },
     {
@@ -552,13 +552,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMElsVW1iY2Qwd3Zob0xzSHZqZEk2cWo1aTZuWUs5WjNXb25SOGxQS0c5bE1OOGlxVGMtWW9kcDA0MEotaGFQSmxydkxKRmZscmlkZnNmOXJ4Z285Ni04ZWV6XzVKdmF5eEpqMlhLOVE1dWEtaXh2UUM5MGhHRjM2WWJQNlY?oc=5",
-      "domain": "www.nytimes.com",
-      "publisher": "The New York Times",
-      "publisher_url": "https://www.nytimes.com",
+      "title": "Conflict in Ethiopia | Global Conflict Tracker",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5jY01qYVJ0eS1nVkI5NnNoa0JhODlhTDdReEdVREl2dFphVlRfTE1ZeDlvamJIdHo1ajhxeDRkY20wNXhpV0N5eW5oaTFjM05zc3V0aHY3V2k4M2NJVFJVcVV0ZmpPcndPQWlBNWwwVHliTmlKR25jZHFn?oc=5",
+      "domain": "www.cfr.org",
+      "publisher": "Council on Foreign Relations",
+      "publisher_url": "https://www.cfr.org",
       "language": "",
-      "seendate": "20261128T205935Z",
+      "seendate": "20261123T234500Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Yemen president to continue military operations ‘until Houthis defeated’",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSUxnQXV1NXEtLVQtWTIwOG1ZM0NJT2hQNWl2cUpJVGZxT095ZHhVaVptUGRfOEJjYVRHUWc4NkJVYWhNMmtkc0E4WWxEQjMwLWx0aEpBX1pOUkNRWUVQUXdaOEwwOU5HcUx0dGZPcnM0M3VWOERlYzgxS3dxcUZTZ1JsYmlFNVVndTRZeXNyYkNHZzdkdUlmQzNBVm8xelhfWE1kSzFwNmtkYmcxUldXZGNB0gG3AUFVX3lxTE5fZ25VMnJGWHlJYm05LW43cGhySVZZYWREdWVrMDA4czhyR2tBN2V5Z2d4X3pMbXFuM1E5dDk1OVllaS1xcW5sRmQ3Yi1EcFc0cHQySlNBLV9OSkVwUU9FMi15ajg3aG4wUFdCRnQtcU5mdDVUcWdHbURwU0kwbXpDRzlCbjVzREdOcmRSVHhTTVZtRk5ORFpid1FKRXVPV1Y1Z3FzMVpsQS13MExNYi1yeDVZNGdJbw?oc=5",
+      "domain": "www.aljazeera.com",
+      "publisher": "Al Jazeera",
+      "publisher_url": "https://www.aljazeera.com",
+      "language": "",
+      "seendate": "20261130T061244Z",
       "source": "GoogleNews"
     },
     {
@@ -568,17 +578,27 @@
       "publisher": "Blizzard News",
       "publisher_url": "https://news.blizzard.com",
       "language": "",
-      "seendate": "20261128T010624Z",
+      "seendate": "20261128T010642Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Myanmar air raids kill at least 70 civilians, including children",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa2djNTYtMXRmUUthbEw3cVBudF9ldTVzVDAwOVE0MDZpRHpfMkRQNWtjTGpVNkg1S0NLZTkybmp4Wk5HY1RsempKSnJMRFhyN2FzQzU3bi1WR2gxX3dFdXMxWk45a19FaHczRVJGUzRlaVItRFRhUnBaTUlVUm14MmlBclM2U3ZjdTJhUWdieDBCaTN3dGYyXzdaTWZRUzJYVk1GeTNsYzTSAa4BQVVfeXFMT0VSZFhtQm0zYmdkQmJJdFBuc0cyQTNwRHJYaGt4VFlvM2FYbXp4WUl2RE1qUHRCZ1VfRllMbFQzZDNmaGlrRnY2ZWxyWU44ZndtTFhSb0tncVoxOVFOUnhuYzBOUGlMM210enZEazNDOFEtQ3BsaTl6eWdoM1ZYcEhTcTY5RXlYY0FHQnZ1RUZiN0w0NGJ2THg0blVraWVXenVYaldHcU1wTTB6MDd3?oc=5",
-      "domain": "www.aljazeera.com",
-      "publisher": "Al Jazeera",
-      "publisher_url": "https://www.aljazeera.com",
+      "title": "Far-Right Vigilantes Have Inflamed France’s Unrest, Officials Say",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMElsVW1iY2Qwd3Zob0xzSHZqZEk2cWo1aTZuWUs5WjNXb25SOGxQS0c5bE1OOGlxVGMtWW9kcDA0MEotaGFQSmxydkxKRmZscmlkZnNmOXJ4Z285Ni04ZWV6XzVKdmF5eEpqMlhLOVE1dWEtaXh2UUM5MGhHRjM2WWJQNlY?oc=5",
+      "domain": "www.nytimes.com",
+      "publisher": "The New York Times",
+      "publisher_url": "https://www.nytimes.com",
       "language": "",
-      "seendate": "20261129T173730Z",
+      "seendate": "20261128T050119Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Exclusive: Iran’s top security official vows to inflict ‘economic crisis’ if US restarts conflict",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUXN5d1YydXFMTXpWR3J6TDVJUmdBbVZ6ZE1KZ0pTY0FGX2huUUxwdVl6d0QzZ2VGUWx3b1BWZTJqZ2pjLTh3ZXQtUy0zdWd5ZkE0REJWbnBra3ZMV0t3UE5qNEZTVUQ3RXhFcU5Xa0prZWlPX1VYWXZRZXFvZ2ZoY3M3azY?oc=5",
+      "domain": "www.cnn.com",
+      "publisher": "CNN",
+      "publisher_url": "https://www.cnn.com",
+      "language": "",
+      "seendate": "20261130T050130Z",
       "source": "GoogleNews"
     },
     {
@@ -592,33 +612,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Yemeni military claims 723 strikes on Houthis; says militia killed 3 civilians",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRHI2V25TaC11WnFfZW5IZF9lekFhX2VyODE1TDlZdkw3V3I5M3pXUVRuUWo5WEx3UTZpcUJuV0xMZHVTNDdPM2dKQlBCM25kS3piMFVNS21RQm5wcUdqMDllZ3AyMVFocEVtakJJb1NBUU42RXVsUGkzYzNrYV9GOC0wSkduajl2RUVkSUd2SmJrVmVyRzEwQzdlbzg2RWRYMFd0WFhNQm5naUhvZXNWU2l3S2tvY1F0NWRsMzVjbw?oc=5",
-      "domain": "www.arabnews.com",
-      "publisher": "Arab News",
-      "publisher_url": "https://www.arabnews.com",
-      "language": "",
-      "seendate": "20261129T161143Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Humanity and agency in the world’s conflict zones",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaGE4aThXeTZpU3pKYk5pTU95ZDF0OTlPQzJRcWhHUFdRN21HM1ZMa1pUM2hqY3pQaDJnYjhVOEh4NmUzdzFfbU9wRjRjVUlydXRBZW1RUTYxMmdTXzNmZEhPbjNGTkxGRFlocHphcHVUa3FiYXpUYkpIa3BtMHZCLVh6THN6UkdTeXNjMFZlMFBMLWs?oc=5",
-      "domain": "www.csmonitor.com",
-      "publisher": "The Christian Science Monitor",
-      "publisher_url": "https://www.csmonitor.com",
-      "language": "",
-      "seendate": "20261127T050000Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "2 dead in Bangladesh unrest after Hasina announces she will end exile",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN3dSWkFsd29lZlptc2JNTGg4VGpDZzR3dlZ2Z2NzWWtTbUpfQUtWWTZ4aS12WFFMWEtxME1mQUFCN0QyN1lKaER1WUMwMFByRU9hcGxLSFNVR0NHRGdDY29pYWhlOUJ4OXVaMFV0UllpM3p4cXp1dHJoREs5azFWRUdSbXRoTTJCbEpQY0NMNk9uRXBSd1Z4T2JQRHI1TmpDUV9sR1ZBc0tlUWdPcFR5alhQbWgwTXlpVnhzS1BfR2prZ9IBwgFBVV95cUxQa09ZcUtJOFhHTENIRG83bEZRZkFSSDVRbXNVS214TzVKMHB5SXo0RVRjSndIZ2MtaEk2ZEpCeURleXNIV1ctOHE0cDJOWFBYcDlrZWExR1FROWhSb3dYdnRpTl9zSVlBZS0yWkZ2SVEwTGtldXV5ZVp1SVUtQVhXdFZvamtzU2dmVHNFa0VWbE94b2ZhOTRiMjVVR3FGZDZWVy1iemhOWmgxUDJycVUxUTFZM0Z2NEw3YWJJNjVaQzYxdw?oc=5",
+      "title": "Saudi coalition and Houthis trade strikes as conflict flares",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdzlyVTYwUHV5bm1wby1GUUpjMHhMendtclRtdktCbm5LcEZ5Z2h1Q3ZlSUhoTG1ZemJWR25YSUZIc0VmcVE4RHpKcnpHM1RKQlhiRXNXcmc3RkVsbDRXR0VhZExBdXVqLWFDbmRRLWxPQUtTNHJnQkhjdUVaemh5X21rYmZMUDdVRGRWazFPaW5zYmpaSmpDczgyTXhXaWpqM3drak56ZTk4dUZzeWVqdG9xMEU1bVczdWhtQkUySm5kQmJI0gHEAUFVX3lxTE0zMTNrOXVwRzlBMDVaMVoxUzJ0RkREaFJDbkZTd3pOcHE5Q0E2Y1N2TGtLYXBERjBTOGk1aWR1c1JjalU2eVJyMVNJOEhrRC03anMtaXZnWF9SU1l3bmN0QjB5WURRN3l1ekVOMjRtR3p1b2Via0E2WDBWZmRNRDJiN1dIOGp3ajdUSEszNXdlRjlzMjNYSDRtYWsxTjAxV0E3aTltd0xrYmRpQ3FmUFA1enJPaXRBSndKYU9aZFNiZE1odGs?oc=5",
       "domain": "www.scmp.com",
       "publisher": "South China Morning Post",
       "publisher_url": "https://www.scmp.com",
       "language": "",
-      "seendate": "20261129T150603Z",
+      "seendate": "20261129T210843Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Extreme Weather, AI Threats and Conflict Put Workforce Safety at Risk in 2027, Reveals New Analysis",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcWw4NGxyUEhyY1VrdDJwN2lKcTRzaDNUeFdkRnYtMVRCUkJ5cktMb2dIN2p5bnRPRHItam5NY0lFdlRGQVdldEVvdXp0NmNHZ1U0dm52LXVhMFZmNlF2UjJ5Zlh6bzhnNGhkelJFdVhQTk9QN0hvNlcwUEFhWHZEWXY5OXg5SlAzdm9ZanBjYUxNeVdrWXg5YkpoVWVaVnE3YlluT3V4X2pMYlJTQVNCekNhZXlqdzZQVzB6VGRGT0NqQ3FaYWpyaXZfRHc3bkk2aGo3VUt3?oc=5",
+      "domain": "www.fairplaytalks.com",
+      "publisher": "Fair Play Talks",
+      "publisher_url": "https://www.fairplaytalks.com",
+      "language": "",
+      "seendate": "20261130T001647Z",
       "source": "GoogleNews"
     },
     {
@@ -632,53 +642,43 @@
       "source": "GoogleNews"
     },
     {
-      "title": "President Donald Trump calls for end of Russia-Ukraine war as conflict continues",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMWhLNVFMa3gtd0VhcTJkVlNRNVJxdmE2amlmSWV3Z21LQlR6aEh0dDN0QVZ5RzhFYmE1VGd3ODZzZGtVNTBtMEpzQndzZWdVdTJwbU9FN2NkOFExNjI3MUg2eHBnd3BhcUxrckRueEhQcFJCakJBY1BYWkU3SE5GMG5pOXg3VXE1ZVdxQXNzaTZJYV9pMll5S2lfV25aQ1pRTGc5RHZhOW9LeUVvektTV0psRlF0WVZKeVVNSENyRmdmRy1LbEZvcWJNdTFSVWc?oc=5",
-      "domain": "www.whio.com",
-      "publisher": "WHIO TV",
-      "publisher_url": "https://www.whio.com",
+      "title": "Iran's winter of discontent: blackouts, soaring prices and fears of renewed unrest",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BSDgtN25MeHE1MW8tMmJVVlBWUkM4WXlPbDBrX3JicjZjTHpSX1VfeWNodkZGWXY2UVhZM0pqeGwwOExCczZ1RFRndGp4bzR4MWdaamxB?oc=5",
+      "domain": "www.ynetnews.com",
+      "publisher": "Ynetnews",
+      "publisher_url": "https://www.ynetnews.com",
       "language": "",
-      "seendate": "20261129T145630Z",
+      "seendate": "20261130T065034Z",
       "source": "GoogleNews"
     },
     {
-      "title": "OSMRE Submits 30 CFR 705 Conflict Rules to OMB",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa3ZfNHVMMTh3SlAwbzdqek9OMmdYR1JBM0NMY05NWWRRQTFfTjNmLWFwVmk2U0JwaGItQ2hnZkVIcU9OaVdWV3lraXd5NGJtWlM2d244eTVaT29aR19HSTFkeGhMU0laS3d3UkNSRWNmY0Z4VjZPc0xjclVlQ0hJSVMxUVRQZFZGc2c4M2NaandPMThZUEdGUG13bGwtd0I4cGtJM095VFNUcUY4bVE?oc=5",
-      "domain": "casrai.org",
-      "publisher": "CASRAI",
-      "publisher_url": "https://casrai.org",
+      "title": "Fuel and Munitions: How South Japan and South Korea Could Sustain US Forces in a Taiwan Conflict",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOaVJrY2h0THlrQWM4b29OSy1fVHljaUNCX0trRjdNdXdrWDVQXzZjWThLekFxdWVtSHA2a3BKWGp6UmFwdDZIcFZLOEZOVmljNmZyeTB0WlhFcDFsM2J0bHJTVExwWV9XaGRTT09GcE1EejJlbUFzeXljQUp4REFrc0dRTmlGZk1xT19GOU9QZURZUTNKTU5mcW9IWElXNGNlQmIwTi1Ya3dnTVNsbGFMeXdxRDhlYzQzVzhMQ3ZiSjZNVS1uTGhPdkVBdU9zdDA?oc=5",
+      "domain": "moderndiplomacy.eu",
+      "publisher": "Modern Diplomacy",
+      "publisher_url": "https://moderndiplomacy.eu",
       "language": "",
-      "seendate": "20261129T104301Z",
+      "seendate": "20261130T030028Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Two Killed in Bangladesh Clashes as Political Tension Escalates",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOWxhdXVBckQ3Z2p5dWVpam8ybUVaSHFXZHg5LVZVNGJRZ3RUOXF5bE5NUUx4WUFkNjh5X1p4MGp3Zzg2a2xKMHZ6a3dBejIwX2h6NFNSdkxBd3oxWjFaNWVicW9HbDFoV2NaclBHSmJKMEJ2UjN6MVZDbWl3THNLVzF4Y2xRMmc4UV81TDFuQUh3azVDZ2ttMWczRWk2ZU9yZHE1eGtNSFpDSmFWVjRSUFVaU24?oc=5",
-      "domain": "www.bloomberg.com",
-      "publisher": "Bloomberg",
-      "publisher_url": "https://www.bloomberg.com",
+      "title": "Egypt, Libya condemn Houthi militia attacks on Saudi Arabia amid regional tensions",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJeDdmRzF5YldMMlkyZzdBMXd6Ql9Bd3ZoQk5WS1MyTlZJNUNJOTJhZE1jdlVBSkRuZGNVOHBSakx2WnZwejUyNVh0TTdsd1BTNjRj?oc=5",
+      "domain": "sana.sy",
+      "publisher": "سانا",
+      "publisher_url": "https://sana.sy",
       "language": "",
-      "seendate": "20261129T191347Z",
+      "seendate": "20261130T080650Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Myanmar Conflict",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYmNabHpxMjhkVTAtRWgtTG91VUJZY0tYRmNvZEFXQVRqbVpOaHM1YzlxcmNkYzkxUjdzNlpHWnp5aFMybnd3T3NkdVFUcTBmWWhncElPbEc1aEpwUjZlSHdQQk5uOVk0bnpTZTdENVF3SnVUUkJ6c1RWQmtmSzB6QmR6ZXRfUkprbXVzdG1DYVZLVEptOE5DdlgxUXd5VlY1WkxCWA?oc=5",
-      "domain": "www.wvnews.com",
-      "publisher": "WV News",
-      "publisher_url": "https://www.wvnews.com",
+      "title": "DW News. . Two people have died and dozens have been injured after members of the Bangladesh's banned political party, the Awami League, held protests in support of ousted Prime Minister Sheikh Hasina. Police report the two people were killed in clashe",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOazVVeTZMNzNKVTl5RDZ3TGtDR0dXNDVkODl0M0hVTlE1RXZGaEpUSUdMb1pGQ2VYU0NyaUkzM1djc2p3c0M2SFBFNG9ab2xNaDJEbkl6dXg3ODEwekJkaklVMjZVdldFSjJtV3MzTzZlVHgyckdGaUpRUF8ySklPZjRzdWNkT1VzZWF6RDQwUlFlYUpLTEhCSzg4a255djZ6WC05c2U2TGpGLTdOLUdjR284MTNIeVNORy1XWXhralRNc29EbmRlVjhTZkpnYjFSSlhxM2dIWnlKakl3ejVuaTl3?oc=5",
+      "domain": "www.facebook.com",
+      "publisher": "Facebook",
+      "publisher_url": "https://www.facebook.com",
       "language": "",
-      "seendate": "20261129T071402Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Pakistan deploys troops to Saudi Arabia amid escalating Houthi militia attacks",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9icGZ6VG5wZ0V3cGE1SWs5MGYwTnlkSnJiZ0dyRmxHRHY5NmJjRHlvNnlBQnJ0RWFyVS1qdU03X2MtQWpqOWRhdkF5NEJyV3VQU3hoakw2Mlg?oc=5",
-      "domain": "www.trtworld.com",
-      "publisher": "TRT World",
-      "publisher_url": "https://www.trtworld.com",
-      "language": "",
-      "seendate": "20261129T112409Z",
+      "seendate": "20261130T050020Z",
       "source": "GoogleNews"
     }
   ],
