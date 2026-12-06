@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-12-05T20:30:09.834118+00:00",
+    "generated": "2026-12-06T07:34:33.475038+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,7 +23,7 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "43"
+      "value": "42"
     }
   ],
   "live_data": {
@@ -35,17 +35,27 @@
         "publisher": "Reuters",
         "publisher_url": "https://www.reuters.com",
         "language": "",
-        "seendate": "20261205T140348Z",
+        "seendate": "20261206T012217Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzlyMTZTcnhnUnhlZDJ3Y0JlRGcwbUpDdmltUDVORkZJNG01RG5YRDFzR3JuQUZyMTVjdU1BdHRvQ21QWFl2SDBWbVJMSEQ0WnkxSmtRWUMwakp0RFpncEhKd2ZKM0I2ekJhaUkzRzZYbDBER29CUnFKMlNzNWE1N0V0d3ZCLTU4QzF5Smc5ODNBSXJSTUhraG96ZGx4YTBJMllzMlVR?oc=5",
-        "domain": "www.france24.com",
-        "publisher": "France 24",
-        "publisher_url": "https://www.france24.com",
+        "title": "Culture, Conflict, and AI: What Frankenstein Teaches Us About Moral Responsibility and Finding a More Peaceful Future",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jV3Z4cjNDRHY3eGxZM3dLUTN4ZHdkeE9LVGptaDZYMURnc1paWG94Wlg4VzZ2N0VvSEhWQXh1elNtMlJkU1YyWE11emJuVHdZRV9SMnA3Ylp1a2haRXVHaENfVkxQN29FbUtldkpn?oc=5",
+        "domain": "www.fletcherforum.org",
+        "publisher": "The Fletcher Forum of World Affairs",
+        "publisher_url": "https://www.fletcherforum.org",
         "language": "",
-        "seendate": "20261205T125937Z",
+        "seendate": "20261206T063314Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Satellite Imagery Tracks Ethnic Cleansing in Armenian-Azerbaijan Conflict",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJSb0FKWEtzaWxKSG9reU9zSmJkY2FERkZZY0ROMlo5cUNjY2FXWThwTndhT1NmWW9KeXpnWVFSZ2pJc1hWV0tiamQtNmtGem9tejNWM3R0SUw3WFhiVEg3REJrME52M3ROYmUydzRLN2RNNVhzbHp2QTdRRWlsM0VsQlo2YUtuazlkcUVUbWU0T2FEbEJlcHNuQXVBUldWd0pnb1FPVC03bGZSTkEyQ05Eb3lFeWM?oc=5",
+        "domain": "www.cornellsun.com",
+        "publisher": "The Cornell Daily Sun",
+        "publisher_url": "https://www.cornellsun.com",
+        "language": "",
+        "seendate": "20261205T231640Z",
         "source": "GoogleNews"
       },
       {
@@ -59,6 +69,16 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Implications of Global Conflict for Supply Chain Insurance Markets",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ydjlXdy1mc2w2bFNuemNoZWtNakN5NnVRUnhjYWttcnlXaWVHMjZELURSVDJPeXpvbVR0ZmQ2dHZ3dUY5LWljNUFTT3pVN040M2dqYWhXWGZaVU1YRzdlWVdmck0?oc=5",
+        "domain": "www.rand.org",
+        "publisher": "RAND",
+        "publisher_url": "https://www.rand.org",
+        "language": "",
+        "seendate": "20261204T133313Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Jingle Ball vs. basketball: The Pistons' potential NBA Cup scheduling conflict",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXVKNUZWcTVJamFiTWY2Q2tLQ1RpYTN5V3ZBSE1zUDFjeVRtcS1MZUpfSzdNRnFDeXFQbjdWTTNQVmhhaGV3MXVJM0lxc2s3QVdubzh0T01kM014VVpLWWFwRlR3VWlIM093ekJfcUN4UW9QQ0NYaWlyaWdDZUY1dDd2bVRYQzA?oc=5",
         "domain": "www.espn.com",
@@ -66,16 +86,6 @@
         "publisher_url": "https://www.espn.com",
         "language": "",
         "seendate": "20261204T141600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "When water runs dry: Conflict, survival and cooperation",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVllX1oxakRIcENvaDE0OWttM3NMTlFlaGh4S0FVdTJZbXRrOXFRaVNFTW9VSU9sbWVqejczTm9aTDVLY0prOUVMTUhHWWN0WjdTbWkwZmh3RVBmcWhOZDI5SDJvckRSMGdIMXRIVU9qQmozcU1ZSW1sWjNjdDJJLVJjT3NvbWlqVWxMb3RvNUpGbGVLUkU1dEdkZWZreHNmS2hUaWNnb2xnam1FU2c?oc=5",
-        "domain": "www.un.org",
-        "publisher": "Welcome to the United Nations",
-        "publisher_url": "https://www.un.org",
-        "language": "",
-        "seendate": "20261205T044520Z",
         "source": "GoogleNews"
       },
       {
@@ -89,23 +99,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "LTC Palestine - Gaza Strip Conflict Factsheet: September 2026",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSENnODAyWkpyMEd3UkdzRzNKOHNrNUVaeE5ZTjU2NldjT011NFl0YjVLRVN1Q3N1bUNkMlVYQU85eDFCaHlWVHBCODBublZWOGwyUjQzano1RDA2cklYdF9RY1RVLUNIQnE5NnlIZGwyVjlEOWp3aXBIVXV0alFzemlYaDFyZWpDOVNFamJtVzFEczN5UEFqT1VnUExQTE80NGZKdWdfTVRFeUZ3SGlrZnlRWWVNS0JHYlE?oc=5",
-        "domain": "reliefweb.int",
-        "publisher": "ReliefWeb",
-        "publisher_url": "https://reliefweb.int",
+        "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzlyMTZTcnhnUnhlZDJ3Y0JlRGcwbUpDdmltUDVORkZJNG01RG5YRDFzR3JuQUZyMTVjdU1BdHRvQ21QWFl2SDBWbVJMSEQ0WnkxSmtRWUMwakp0RFpncEhKd2ZKM0I2ekJhaUkzRzZYbDBER29CUnFKMlNzNWE1N0V0d3ZCLTU4QzF5Smc5ODNBSXJSTUhraG96ZGx4YTBJMllzMlVR?oc=5",
+        "domain": "www.france24.com",
+        "publisher": "France 24",
+        "publisher_url": "https://www.france24.com",
         "language": "",
-        "seendate": "20261205T034608Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Rotary Helps Anne Arundel County Students Build Leadership and Conflict Resolution Skills",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzVOV0ZLT3VJU1ZQYnlyRG0xWmtLdWdsbkgtb25oMkhDQlhNZDdxbUNldnRoSVVEcnByYlBrdC1XVHYyZTFuN0dqVXFkckUyU3RzZHhadGlwb0JHMGQ1a21Na25aUFJNTWRqZUJuVTlqWGtfSHUwcXFaNEdWVDNad0FPSE9TNWlOeDNreVBwV0N3TnhSMUhVdDhlaWNEZTE4LTVFcWgtX0dFWC10N19uVGN2MnJORktnU1Jsa3pGN2Y1Z2hlMG5kbw?oc=5",
-        "domain": "www.eyeonannapolis.net",
-        "publisher": "Eye On Annapolis",
-        "publisher_url": "https://www.eyeonannapolis.net",
-        "language": "",
-        "seendate": "20261205T150500Z",
+        "seendate": "20261205T125937Z",
         "source": "GoogleNews"
       },
       {
@@ -129,13 +129,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Thailand’s Deep South Insurgency Flares Up Again",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VYTU4SkpPdHZBSUpoSExvb2JudEdGelZqOWhmdE1rMDhzLVV3bFNPeklhSzRFTndvMHlvTzlkN2FYNE1vdF9BWnlqeF91QmowelJ6MHFzM0RCNmJrRHNUMjNKaVNpLU52bm9XblJXakJTX3RYZHBmR3FB?oc=5",
-        "domain": "jamestown.org",
-        "publisher": "The Jamestown Foundation",
-        "publisher_url": "https://jamestown.org",
+        "title": "When water runs dry: Conflict, survival and cooperation",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVllX1oxakRIcENvaDE0OWttM3NMTlFlaGh4S0FVdTJZbXRrOXFRaVNFTW9VSU9sbWVqejczTm9aTDVLY0prOUVMTUhHWWN0WjdTbWkwZmh3RVBmcWhOZDI5SDJvckRSMGdIMXRIVU9qQmozcU1ZSW1sWjNjdDJJLVJjT3NvbWlqVWxMb3RvNUpGbGVLUkU1dEdkZWZreHNmS2hUaWNnb2xnam1FU2c?oc=5",
+        "domain": "www.un.org",
+        "publisher": "Welcome to the United Nations",
+        "publisher_url": "https://www.un.org",
         "language": "",
-        "seendate": "20261204T213526Z",
+        "seendate": "20261205T044520Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Rotary Helps Anne Arundel County Students Build Leadership and Conflict Resolution Skills",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzVOV0ZLT3VJU1ZQYnlyRG0xWmtLdWdsbkgtb25oMkhDQlhNZDdxbUNldnRoSVVEcnByYlBrdC1XVHYyZTFuN0dqVXFkckUyU3RzZHhadGlwb0JHMGQ1a21Na25aUFJNTWRqZUJuVTlqWGtfSHUwcXFaNEdWVDNad0FPSE9TNWlOeDNreVBwV0N3TnhSMUhVdDhlaWNEZTE4LTVFcWgtX0dFWC10N19uVGN2MnJORktnU1Jsa3pGN2Y1Z2hlMG5kbw?oc=5",
+        "domain": "www.eyeonannapolis.net",
+        "publisher": "Eye On Annapolis",
+        "publisher_url": "https://www.eyeonannapolis.net",
+        "language": "",
+        "seendate": "20261205T150500Z",
         "source": "GoogleNews"
       },
       {
@@ -149,26 +159,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUtZdklCZmxnQWFkSE0wSndsS0hMd2x3TURRNk1vZGZWRzdEdG9OTFlhUjFFamlRWWE3Z3RaWmhvczkzUV9lZUluVW5vd2YzR0x2T2NSOEhPNkhYSE5CdTFock1IN2dETkNQemV0TEdEbXZjRDE3b3h6Tl9fZ1lRSTJYeGg3RWJHbkpXVjhSenh6NERWODZUZk9WeXoyVnc0Q19ZTjNaTU9SY1hRRWtTeDJuSGoxbVdNeFFWRGlBUQ?oc=5",
-        "domain": "www.thenationalnews.com",
-        "publisher": "The National",
-        "publisher_url": "https://www.thenationalnews.com",
-        "language": "",
-        "seendate": "20261205T125757Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Hezbollah vows open-ended protests as Beirut unrest enters 5th day",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaFBXN3AzRjFjazZmRS1vTXBzbHUwM1Z2MXo3Xy1iZmlvaUQ2bld3Yl9qMlFYYm14RldhblZwVUJqaWR3T1BmTkJXemZ0blN3VmM4YmlnQVl3M1NWZnJsQ0xPR2NaMmY0RWVSQTdHeVlOMkVzamVhbVhSbWI1Wk9RdVVwanZQMDFSUTNSN1I2VmUwTlVZQmwxNFlpekNQbmdvVlpPRG5KR0lSb2NuTS1yYQ?oc=5",
-        "domain": "www.arabnews.com",
-        "publisher": "Arab News",
-        "publisher_url": "https://www.arabnews.com",
-        "language": "",
-        "seendate": "20261205T133705Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "Severe drought conditions driving conflict between humans into a battle with animals for survival",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS2ItZi14SUF4cDVoUnp0X2hTc2ZVcGJqSzFRcGtVN3FRSllWLWc3MGRkMnIxNnJ6NmYzNTFtVlJUSWZoY3Y4b25YblloV0x6Tkg1RUFreG5lSmE2dWtmM0FSLVdFSHo0cUt5STVDWU1OWlNxQzhPeUxLanh1ZG1IM3lmZGZBai1yTDJoU05vdGkxcjNPNmJudDRYcEhWaGhHT2hVbGxVRFQwa2pGVjRQZE4tcHhNRGdjaklGZEV4RHJjeWxwc2oxLWdFYnNRSXc0?oc=5",
         "domain": "unmiss.unmissions.org",
@@ -179,13 +169,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "UK MI6 spy chief warns of AI threats, says conflict with Russia not inevitable",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZZ0k1TWg3cG1TR1U5SlRDVjhGQnFxU01BTFNZZ2pJSzJ4OEtQa2NkUEF1VVU4QkNodGd5WE9IODAzVTlELXVPS01vejhrTjk0QkpZdEtDODJNMThWQXUw?oc=5",
-        "domain": "www.jpost.com",
-        "publisher": "The Jerusalem Post",
-        "publisher_url": "https://www.jpost.com",
+        "title": "Children in war zones cannot wait for another anniversary",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1lmc2N1YkE4SnBEN1g0N2JYaVo5OE05eVhrOEptdTF1dHpmRUE1U1hrel9pakV2ZG0xSC1vY0ZKU0ROOEFuUTVvOWU2bzhjTXZkQWpWTVdoQVdvbG5TMmpmOUs5REZnSU1jM290QnM4R2ZrYlhhTURQVENrZGVIbHlOay0zYkVUcUtfXzh3U2JpQTA0enVJckZ2ZWYwZGRhTWVvdNIBqgFBVV95cUxNVDZNQlJObUxzQm56UEQ0NktOdlh5aW5XdjhsYjk2U05seDFFU2ViWTBpb3o0Tkhuc1U0RHhoUlAteXpEM1pIaVdIN3RpZXZxMy10RnlkVmt1TUx0Rkt6RFlEU3hMRjJDdlBESEwzekhHUm5Za2RrMlVrMmdMcWlNaklxUG1DWV85QWpLUFBFR09PN0JGQVFrOWxBSHFVbjJWVm9jdXNqeVlYZw?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261205T090126Z",
+        "seendate": "20261206T070710Z",
         "source": "GoogleNews"
       },
       {
@@ -209,16 +199,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "When water runs dry",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtSjRjLUt5SHU5aEdHYmhIUE5oWEhaMUxmaVl3OEQyc21tLVhvTGRuVzZzT1h6Y1NKS2FkNzZzSEFMbTk1bExoLWpMVEZhajFnbUxYT0xITXNPUXhDU3o2VGlCbkVjUQ?oc=5",
-        "domain": "www.un.org",
-        "publisher": "Welcome to the United Nations",
-        "publisher_url": "https://www.un.org",
-        "language": "",
-        "seendate": "20261205T051131Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "USG Frazier Welcomes Ministerial Adoption of the ‘Yaoundé Strategy’ on Children and Armed Conflict",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS3Jtb0phUEtKZWRublZaRC1jdU81Nm8taXRTMDlFVDdra0dnNUwwRHFoSk9aMVpBTTlnU21lYzVrOVd4ZFR0aTk3Y0FtWjZUZ2l6XzV1QTdIT2lWbFJfV3RkMjVsYTJ4bmxRNDRqWlBfakhNREFXdUkzNXdxREhhRHZrMUtEWnhOckdhRTh0SGNCMERjOG9BVTgwNDBnMm9BN2JpRy1DZVJ3RWdXeFI4bUc5a3huNTdtSVZFSDdDVUM5WF9zQW9jTUtJSzQ4UFE?oc=5",
         "domain": "childrenandarmedconflict.un.org",
@@ -229,33 +209,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Oklahoma Ethics Commission fines Seminole Republican $35,000 for conflict of interest violations",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ19Rb3ptb0VadFFNMVVORWhDak5TN21LRm42a1JQSmxwY1BZZm94TmpPalRXYmZDWHZPLVpIUHR5aTBxUlAwZWRqOWJYT3lIY0VnZmMwdjNIQ1lmQWVEeW9WQXFHQ1NBSTFqQkFMWHVQa1hsOUxKQ2hMLUpWTE9zdDY3MmVVbEpjbVJoMVg3R1dTTkgwOEJDcE5fdndoYmJXQXBvcDBTWXlMb0dvYXdxTmtraUlKWHNsNVh6cU9NVmRTVk1NNWFJU0cyUWlhZ1dWMXc?oc=5",
-        "domain": "www.kosu.org",
-        "publisher": "KOSU",
-        "publisher_url": "https://www.kosu.org",
-        "language": "",
-        "seendate": "20261204T211130Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR1M1UFVab3ROTFJFQ3F2eXMxclpMLXFQSTA2VkF6U2NpTzRaNjV2MmZ5VUg2OFZORkJ0SUZPSzFmLXJ4T2RzWFdOYzlOcmF2cjROckpBV2thUllTa0NWZU9DaHY3c3hVZDlPVDkxVXNhUnVTRUNaX2tmWVdxRmhiekt4OTFLVVIyemFrZ3ZqMnFRQW5ycnVKY2FIbjA5QkREREdFLWNnWnZJLVHSAbABQVVfeXFMT1pfWDBENWlEcTRpVFVoc1B2N25pdUVTZVdncC1pZFp4QXNNdkhFeTFJM01yZ3lCR2xtWXZhV2lGSWY1SmsxRE0wczFlOEFwaGduaXl2aHhZa1Bkd1V1aU52MFZ1SV9DUUZhQktuM19rQTEyam1JRzJocXdSbU85eW1nNWltckNPTG1lQXBlRjFpazZ6ajVNeFNROWtBeVZxR05vWlN4ZlJ1Qkt1UEtmekk?oc=5",
+        "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTVdMRDZwdld6NWlhMEIzNEJoSVdNSjl3TkRMbFVKdXRnZG1FV1FmbDdCZ19rczRXeDNLM3Q0RWIzTGozRnN0LXc2Ri1EaU9WdjNmV0hKd1R5Ql9oNlJoT1g0OFJidHVaQXZYQzBoZnVPMnR3THFQUGRkTDJvRnpHYnpTeEFFc29RckRGQVpWeXBoVkt4SWEzQmRpdUd5d1Vqc2VTbHc4OThWeTA1Y1ZQR2o5d3JfQdIBuwFBVV95cUxPdDEyd1QzQlpaVERLQk5URUZlNEtWaWF2MmJiajEzVU9wd3VIbHNiVC1hNVFWTnd0VWV0el9TVDd3OTZHNF8wSDVHbC16MUx4MFRrUnlCS1YzVmNkalZVX3NCVVV3eWM4Z1FPVmdYek1JRTVmQ1BiY1J1NVl0VGNkQjh0ZGZZaGRwWXRWSWpRcm5zWU9zU3BQbkpPWjl2WU9LQjZzdE1IMDNGUklrZWZKbFlNb0t0UFVqZVFR?oc=5",
         "domain": "www.aljazeera.com",
         "publisher": "Al Jazeera",
         "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261205T191801Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Hamilton County approves East Brainerd sports complex despite conflict with growth plan",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcmRHNUJwczRYRXZwc2FNMFR2ZkpUVGhwMzF6NzFsWkJGUUU0S0FVNENXU0FjZlExbkd6Tm5vcURsZkw1NjdJNUhjQkpJSjh6YjBUTDQ0MDVoU0x5eWVEMjZGVDJIOFNwV1FmdjRtZ1g1ZTdlcjJqYmEyNjJ6d09CWGl0MFBCcXJ2Z3hfYlJCeEx4Y2VvQURLM0g0SXE1Qk5ZaE1HNU9hemFNRGNxT2tmR0JCWWMxeVRjT3FmcDhvSldKVHFFSzJnTGN2QjJsc3RFdmc?oc=5",
-        "domain": "www.timesfreepress.com",
-        "publisher": "Chattanooga Times Free Press",
-        "publisher_url": "https://www.timesfreepress.com",
-        "language": "",
-        "seendate": "20261205T005153Z",
+        "seendate": "20261205T235559Z",
         "source": "GoogleNews"
       },
       {
@@ -269,53 +229,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80cVlnaXdJUEZkX3k5N3dOX1A3cWJnZzlJSkJ2d1JlcFlISHc2UmZrMy14YlNBd09zRXZ0dGpPMmdwOVdmM0tITEJwS2hPR0pIcjgwNEtWLWxNTlZSZmFrQmtB?oc=5",
-        "domain": "fews.net",
-        "publisher": "FEWS NET",
-        "publisher_url": "https://fews.net",
+        "title": "KNF’s rise: From ethnic rights movement to armed insurgency",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQXJTVDBOTmN1cXRwTWpFU3pXdE5HQ2R0bFNIZUxSZl9hMmJJUHh2RTBMcy1WLUNQVGFwNldxY0RnaS1ueUt5WGJCdXBQOUpGbl9Ya3gtZnRGcDhzVUowV2Q0Z3dGcHBmMnlGSXZ4VzA0bmJic2lnTVBMaE1HaUg3TkRtUmQ0MDlGY1ZvMmZ4V0I1a05SS2Nr?oc=5",
+        "domain": "www.tbsnews.net",
+        "publisher": "The Business Standard",
+        "publisher_url": "https://www.tbsnews.net",
         "language": "",
-        "seendate": "20261202T224715Z",
+        "seendate": "20261206T024323Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Closing the Gap Together: Partnerships and Financing for Water Security in Fragile and Conflict-Affected Settings",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMHFDdVZuNGdkMjNENElaaWsxRnI5WThUbDA1UUxoa19FV3pZcFZLVnZmZ2ZCblFWM3c0WFFsWFZMSkJKZk5Rb25fQnlzNGFUOG9GaElBWGtXbmxKblRpMVhzVkVmVFZod284bk1BYm5PZUpZMVcwLS1qRXZBMmR5OG9rU1ZMeDBJdlBtRTVtaXBWWXVDc1c4UXE5RTdvWlp3Y3JUblZvSndsUEtVZUktcEhzcmpyeWVpZDJjMU44dV9UTURVMHBNSDc2Q0NvaTl1SzdKMWFwSnNJM2ZCU3RxQVV3bzcxaUxJUHFkOTJRcVY4MGotVUhORGVEd2tzaFNwYkItbFhFTlhvR29TUm4ya1NjQXJJN1lpMEE?oc=5",
-        "domain": "pmnch.who.int",
-        "publisher": "PMNCH",
-        "publisher_url": "https://pmnch.who.int",
+        "title": "Oklahoma Ethics Commission fines Seminole Republican $35,000 for conflict of interest violations",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZ19Rb3ptb0VadFFNMVVORWhDak5TN21LRm42a1JQSmxwY1BZZm94TmpPalRXYmZDWHZPLVpIUHR5aTBxUlAwZWRqOWJYT3lIY0VnZmMwdjNIQ1lmQWVEeW9WQXFHQ1NBSTFqQkFMWHVQa1hsOUxKQ2hMLUpWTE9zdDY3MmVVbEpjbVJoMVg3R1dTTkgwOEJDcE5fdndoYmJXQXBvcDBTWXlMb0dvYXdxTmtraUlKWHNsNVh6cU9NVmRTVk1NNWFJU0cyUWlhZ1dWMXc?oc=5",
+        "domain": "www.kosu.org",
+        "publisher": "KOSU",
+        "publisher_url": "https://www.kosu.org",
         "language": "",
-        "seendate": "20261204T221653Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Partnering for Impact: Education and Skilling in Fragile and Conflict-Affected Countries",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSkZWdmdJbTk2b0lOcjNmYUUxY2QxNnJ6RFhjQVpqVGtVaEswVGpvRWdfVUlwcllFYWhtYkJCcWl5R2N3TkdydFFKRGpESWZIcHJ1TGNWejJyZ0I1ZDlic182S3dXRHRqcXNjSnB5bzJXNkFUQlVFdWoyQ1JsSVJjLVZTWVB2WUJVS2VTOGJCd0RnaUUzTXhfblE5Y2p6UzF1T3ppX0pkbzlKVFJ2em5Qc3lnODNXS1Q1ZXhQWFI3NGs3UQ?oc=5",
-        "domain": "www.worldbank.org",
-        "publisher": "World Bank Group",
-        "publisher_url": "https://www.worldbank.org",
-        "language": "",
-        "seendate": "20261203T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "MI6 Chief Warns of AI Threats, Says Conflict with Russia Is Not Inevitable",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVG1YNlpxYzYxd3R4dWpFUm9ZRnlxclA5UTF4cE14eUl2QkRhNVpQWmFyQXN2MXRXMDRKQ0ItVVo1TlpxdjBhS3ZMTXFubHhMWVI4OW5CRUFWa29TX3RNQlI4X0wzTnZYM0VqWGpsb1F6QjFKblhUVDh2eXRpUDNkanZRN0p1S085LWN4X1NLR0NYTnhha0VkWk9Hd2hEWlZYdWdhS3I5UEhGNE9vUGd2Z1p3?oc=5",
-        "domain": "moderndiplomacy.eu",
-        "publisher": "Modern Diplomacy",
-        "publisher_url": "https://moderndiplomacy.eu",
-        "language": "",
-        "seendate": "20261205T100427Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Yemen catastrophe warnings, Israel’s UNRWA hitlist, and unrest in Papua: The Cheat Sheet",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSU55Y2xPLXFEX3dqT3VIcERJN2ZyejJ3ckxPU05Ra1JkVWtMQnpsWl9iNlk0eHNVTUlabERmaGZqV0J0eDBVak9sZVVTMnFuWHFEMmg1XzRhdUxlYlVNdDFaaWdXT1NwSjQ2bkhPLV95VkY4TldWQXMwNXlmQVd4MUlRZDU5MWFaVGNrM3o1cVo0ZVpyQ3ZKQTdUdzVxM2J5d3JRem5vLU12azM2LWUzV3VDb0FxMjlfZ0luQkM5LXc?oc=5",
-        "domain": "www.thenewhumanitarian.org",
-        "publisher": "The New Humanitarian",
-        "publisher_url": "https://www.thenewhumanitarian.org",
-        "language": "",
-        "seendate": "20261204T155059Z",
+        "seendate": "20261204T211130Z",
         "source": "GoogleNews"
       },
       {
@@ -329,123 +259,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONzE0UmxVOU1pU1B0WFFMRG9CM3VqQlIzbWxGOVVwMXlPVE9la1ppLUYyYjVtNFRkSjhuY2hKWWtnNURkVl9NZzQ5d1ZwMnphZ3hYREdudUdpVV9wdWVlRms5aHVhbWc4Yk9PT2JGX0VLX25saHVSeEVPQzF4dDcxVUY1Q2tHNkY2QnRDbzNaNU9kUHlpbGV0QW5McFVmTGJSYm5YX1VUQjJCVGszV2Zj?oc=5",
-        "domain": "www.bloomberg.com",
-        "publisher": "Bloomberg.com",
-        "publisher_url": "https://www.bloomberg.com",
+        "title": "The convergence of the 2026-27 El Niño and conflict on acute food insecurity",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80cVlnaXdJUEZkX3k5N3dOX1A3cWJnZzlJSkJ2d1JlcFlISHc2UmZrMy14YlNBd09zRXZ0dGpPMmdwOVdmM0tITEJwS2hPR0pIcjgwNEtWLWxNTlZSZmFrQmtB?oc=5",
+        "domain": "fews.net",
+        "publisher": "FEWS NET",
+        "publisher_url": "https://fews.net",
         "language": "",
-        "seendate": "20261204T094111Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVVJLaVRPYU9pSy1GSksxd1RPSVlKUktobE8xX0E3VlY2TDFsWXFsVi1JN2R3bC1JSlVGUEQ4TGJBbEJ1RWI0QkRJaXcwbUxtQ1NBdll2d1hjR0JEeDk4clJ2ZV9VRFFxUnQyaEF0ZWdMSkRGakxXQjYxZTR2bFFNSlo0VXJmVXZETXdmdGRCeHRNMUtoR201eGRmTkhhR1dVcGlFcG9YVk4wb3dGWG9YX3dR?oc=5",
-        "domain": "www.theguardian.com",
-        "publisher": "The Guardian",
-        "publisher_url": "https://www.theguardian.com",
-        "language": "",
-        "seendate": "20261202T180600Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEZyOU5mMEhlS1FWNDlRdTR3R25DVTJNaFRlT0xIOWpyOUs1dG9DTUxETjNjcXh4TjhjQUg3V1BxNXBMSDlCZ2Z0bmI2V2NGc0RHRWE1YWFLMFo3Nk9Gb0ktQlR1clFLNUtodjVlcEdOVFhkckd3ZWJ1Yk03clluR3Y0eEswQWVNQmhTNUctRXVHcThVV3BuYmppNjgzSHJ4cGFrOXoyZXU4a3RqcEhNRG4zZzVNUdIBuwFBVV95cUxOTHluY0Y0OUFEeHpjeXVXVmk0TkpiTmNySGVCUUgtbmRkdjlYUk5hNkt0elJQYkNwdnU2X0lHVHlNcWtpUWZRMDVqZWxMTGVFeGw1Rk1oS0JXUkxRNjlleXhJVm1HdVM4b1Q3VXNWLVNHX2tLSDFfZ1d6cG9PRFpDdFdXWVhldUNXbFpoY3BiWXVxRmhUR2huN3FpUTEtV1VYVm5hampOZmpORjNBMEFZb253MkVfT0xKS1lN?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
-        "language": "",
-        "seendate": "20261205T183518Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Supporting Connection and Conflict Resolution in Beaverton",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2ZrNGZyODEwT01nclNRaklJcUhhcDAtREx6ZGZCTEZZUDBITDJCUUhOeGRQLWc5UHV0d0NyMy1KdEFpZkN0SzVPZTNGc3VlUWlQdmRPbFVvVGNiVmhHeUFRNF90Vm5zczdITXpkbng5U3FGazQyRV8zMkRZbHJENFlZdkdoemZPbEhpVURsTmpBR2k0?oc=5",
-        "domain": "www.beavertonoregon.gov",
-        "publisher": "City of Beaverton Oregon (.gov)",
-        "publisher_url": "https://www.beavertonoregon.gov",
-        "language": "",
-        "seendate": "20261124T080000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "‘Hunger Games’: Possible Closures Spark a New Phase of Conflict at The New School",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FNy1WRkNsRHAtMGh2VDcwZlRlWEg2NkhZOVhuNVp0bEtaaTBrdDR1ZVNKZXN4SnBaUTF4YUNFY2w4UmRlc1RqNExESkdkRjM5dG9IWFV2OF9FeDR5TTJvazhhZk1MN3JLQUY5REdhYUZJUQ?oc=5",
-        "domain": "www.chronicle.com",
-        "publisher": "The Chronicle of Higher Education",
-        "publisher_url": "https://www.chronicle.com",
-        "language": "",
-        "seendate": "20261204T215220Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Is the West really moving toward an \"inevitable conflict\" with Russia? The head of MI6 responds",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNlJidlRRZXhwRDF1MkpDRVYtbHRGNmxoNWtxWGVmNlh1ZmZEU0xlaXd6VlFpTGNkcHFJZTFkNkhKUi1URGs3NkpHTzRTbDJoWU9KV0dLRGhWS3VJNjFFRXk3ejVURWJyRU9hUHJjR3AybjhJdERHZTFweUxMdWhKZEo4UHRLTHVtVmIwOTdxdE1VUUxkU1EyMTgxYXdxTjBmWFZ5V1pJWFVsWl9zSzJQcS1HYXZfd9IBtAFBVV95cUxQUmNOMldaZ09KMmtSSjc4VHVWVnhiV2hUOWVJQVpMTmJ0WlBPNFM1cTUxLS00eXBFNlNpZVU4ZHJURFJFbXVSendqaGg5NEgwdDVaQ212ZkczYXlyb004dzQ2eEdvSTVIMnhYVXl2QnZnS2R0S1VCNDdWeGFMbWc1MndtTXJNT2NJaTctTGJsZ014ek44S2h0R1loLWRNRmhMTEJfNC1URUEyX1F2VnVBNDhWSTk?oc=5",
-        "domain": "unn.ua",
-        "publisher": "Українські Національні Новини (УНН)",
-        "publisher_url": "https://unn.ua",
-        "language": "",
-        "seendate": "20261205T143523Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Conflict in Middle East creates conflict in Westchester County community",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdktnREdhamRqdFQzSlY5UlNjVEZEVDk2MnNhcXpBOVFWN1JnaTQwSUFvTk1wRkpiQjltY1ZmaVpFNHZCb1k4V1ctTEpRRGVra0dPMlpJdkM4amVMZGNqOXY2bmdvbWZwLW5QakZ5blZjNE53Ui1sVjQwRVFNMUVQQk9oRW5xbC00SU4tdEM2bDNOYW1uWHZVR3JsX055NGdjZVU1YnpDWQ?oc=5",
-        "domain": "hudsonvalley.news12.com",
-        "publisher": "News 12 - Hudson Valley",
-        "publisher_url": "https://hudsonvalley.news12.com",
-        "language": "",
-        "seendate": "20261204T223847Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Consensus or conflict? Georgia’s new political order gets its first test in Athens.",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWFaT25hT3lQTGZKbmpQMmI2eUprR0NnYkxTY25OWk1oLVBSSURLb0FOUlROZHJpcldLSG5RNDdqZEx6b2RiOHFmLU9LZGh1RjJTYXlxX3l4Rkxxd0xOOXhHdjcxMGRMRXA2LXVuOWFrRm42QjB3U19iaV9oaE14dk5nenFZUnh0YUR1Y1A3RjFfUjZ5ZDM0OXFUZ0RUZTZCRWtqNV9BeC1PNjNWbzlzbk02U1BpeWs3OGc?oc=5",
-        "domain": "www.ajc.com",
-        "publisher": "The Atlanta Journal-Constitution",
-        "publisher_url": "https://www.ajc.com",
-        "language": "",
-        "seendate": "20261204T100000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NHdYQzRfaU9pQUh1WklIOGt3aGt6VVhsRXhmaUpnOEQzNi1HRjFiSlE0ZTF6MEdzV1YzTnN5YktTZ2ZReExiNUlFMXdVVURyN0s1LVFfMjhybm8?oc=5",
-        "domain": "www.bbc.com",
-        "publisher": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "language": "",
-        "seendate": "20261201T174729Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
-        "domain": "apnews.com",
-        "publisher": "AP News",
-        "publisher_url": "https://apnews.com",
-        "language": "",
-        "seendate": "20261204T102300Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "UN chief meets Iranian, Qatari foreign ministers, calls for negotiated settlement to regional conflict",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTFlVd2FwNW1YZWx1SUQ5RHN1ZVdxbjB6ZE9WdVcxRk01Zkk5dGhLMEg3M2JaZVN5UE53NWtXRjRLM0NyRVZDNmhSclFyMVpsaWdDTXJ4SzcyX0M4b3NFYzdBSG5OdEE3MVpqdEo3U0YyaVhxRXppUFJHby1SajFucXpfQW5mZTRVaWM3ME5ScWFPek02UWZPX2lHMnd1LXl2TnRGWUp4bGVXTW1OMXkzSDVoZEFxbzJ2ME5DZWx1VDB0b0dnRXVVODU4cEFtRC0weVpudHl3?oc=5",
-        "domain": "www.aa.com.tr",
-        "publisher": "Anadolu Ajansı",
-        "publisher_url": "https://www.aa.com.tr",
-        "language": "",
-        "seendate": "20261205T165003Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Stakeholders seek lasting solution to recurring labour unrest",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUDAwajBxNXBQNVIyMWdLX2dRRWlmZjcwOVIxS3lBdXAxenBKOE9MZi1IaHJIcnhCV2lYbF9xdjQ4WkRQb0V5UGJhYVRTeGs4V09KNXJxWW5xd1RDWWpKRFRrZFVtZVdENU50SWdkZkljckJvOFJsbWZBTERrQm5rM3RkTWRtQ3I2WUhfYk8xR05uaXpsVEFubFVhLUNaWnFKd0RUWTZKVjYtUQ?oc=5",
-        "domain": "www.newagebd.net",
-        "publisher": "New Age BD",
-        "publisher_url": "https://www.newagebd.net",
-        "language": "",
-        "seendate": "20261205T165742Z",
+        "seendate": "20261202T224715Z",
         "source": "GoogleNews"
       },
       {
@@ -459,63 +279,223 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Lancaster County District Attorney rejects conflict of interest rumors in Warwick School District dog case",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONXl6REJYVHd1VzVBVkZhdTRpTjlkWTNPM0k3YUl3YmtUTEo0Y2otS0x2d0UxVndkXzllWWxTbE9PLTczVEJyOWd6bjB0RUNnX19EYmlEQ2pSaTBCWWZiVC1hY3JEQ3BNSUxDWFREQk52TGsxMXoxQm5Uam5ENm4ySF9xcGJOREJEWEd1bXNSdGRFNjJfNnNjaDhsWjFEOGEzaGlDTVRfX1pFajZBMkQ4ZjNVVTV6VWp5TTBKaFJXalZEZDBUMUlONUlfajVXRlVmSkxsT0VFX3FOVVBQWFdr0gHkAUFVX3lxTE1NLXhHRFFNRmxXRGpGLW9jb1pVVXVaZjhrbDQ5SC1iNFZpWXh6T1NnVl9UMzJqNDB6TW9xLXJlTU5BX0NDMlo0LXVUOERJc0RVSmVVWEIxeEtuaktyQmlkOWN4bHpNeWlHZ3BObHBoZENSZUFFS3BiUXpnRXhtaXpYdkN4ZmpmdXlfSnlWRWtLVFRQSmVvcnluT2FjWWpmMHdWYnVVM0ZmY19CcWZLTmdRbVZJWmVHM2xKMk5LNFJ1dU5XSTNrenhlTWVxYk8zX3NfQWdjaXlQa0c5eFBkUGtkRGZPbg?oc=5",
-        "domain": "www.abc27.com",
-        "publisher": "ABC27",
-        "publisher_url": "https://www.abc27.com",
+        "title": "Yemen catastrophe warnings, Israel’s UNRWA hitlist, and unrest in Papua: The Cheat Sheet",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSU55Y2xPLXFEX3dqT3VIcERJN2ZyejJ3ckxPU05Ra1JkVWtMQnpsWl9iNlk0eHNVTUlabERmaGZqV0J0eDBVak9sZVVTMnFuWHFEMmg1XzRhdUxlYlVNdDFaaWdXT1NwSjQ2bkhPLV95VkY4TldWQXMwNXlmQVd4MUlRZDU5MWFaVGNrM3o1cVo0ZVpyQ3ZKQTdUdzVxM2J5d3JRem5vLU12azM2LWUzV3VDb0FxMjlfZ0luQkM5LXc?oc=5",
+        "domain": "www.thenewhumanitarian.org",
+        "publisher": "The New Humanitarian",
+        "publisher_url": "https://www.thenewhumanitarian.org",
         "language": "",
-        "seendate": "20261204T162215Z",
+        "seendate": "20261204T155059Z",
         "source": "GoogleNews"
       },
       {
-        "title": "District attorney's office denies conflict of interest with investigation into dog's death",
-        "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNanJFUVd6UlhWMGpTdWZ5RHdjYzkwMWlNRWJRUDVZRExNSXZFX0Y5ZjI0M1c5VW1CMEttdFE4NldrNF9BNjlTUGdJYmFYeXptM2FWR3NHcDk4VlN4VWJpcnNybUhwRElKaWYxalFXN21nY3ZhQzJmMGhGXzhyX0hITXhVVk5FT3hKaGhuN3RKNnJKSk03SEYtcXdoY1lncm05WHNEZGV6SGwtU29jZmU5TURncGpTLVc1LW11MnVwZzViYTFMRDBzYlZ2N2dSNUdKWnNfZHdfbmRONXFXOWFXUnYzdmFmUW83ZmpfRGVSdnF3SWx1bGpUVmwwbjYxYzRyRFo1M2FydEtIT3BkMERpSl9QN0lWVE4yc0pFc0tDRWkzWVpyWkpIZThQaUdpME1x?oc=5",
-        "domain": "local21news.com",
-        "publisher": "WHP Harrisburg",
-        "publisher_url": "https://local21news.com",
+        "title": "Prabowo Seeks to Contain Papua Unrest as Deaths Climb to 62",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONzE0UmxVOU1pU1B0WFFMRG9CM3VqQlIzbWxGOVVwMXlPVE9la1ppLUYyYjVtNFRkSjhuY2hKWWtnNURkVl9NZzQ5d1ZwMnphZ3hYREdudUdpVV9wdWVlRms5aHVhbWc4Yk9PT2JGX0VLX25saHVSeEVPQzF4dDcxVUY1Q2tHNkY2QnRDbzNaNU9kUHlpbGV0QW5McFVmTGJSYm5YX1VUQjJCVGszV2Zj?oc=5",
+        "domain": "www.bloomberg.com",
+        "publisher": "Bloomberg.com",
+        "publisher_url": "https://www.bloomberg.com",
         "language": "",
-        "seendate": "20261204T181324Z",
+        "seendate": "20261204T094111Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Regulators Keep Iran Airspace Warnings as News Reports Conflict on Tehran FIR Status (5 December 2026)",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9yaVIwRDgtX1NIWXZRTEszV1JPaU9QbGlScUl1UzBPQmN3WlRZVUI3T1QxWE1FbDJIMnlSeVFPbUhLbzdkWGV2LVd1aEpHVkZMSDFTRUpqSkVPRDNzVjhxX2o2V1ItX0pVc1g4TTFrbVNLeVU?oc=5",
-        "domain": "avi-go.com",
-        "publisher": "Avi-Go",
-        "publisher_url": "https://avi-go.com",
+        "title": "Supporting Connection and Conflict Resolution in Beaverton",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNU2ZrNGZyODEwT01nclNRaklJcUhhcDAtREx6ZGZCTEZZUDBITDJCUUhOeGRQLWc5UHV0d0NyMy1KdEFpZkN0SzVPZTNGc3VlUWlQdmRPbFVvVGNiVmhHeUFRNF90Vm5zczdITXpkbng5U3FGazQyRV8zMkRZbHJENFlZdkdoemZPbEhpVURsTmpBR2k0?oc=5",
+        "domain": "www.beavertonoregon.gov",
+        "publisher": "City of Beaverton Oregon (.gov)",
+        "publisher_url": "https://www.beavertonoregon.gov",
         "language": "",
-        "seendate": "20261205T163926Z",
+        "seendate": "20261124T080000Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Sexual violence in conflict is underreported – prevalence rates double under our surveys",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnV3LXNzUEtYLUpMQndzZ2c4ejJNOU84S0ZyRjAzWnBSNlJYbU1DMkx5SHBKem1TOFMtaFR0c2tiTjE5VExkRFBodXJIeHM0Ullld1gxbVdQdzVJQm1ZaXE2YTZkVEEwOHhqdHIzXzloc1EyVUlQcWJPQV8xSkllVVYtR1NNa0lXcnFkaGdUb1JxeXRidHJ6T0dQS3YxME5GbHRNOER3VmRvNk1wNmQtNm9Gb1pWUFNpQVIxckdn?oc=5",
-        "domain": "theconversation.com",
-        "publisher": "The Conversation",
-        "publisher_url": "https://theconversation.com",
+        "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmZQZ0xMZThwSDRNcGRHTzdwUGNWU1ZjeHJGX0NKYnlKLWRZaUxlc2Z4QkpTN3RSLWZjM2xpaDQ4MFdUQnBhcEktT2JNQkVWQVVoWXNuVHRkdkVKWF9BQ2JBNEJzM3VLbVg1N0hVelBiR3ZEWXdCdGszeDVxN2RKV0hDYVI5XzlrZWZ1UTVrVkJ3d0dNZTlWcER2eHU5MnphbVBXeS1qZDBHQdIBrwFBVV95cUxNZ3pXYi1iM2xyd21CVFJjeklVQ3V5djNSZzFEVWRhRFdYRDA4TjAyUjhQQl9IWmJWU0NhVHhUZ0RiZmJBbWlPY25hX09kWUJMVXBIcmRCcEJPOUloempTTVZGVHBmb1l6Y1NQVkFRaWV3OXY3ZDk5dC0zVWdBZGU0U3BXUXdkbG9mQlZIRE5ST19OdlRGSDBiM245TXctSXpPNHVScTF1bXhVVzBEY2lz?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261130T133640Z",
+        "seendate": "20261206T021957Z",
         "source": "GoogleNews"
       },
       {
-        "title": "German general says Europe has two years to resolve Ukraine conflict",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMW55TExmcWx0LXE4X1NBRld1a0tZNFN2Q3djVHV1Yi14dkZReVlhaElYYVZod0o2ZkpzNm9zTWtlamFvR3U0WVhqUHl4bm1KekdIdlhxZjNkaVlCaXZ2cXVuYXB6XzJjUWYxeVZLSU54RkdQNk9yc1R2UWIwOHVSd0Nsc0dEejVWOUZtdFpKeXZtRy1rWFFfdldWRFRxSkd4QlUteXNHU2FxdWVsc1E?oc=5",
+        "title": "BBC to launch review of its coverage of Israel-Palestine conflict",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVVJLaVRPYU9pSy1GSksxd1RPSVlKUktobE8xX0E3VlY2TDFsWXFsVi1JN2R3bC1JSlVGUEQ4TGJBbEJ1RWI0QkRJaXcwbUxtQ1NBdll2d1hjR0JEeDk4clJ2ZV9VRFFxUnQyaEF0ZWdMSkRGakxXQjYxZTR2bFFNSlo0VXJmVXZETXdmdGRCeHRNMUtoR201eGRmTkhhR1dVcGlFcG9YVk4wb3dGWG9YX3dR?oc=5",
+        "domain": "www.theguardian.com",
+        "publisher": "The Guardian",
+        "publisher_url": "https://www.theguardian.com",
+        "language": "",
+        "seendate": "20261202T180600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "MI6 chief warns of difficult times ahead as AI speeds up conflict",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFE4WkdNRW9IU1FpTHpzSlNIU1VobDc1R0VTSVowWG5EaUlvWVJTZl9aalFjWmQ1X0RhZlE3bTBvUnhQOWR4dmE4X3Nkb2VzSnJueXRlS2QtOENCZkVhQVhlelk5YnVQQ0s5YnBPOVpsNXBmc1dIMVYxVkl5eDJ0Q2hSODhJSExYZmY1T0paN2hvTm1YaUU4TXJ1cnZSN3VhNFR0ekNJYw?oc=5",
+        "domain": "dailynewsegypt.com",
+        "publisher": "Dailynewsegypt",
+        "publisher_url": "https://dailynewsegypt.com",
+        "language": "",
+        "seendate": "20261205T173209Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUtZdklCZmxnQWFkSE0wSndsS0hMd2x3TURRNk1vZGZWRzdEdG9OTFlhUjFFamlRWWE3Z3RaWmhvczkzUV9lZUluVW5vd2YzR0x2T2NSOEhPNkhYSE5CdTFock1IN2dETkNQemV0TEdEbXZjRDE3b3h6Tl9fZ1lRSTJYeGg3RWJHbkpXVjhSenh6NERWODZUZk9WeXoyVnc0Q19ZTjNaTU9SY1hRRWtTeDJuSGoxbVdNeFFWRGlBUQ?oc=5",
+        "domain": "www.thenationalnews.com",
+        "publisher": "The National",
+        "publisher_url": "https://www.thenationalnews.com",
+        "language": "",
+        "seendate": "20261205T125757Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Turkey can mediate Libya conflict and protect Eastern Mediterranean energy interests, says retired general",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPQ0dmN215bFRSd19JWVNQTkViWVBVRGs4VUlzU09PYzhPM0NEVmY4Y25LWGVFWWY0Z2gzSDgyYVJCX0VYVE5tRzZ6LUp5em1ucEVJSWFkMlEwVE5OQTUzODlUeFFnOGx3M05qcXVrbnYzVjdnNDBScU5Pb1diQ0xNaVlISGJWaTdxWHNSX3ZkcjZOMHZ4dWlwQ1dTaXFYZkpNUzN5TnFTclV1djJwMGZwbWhMV3JVZmNwUk9ab3VVWnJHM3VNaHUzNEgtbmhkcUs3d3ZDWm50dEpOVDdjQWpvZHc3SDhxbzA?oc=5",
+        "domain": "ssbulten.com.tr",
+        "publisher": "ssbulten.com.tr",
+        "publisher_url": "https://ssbulten.com.tr",
+        "language": "",
+        "seendate": "20261206T062457Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Closing the Gap Together: Partnerships and Financing for Water Security in Fragile and Conflict-Affected Settings",
+        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNMHFDdVZuNGdkMjNENElaaWsxRnI5WThUbDA1UUxoa19FV3pZcFZLVnZmZ2ZCblFWM3c0WFFsWFZMSkJKZk5Rb25fQnlzNGFUOG9GaElBWGtXbmxKblRpMVhzVkVmVFZod284bk1BYm5PZUpZMVcwLS1qRXZBMmR5OG9rU1ZMeDBJdlBtRTVtaXBWWXVDc1c4UXE5RTdvWlp3Y3JUblZvSndsUEtVZUktcEhzcmpyeWVpZDJjMU44dV9UTURVMHBNSDc2Q0NvaTl1SzdKMWFwSnNJM2ZCU3RxQVV3bzcxaUxJUHFkOTJRcVY4MGotVUhORGVEd2tzaFNwYkItbFhFTlhvR29TUm4ya1NjQXJJN1lpMEE?oc=5",
+        "domain": "pmnch.who.int",
+        "publisher": "PMNCH",
+        "publisher_url": "https://pmnch.who.int",
+        "language": "",
+        "seendate": "20261204T221653Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Consensus or conflict? Georgia’s new political order gets its first test in Athens.",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdWFaT25hT3lQTGZKbmpQMmI2eUprR0NnYkxTY25OWk1oLVBSSURLb0FOUlROZHJpcldLSG5RNDdqZEx6b2RiOHFmLU9LZGh1RjJTYXlxX3l4Rkxxd0xOOXhHdjcxMGRMRXA2LXVuOWFrRm42QjB3U19iaV9oaE14dk5nenFZUnh0YUR1Y1A3RjFfUjZ5ZDM0OXFUZ0RUZTZCRWtqNV9BeC1PNjNWbzlzbk02U1BpeWs3OGc?oc=5",
+        "domain": "www.ajc.com",
+        "publisher": "The Atlanta Journal-Constitution",
+        "publisher_url": "https://www.ajc.com",
+        "language": "",
+        "seendate": "20261204T100000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Hezbollah leader vows protests will continue as unrest in Lebanon enters fifth night",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE82d3dBVllfQmp1MXRSRHZxYm1iRGlJZlp3STAxRTVIck5zSFpFOVR1SkxLWW5BcXI3cEJkVUlkR21CeFdCX01YMVVpNWlQLTFLblZFMkZ5OFhEN3dQOFhBOVl2d1BNT0HSAVxBVV95cUxQcE0zajV3aFEtelhMdWNyaEpPcjAwcmpfTEJfOHFpX3VKdjlRN25rMS1SUnZoOTZ2bTdDcVh1SkZ4eHBTdlhieFBhNjJQMDF6UE9POWY0N1F5cjEtTg?oc=5",
+        "domain": "www.modernghana.com",
+        "publisher": "Modern Ghana",
+        "publisher_url": "https://www.modernghana.com",
+        "language": "",
+        "seendate": "20261206T034000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "‘Hunger Games’: Possible Closures Spark a New Phase of Conflict at The New School",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FNy1WRkNsRHAtMGh2VDcwZlRlWEg2NkhZOVhuNVp0bEtaaTBrdDR1ZVNKZXN4SnBaUTF4YUNFY2w4UmRlc1RqNExESkdkRjM5dG9IWFV2OF9FeDR5TTJvazhhZk1MN3JLQUY5REdhYUZJUQ?oc=5",
+        "domain": "www.chronicle.com",
+        "publisher": "The Chronicle of Higher Education",
+        "publisher_url": "https://www.chronicle.com",
+        "language": "",
+        "seendate": "20261204T215220Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaXJwYnFGZWhETTJOZnhwNVphWkdtRFBPc1gweVYwSXJKQ25UcWtEOHF4bE05b3FiN2F3SWNuWlhSNi1KR29DQ19MNHF4cUdmdDNwZXE4LVhfUk05Z3NRY0xQRkl1MjE0cWYtQ0h1MkR2dEstQlQ4cldIWXV5Vmw4Q25UUlN3RUtmMGNDUGpqYjdoWUFEQm5jNUNYUXZrR2hYcm9haEtDQVIxU20ySjRwTnVsR0lmdw?oc=5",
+        "domain": "www.tbsnews.net",
+        "publisher": "The Business Standard",
+        "publisher_url": "https://www.tbsnews.net",
+        "language": "",
+        "seendate": "20261206T051946Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Death toll rises to 62 in unrest in Indonesia’s Papua region after independence anniversary",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWRQVm84VFpCTW1ERFVNRktCRFl3ZVdiaEJ2YUl1WFNNN2I3LVREeFVyakJ3VnpMZUhGUmI5MnB2ZWM0bjJBbDB6ak1nWTRsYmFjbU9hdlJTMXBJYXEweURwQkpqeDk3aU9jWHl6U0xDUFJoaldiQ19LUXVDSUNjTWwzb0FFM3VKNDlzZUUyT08xeW53NlIxbG5WM3JtOGNFRWNKUjIxckxXd3c?oc=5",
+        "domain": "apnews.com",
+        "publisher": "AP News",
+        "publisher_url": "https://apnews.com",
+        "language": "",
+        "seendate": "20261204T102300Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Season 41: Eternal Conflict — Diablo III",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLW1XVFB4clluUWhqR3ZRc082elR6dFNhUmc2WFJPamNsc3h1bDFrRTN0eVByUnoyRmdwbnBHUEFsSko4NmtkejYwaGdkeTI0OWEzSWpYVWZkUzFpOXY4akZFdVc2Qm5FQmdyLUFyUE5aSnkxS2JtV0ZGSFRERnRPcQ?oc=5",
+        "domain": "news.blizzard.com",
+        "publisher": "Blizzard News",
+        "publisher_url": "https://news.blizzard.com",
+        "language": "",
+        "seendate": "20261127T080000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4NHdYQzRfaU9pQUh1WklIOGt3aGt6VVhsRXhmaUpnOEQzNi1HRjFiSlE0ZTF6MEdzV1YzTnN5YktTZ2ZReExiNUlFMXdVVURyN0s1LVFfMjhybm8?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261201T174729Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Hezbollah vows open-ended protests as Beirut unrest enters 5th day",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaFBXN3AzRjFjazZmRS1vTXBzbHUwM1Z2MXo3Xy1iZmlvaUQ2bld3Yl9qMlFYYm14RldhblZwVUJqaWR3T1BmTkJXemZ0blN3VmM4YmlnQVl3M1NWZnJsQ0xPR2NaMmY0RWVSQTdHeVlOMkVzamVhbVhSbWI1Wk9RdVVwanZQMDFSUTNSN1I2VmUwTlVZQmwxNFlpekNQbmdvVlpPRG5KR0lSb2NuTS1yYQ?oc=5",
+        "domain": "www.arabnews.com",
+        "publisher": "Arab News",
+        "publisher_url": "https://www.arabnews.com",
+        "language": "",
+        "seendate": "20261205T133705Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Hamilton County approves East Brainerd sports complex despite conflict with growth plan",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcmRHNUJwczRYRXZwc2FNMFR2ZkpUVGhwMzF6NzFsWkJGUUU0S0FVNENXU0FjZlExbkd6Tm5vcURsZkw1NjdJNUhjQkpJSjh6YjBUTDQ0MDVoU0x5eWVEMjZGVDJIOFNwV1FmdjRtZ1g1ZTdlcjJqYmEyNjJ6d09CWGl0MFBCcXJ2Z3hfYlJCeEx4Y2VvQURLM0g0SXE1Qk5ZaE1HNU9hemFNRGNxT2tmR0JCWWMxeVRjT3FmcDhvSldKVHFFSzJnTGN2QjJsc3RFdmc?oc=5",
+        "domain": "www.timesfreepress.com",
+        "publisher": "Chattanooga Times Free Press",
+        "publisher_url": "https://www.timesfreepress.com",
+        "language": "",
+        "seendate": "20261205T005153Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "‘All negotiations with the US have ended up with war’: Iran warns of fresh conflict",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTlZGTUZUOFRjYTFnNzJEbDJPQ1ZWOVl2cEdlS1IxUlNHbnF5U0VZMEEzYTAzWEhRX0FzWUZ5YlVoY094Qk1Jc2czR0VtM3F1OGdLcUk3RThOUkdteGNBTzJjRDRSRFZlQ1NfWW95ZUtVbTJrRnhEbTltSlBhQ19hbTFsanNFYXN4ZVQ3c2JCVGtobUl2MmFucGJXMXBxLU1QajBtWnlMc1h6UE9oMG45b2dOSmNodXQxTGkxRm40ZVpjd9IB1AFBVV95cUxQVlo3Q2w1QW9oLXpJSU5XV3gzV242S3Mya1BYdHNobUNtbXA1UzM0X0Q2WGdXYXk1bXBxMHdOR2tPVTFtaUx0VFk3bUw1RTFFRWJyX0NrdTYyLU83bWZHVGo0YWctYlpiR0psLXZ1ODNWOTZBTHN4aFJhVHh0QXZ5QzkxVFF5V19KaVcyV2lsWDFmcmlRUGVGVzFSdFl2UnB2QVpYeHpBVmk0Zkx0MnA3cGVpemd3MGdPckFlQVc0R2tBYjR0eHlnRWN4RjFFMWgza0NwZw?oc=5",
+        "domain": "gulfnews.com",
+        "publisher": "Gulf News",
+        "publisher_url": "https://gulfnews.com",
+        "language": "",
+        "seendate": "20261206T011900Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "UK MI6 spy chief warns of AI threats, says conflict with Russia not inevitable",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZZ0k1TWg3cG1TR1U5SlRDVjhGQnFxU01BTFNZZ2pJSzJ4OEtQa2NkUEF1VVU4QkNodGd5WE9IODAzVTlELXVPS01vejhrTjk0QkpZdEtDODJNMThWQXUw?oc=5",
+        "domain": "www.jpost.com",
+        "publisher": "The Jerusalem Post",
+        "publisher_url": "https://www.jpost.com",
+        "language": "",
+        "seendate": "20261205T090126Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Mearsheimer predicts Russian victory and a frozen conflict in Ukraine",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbjFpbGhfMXdwVDMtV0RxQXdkVlRyLXcxTHBwU0l6aklNbWM3VTl0Yy05empLb1BSSlZ0UENDbUNRWHVVS2t4eWcwdmJjUDNwUU91cGlCcFMySzUtb1dkbzJSYmV1OWFrUnRFVWJ3Wk9Xd3NIeWNONW1WajkwU1RqOE80dEYydFpHNWxCQkNkekUtdWJxVHBfT1FncVFYTkVjcWVxck9NQWlRc3QtLWE0?oc=5",
         "domain": "voennoedelo.com",
         "publisher": "Военное дело",
         "publisher_url": "https://voennoedelo.com",
         "language": "",
-        "seendate": "20261205T140103Z",
+        "seendate": "20261206T020104Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Nahid questions govt over failure to detect CHT insurgency plots",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNVIxQjB4eE9QYUdBUUJTb2lveDRjU3dickFIeHE5VXBlQVI2VjB2bWJfcHphX2NDLWQwd2NJZ2lTVzZHSXViVzR0OWRJVm53aDAxbERHUlhHdnlfNWJmMTY1VGVQRzlnbDcyTmhLempEX3JydHNnSUhXQkNmODh1R0IwM0NwNTFpdDZsZnVZOTBCU01KMGRZcTBoNkxfY2t1RjNkNlFHTWQtSEh5RU9qRQ?oc=5",
-        "domain": "www.newagebd.net",
-        "publisher": "New Age BD",
-        "publisher_url": "https://www.newagebd.net",
+        "title": "Eight civilians killed after fighters take hostages at Pakistan mine",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbEZyOU5mMEhlS1FWNDlRdTR3R25DVTJNaFRlT0xIOWpyOUs1dG9DTUxETjNjcXh4TjhjQUg3V1BxNXBMSDlCZ2Z0bmI2V2NGc0RHRWE1YWFLMFo3Nk9Gb0ktQlR1clFLNUtodjVlcEdOVFhkckd3ZWJ1Yk03clluR3Y0eEswQWVNQmhTNUctRXVHcThVV3BuYmppNjgzSHJ4cGFrOXoyZXU4a3RqcEhNRG4zZzVNUdIBuwFBVV95cUxOTHluY0Y0OUFEeHpjeXVXVmk0TkpiTmNySGVCUUgtbmRkdjlYUk5hNkt0elJQYkNwdnU2X0lHVHlNcWtpUWZRMDVqZWxMTGVFeGw1Rk1oS0JXUkxRNjlleXhJVm1HdVM4b1Q3VXNWLVNHX2tLSDFfZ1d6cG9PRFpDdFdXWVhldUNXbFpoY3BiWXVxRmhUR2huN3FpUTEtV1VYVm5hampOZmpORjNBMEFZb253MkVfT0xKS1lN?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261205T134800Z",
+        "seendate": "20261205T220656Z",
         "source": "GoogleNews"
       },
       {
@@ -526,6 +506,26 @@
         "publisher_url": "https://ukraine.un.org",
         "language": "",
         "seendate": "20261123T113904Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Gujarat Lion-Human Conflict Turns Deadlier: 11 People Killed in 11 Months, Against Four in Previous 25 Months",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZWxrVF9QVFlXVm56VnBfRWtRYy1VNWh4RkJEblV5c3FwV0FVYjJIT3BSUU15QVEyRVJ4VVhDNUhyeVV3S1Vkdl9LbXFUeXM4SVZIbHl6NDBzRXZGVFQwcjVuSERVRXM0SURBa255ektzc1lsclBmU2NZTV91WUpkNVVUU1ZqOFpzRnJTMmlPZzdrRnUxQWRRNTZBb3NpZ1JDOWY2UXZhcGxnaEVacDk0THFJNmFOMV9YZlNLRGhiWTB4cFUxNWpaVHBUWU1SLUVJNE9aUGZWNlZueGxwc3pFUTNnNi04VGY5Tm9LRWpjdDRRN3BvdDJGNDRMelFySkxCTnc?oc=5",
+        "domain": "english.gujaratsamachar.com",
+        "publisher": "Gujarat Samachar",
+        "publisher_url": "https://english.gujaratsamachar.com",
+        "language": "",
+        "seendate": "20261206T043102Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The South China Sea as a Springboard for a Taiwan Conflict",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTUhKblBocl9PU2RmLWJiVnVTT0ZnVW9EcndvTU4tQ3hQV2dMMjV2alZHWklMYXhJZ1lqQXJIWjdzb1pXNW9LQTU1VUQxSk9HNkVjZXFHcUhFbWpFdjBVYmNKeDBxUU5qMXRrVUdISzNKT3NBMW1kc2RIcG11RjhsZTRXcGJCUTkzc3lWS3h5Unk?oc=5",
+        "domain": "sldinfo.com",
+        "publisher": "SLDinfo.com",
+        "publisher_url": "https://sldinfo.com",
+        "language": "",
+        "seendate": "20261204T040640Z",
         "source": "GoogleNews"
       }
     ]
@@ -538,17 +538,27 @@
       "publisher": "Reuters",
       "publisher_url": "https://www.reuters.com",
       "language": "",
-      "seendate": "20261205T140348Z",
+      "seendate": "20261206T012217Z",
       "source": "GoogleNews"
     },
     {
-      "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzlyMTZTcnhnUnhlZDJ3Y0JlRGcwbUpDdmltUDVORkZJNG01RG5YRDFzR3JuQUZyMTVjdU1BdHRvQ21QWFl2SDBWbVJMSEQ0WnkxSmtRWUMwakp0RFpncEhKd2ZKM0I2ekJhaUkzRzZYbDBER29CUnFKMlNzNWE1N0V0d3ZCLTU4QzF5Smc5ODNBSXJSTUhraG96ZGx4YTBJMllzMlVR?oc=5",
-      "domain": "www.france24.com",
-      "publisher": "France 24",
-      "publisher_url": "https://www.france24.com",
+      "title": "Culture, Conflict, and AI: What Frankenstein Teaches Us About Moral Responsibility and Finding a More Peaceful Future",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jV3Z4cjNDRHY3eGxZM3dLUTN4ZHdkeE9LVGptaDZYMURnc1paWG94Wlg4VzZ2N0VvSEhWQXh1elNtMlJkU1YyWE11emJuVHdZRV9SMnA3Ylp1a2haRXVHaENfVkxQN29FbUtldkpn?oc=5",
+      "domain": "www.fletcherforum.org",
+      "publisher": "The Fletcher Forum of World Affairs",
+      "publisher_url": "https://www.fletcherforum.org",
       "language": "",
-      "seendate": "20261205T125937Z",
+      "seendate": "20261206T063314Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Satellite Imagery Tracks Ethnic Cleansing in Armenian-Azerbaijan Conflict",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSTJSb0FKWEtzaWxKSG9reU9zSmJkY2FERkZZY0ROMlo5cUNjY2FXWThwTndhT1NmWW9KeXpnWVFSZ2pJc1hWV0tiamQtNmtGem9tejNWM3R0SUw3WFhiVEg3REJrME52M3ROYmUydzRLN2RNNVhzbHp2QTdRRWlsM0VsQlo2YUtuazlkcUVUbWU0T2FEbEJlcHNuQXVBUldWd0pnb1FPVC03bGZSTkEyQ05Eb3lFeWM?oc=5",
+      "domain": "www.cornellsun.com",
+      "publisher": "The Cornell Daily Sun",
+      "publisher_url": "https://www.cornellsun.com",
+      "language": "",
+      "seendate": "20261205T231640Z",
       "source": "GoogleNews"
     },
     {
@@ -562,6 +572,16 @@
       "source": "GoogleNews"
     },
     {
+      "title": "Implications of Global Conflict for Supply Chain Insurance Markets",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ydjlXdy1mc2w2bFNuemNoZWtNakN5NnVRUnhjYWttcnlXaWVHMjZELURSVDJPeXpvbVR0ZmQ2dHZ3dUY5LWljNUFTT3pVN040M2dqYWhXWGZaVU1YRzdlWVdmck0?oc=5",
+      "domain": "www.rand.org",
+      "publisher": "RAND",
+      "publisher_url": "https://www.rand.org",
+      "language": "",
+      "seendate": "20261204T133313Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "Jingle Ball vs. basketball: The Pistons' potential NBA Cup scheduling conflict",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLXVKNUZWcTVJamFiTWY2Q2tLQ1RpYTN5V3ZBSE1zUDFjeVRtcS1MZUpfSzdNRnFDeXFQbjdWTTNQVmhhaGV3MXVJM0lxc2s3QVdubzh0T01kM014VVpLWWFwRlR3VWlIM093ekJfcUN4UW9QQ0NYaWlyaWdDZUY1dDd2bVRYQzA?oc=5",
       "domain": "www.espn.com",
@@ -569,16 +589,6 @@
       "publisher_url": "https://www.espn.com",
       "language": "",
       "seendate": "20261204T141600Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "When water runs dry: Conflict, survival and cooperation",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVllX1oxakRIcENvaDE0OWttM3NMTlFlaGh4S0FVdTJZbXRrOXFRaVNFTW9VSU9sbWVqejczTm9aTDVLY0prOUVMTUhHWWN0WjdTbWkwZmh3RVBmcWhOZDI5SDJvckRSMGdIMXRIVU9qQmozcU1ZSW1sWjNjdDJJLVJjT3NvbWlqVWxMb3RvNUpGbGVLUkU1dEdkZWZreHNmS2hUaWNnb2xnam1FU2c?oc=5",
-      "domain": "www.un.org",
-      "publisher": "Welcome to the United Nations",
-      "publisher_url": "https://www.un.org",
-      "language": "",
-      "seendate": "20261205T044520Z",
       "source": "GoogleNews"
     },
     {
@@ -592,23 +602,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "LTC Palestine - Gaza Strip Conflict Factsheet: September 2026",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSENnODAyWkpyMEd3UkdzRzNKOHNrNUVaeE5ZTjU2NldjT011NFl0YjVLRVN1Q3N1bUNkMlVYQU85eDFCaHlWVHBCODBublZWOGwyUjQzano1RDA2cklYdF9RY1RVLUNIQnE5NnlIZGwyVjlEOWp3aXBIVXV0alFzemlYaDFyZWpDOVNFamJtVzFEczN5UEFqT1VnUExQTE80NGZKdWdfTVRFeUZ3SGlrZnlRWWVNS0JHYlE?oc=5",
-      "domain": "reliefweb.int",
-      "publisher": "ReliefWeb",
-      "publisher_url": "https://reliefweb.int",
+      "title": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia?",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNzlyMTZTcnhnUnhlZDJ3Y0JlRGcwbUpDdmltUDVORkZJNG01RG5YRDFzR3JuQUZyMTVjdU1BdHRvQ21QWFl2SDBWbVJMSEQ0WnkxSmtRWUMwakp0RFpncEhKd2ZKM0I2ekJhaUkzRzZYbDBER29CUnFKMlNzNWE1N0V0d3ZCLTU4QzF5Smc5ODNBSXJSTUhraG96ZGx4YTBJMllzMlVR?oc=5",
+      "domain": "www.france24.com",
+      "publisher": "France 24",
+      "publisher_url": "https://www.france24.com",
       "language": "",
-      "seendate": "20261205T034608Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Rotary Helps Anne Arundel County Students Build Leadership and Conflict Resolution Skills",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzVOV0ZLT3VJU1ZQYnlyRG0xWmtLdWdsbkgtb25oMkhDQlhNZDdxbUNldnRoSVVEcnByYlBrdC1XVHYyZTFuN0dqVXFkckUyU3RzZHhadGlwb0JHMGQ1a21Na25aUFJNTWRqZUJuVTlqWGtfSHUwcXFaNEdWVDNad0FPSE9TNWlOeDNreVBwV0N3TnhSMUhVdDhlaWNEZTE4LTVFcWgtX0dFWC10N19uVGN2MnJORktnU1Jsa3pGN2Y1Z2hlMG5kbw?oc=5",
-      "domain": "www.eyeonannapolis.net",
-      "publisher": "Eye On Annapolis",
-      "publisher_url": "https://www.eyeonannapolis.net",
-      "language": "",
-      "seendate": "20261205T150500Z",
+      "seendate": "20261205T125937Z",
       "source": "GoogleNews"
     },
     {
@@ -632,13 +632,23 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Thailand’s Deep South Insurgency Flares Up Again",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VYTU4SkpPdHZBSUpoSExvb2JudEdGelZqOWhmdE1rMDhzLVV3bFNPeklhSzRFTndvMHlvTzlkN2FYNE1vdF9BWnlqeF91QmowelJ6MHFzM0RCNmJrRHNUMjNKaVNpLU52bm9XblJXakJTX3RYZHBmR3FB?oc=5",
-      "domain": "jamestown.org",
-      "publisher": "The Jamestown Foundation",
-      "publisher_url": "https://jamestown.org",
+      "title": "When water runs dry: Conflict, survival and cooperation",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVllX1oxakRIcENvaDE0OWttM3NMTlFlaGh4S0FVdTJZbXRrOXFRaVNFTW9VSU9sbWVqejczTm9aTDVLY0prOUVMTUhHWWN0WjdTbWkwZmh3RVBmcWhOZDI5SDJvckRSMGdIMXRIVU9qQmozcU1ZSW1sWjNjdDJJLVJjT3NvbWlqVWxMb3RvNUpGbGVLUkU1dEdkZWZreHNmS2hUaWNnb2xnam1FU2c?oc=5",
+      "domain": "www.un.org",
+      "publisher": "Welcome to the United Nations",
+      "publisher_url": "https://www.un.org",
       "language": "",
-      "seendate": "20261204T213526Z",
+      "seendate": "20261205T044520Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Rotary Helps Anne Arundel County Students Build Leadership and Conflict Resolution Skills",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMzVOV0ZLT3VJU1ZQYnlyRG0xWmtLdWdsbkgtb25oMkhDQlhNZDdxbUNldnRoSVVEcnByYlBrdC1XVHYyZTFuN0dqVXFkckUyU3RzZHhadGlwb0JHMGQ1a21Na25aUFJNTWRqZUJuVTlqWGtfSHUwcXFaNEdWVDNad0FPSE9TNWlOeDNreVBwV0N3TnhSMUhVdDhlaWNEZTE4LTVFcWgtX0dFWC10N19uVGN2MnJORktnU1Jsa3pGN2Y1Z2hlMG5kbw?oc=5",
+      "domain": "www.eyeonannapolis.net",
+      "publisher": "Eye On Annapolis",
+      "publisher_url": "https://www.eyeonannapolis.net",
+      "language": "",
+      "seendate": "20261205T150500Z",
       "source": "GoogleNews"
     },
     {
@@ -652,26 +662,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Lebanon's Deputy PM says Hezbollah's unrest part of 'hardening' of Iran proxies",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYUtZdklCZmxnQWFkSE0wSndsS0hMd2x3TURRNk1vZGZWRzdEdG9OTFlhUjFFamlRWWE3Z3RaWmhvczkzUV9lZUluVW5vd2YzR0x2T2NSOEhPNkhYSE5CdTFock1IN2dETkNQemV0TEdEbXZjRDE3b3h6Tl9fZ1lRSTJYeGg3RWJHbkpXVjhSenh6NERWODZUZk9WeXoyVnc0Q19ZTjNaTU9SY1hRRWtTeDJuSGoxbVdNeFFWRGlBUQ?oc=5",
-      "domain": "www.thenationalnews.com",
-      "publisher": "The National",
-      "publisher_url": "https://www.thenationalnews.com",
-      "language": "",
-      "seendate": "20261205T125757Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Hezbollah vows open-ended protests as Beirut unrest enters 5th day",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaFBXN3AzRjFjazZmRS1vTXBzbHUwM1Z2MXo3Xy1iZmlvaUQ2bld3Yl9qMlFYYm14RldhblZwVUJqaWR3T1BmTkJXemZ0blN3VmM4YmlnQVl3M1NWZnJsQ0xPR2NaMmY0RWVSQTdHeVlOMkVzamVhbVhSbWI1Wk9RdVVwanZQMDFSUTNSN1I2VmUwTlVZQmwxNFlpekNQbmdvVlpPRG5KR0lSb2NuTS1yYQ?oc=5",
-      "domain": "www.arabnews.com",
-      "publisher": "Arab News",
-      "publisher_url": "https://www.arabnews.com",
-      "language": "",
-      "seendate": "20261205T133705Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "Severe drought conditions driving conflict between humans into a battle with animals for survival",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS2ItZi14SUF4cDVoUnp0X2hTc2ZVcGJqSzFRcGtVN3FRSllWLWc3MGRkMnIxNnJ6NmYzNTFtVlJUSWZoY3Y4b25YblloV0x6Tkg1RUFreG5lSmE2dWtmM0FSLVdFSHo0cUt5STVDWU1OWlNxQzhPeUxLanh1ZG1IM3lmZGZBai1yTDJoU05vdGkxcjNPNmJudDRYcEhWaGhHT2hVbGxVRFQwa2pGVjRQZE4tcHhNRGdjaklGZEV4RHJjeWxwc2oxLWdFYnNRSXc0?oc=5",
       "domain": "unmiss.unmissions.org",
@@ -679,6 +669,16 @@
       "publisher_url": "https://unmiss.unmissions.org",
       "language": "",
       "seendate": "20261204T105531Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Children in war zones cannot wait for another anniversary",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV1lmc2N1YkE4SnBEN1g0N2JYaVo5OE05eVhrOEptdTF1dHpmRUE1U1hrel9pakV2ZG0xSC1vY0ZKU0ROOEFuUTVvOWU2bzhjTXZkQWpWTVdoQVdvbG5TMmpmOUs5REZnSU1jM290QnM4R2ZrYlhhTURQVENrZGVIbHlOay0zYkVUcUtfXzh3U2JpQTA0enVJckZ2ZWYwZGRhTWVvdNIBqgFBVV95cUxNVDZNQlJObUxzQm56UEQ0NktOdlh5aW5XdjhsYjk2U05seDFFU2ViWTBpb3o0Tkhuc1U0RHhoUlAteXpEM1pIaVdIN3RpZXZxMy10RnlkVmt1TUx0Rkt6RFlEU3hMRjJDdlBESEwzekhHUm5Za2RrMlVrMmdMcWlNaklxUG1DWV85QWpLUFBFR09PN0JGQVFrOWxBSHFVbjJWVm9jdXNqeVlYZw?oc=5",
+      "domain": "www.aljazeera.com",
+      "publisher": "Al Jazeera",
+      "publisher_url": "https://www.aljazeera.com",
+      "language": "",
+      "seendate": "20261206T070710Z",
       "source": "GoogleNews"
     }
   ],
