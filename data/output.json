@@ -1,7 +1,7 @@
 {
   "meta": {
     "project": "conflict-early-warning",
-    "generated": "2026-12-16T08:34:26.955078+00:00",
+    "generated": "2026-12-16T21:04:37.178501+00:00",
     "mode": "live",
     "sources": [
       "news_articles"
@@ -23,21 +23,11 @@
     },
     {
       "label": "Distinct news domains",
-      "value": "33"
+      "value": "38"
     }
   ],
   "live_data": {
     "news_articles": [
-      {
-        "title": "Lebanon: Unrest challenges government’s pledge to disarm Hezbollah",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwenNqdVdDUDZXMXl6a1MzbEt3SEZFY3E4WThIYWc5d3VTeDRIbDBtcGpUMFpyb3B6Unc1S2N3WVNrY1JhYjBtSS1jSVRFNUtuZ2JCVnoydkNkOVk?oc=5",
-        "domain": "www.bbc.com",
-        "publisher": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "language": "",
-        "seendate": "20261216T055655Z",
-        "source": "GoogleNews"
-      },
       {
         "title": "How Sudan’s Conflict Explains the World",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZ29hYkVGVF8tTXdLejRQZF9fS0RGNXdRV1lmRUNUNUFJcEJoWExVLTRlekNFMjFpT1VPMUJTME1RUmRDc1ljVGJacUk1RGNiTzlWcDZscmxTWGd3b05jOHJqbExETDh6RDBCY0Zmd29pVXM?oc=5",
@@ -59,6 +49,46 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Conflict, Cooperation, and the Economics of Getting Along",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5seUtIWWVNMGhOSzhpLWRhR19pTE9ZNmFYT0ZLYXlYRkxQbnltWkwxZ2htY0tYU1k5WnFNMlU5UlJnLW9ST0pCYjlxVVRLLTFubWxncmhxbDVEcGdqbXBYTENQTW5KWmhaSFJtSXVxeFJ6S21KZXNfbWhUYW5IWjdnZUd3VG03NWc?oc=5",
+        "domain": "www.gsb.stanford.edu",
+        "publisher": "Stanford Graduate School of Business",
+        "publisher_url": "https://www.gsb.stanford.edu",
+        "language": "",
+        "seendate": "20261216T175034Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Lebanon: Unrest challenges government’s pledge to disarm Hezbollah",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwenNqdVdDUDZXMXl6a1MzbEt3SEZFY3E4WThIYWc5d3VTeDRIbDBtcGpUMFpyb3B6Unc1S2N3WVNrY1JhYjBtSS1jSVRFNUtuZ2JCVnoydkNkOVk?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261216T060913Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "At a Crossroads: Renewed Conflict and Uncertainty, Fall 2026",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUxETlZ0aTVJU0xDNEtMdlV6cDR4NHBCNDZzNXpsTzBjZkE3WFQ1YWVwUkRMY2ljZUZqWENSYTdCOHFLRGlKRDk1cF9tc19TLUo3NkxjNHY2a0RlZzFUQUxwZEVqcHg5SEN5VU1RR2MxZDZZaERITVBPd2JDWWdsMVBkOEhBWndmV0FQU3RseUxpUQ?oc=5",
+        "domain": "reliefweb.int",
+        "publisher": "ReliefWeb",
+        "publisher_url": "https://reliefweb.int",
+        "language": "",
+        "seendate": "20261216T143759Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Iraq moves to dissolve powerful Iran-backed Kataib Hezbollah militia",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEMxZ1pOTmZsMURXc1dEcktBaE04N0NyRjU0OUgzWTNnam5fcnRhcnpjWVJGNlVIc09EczF4RWJrWGl3QzlWQ2otZDFLZU81M09sX1VBaU5qamYxY3NCb0xZME4wenNVVWVFdW0xUHFQV0k4a1hOMWVvd1JxR1NUYW1CM2J2Q1g4bnRHUlU4NFhXR0ltYUlqTTBPX1hNMmFaS3hGZHU3NDBnNnZpd1Z3LUxBYVlWM3hhVTVPbA?oc=5",
+        "domain": "www.longwarjournal.org",
+        "publisher": "FDD's Long War Journal",
+        "publisher_url": "https://www.longwarjournal.org",
+        "language": "",
+        "seendate": "20261216T150553Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ0doZWpjT0t5RUljZWVZTlFHOXJBaUg3Nk45R0M4ZHEyUjdZQnRjU2QxWHltQlRrVEdjV041OXpXdWp3cWJhRjZTRFFEaHJyZUxNVENYTmh5VFhXZWQwbE1qN2FRYXpwRkJZcHZ4MklGWkZIWUZ2S21NUU5abUlRM081bENGbGVRNmhZRkZXS0RrMDJVcmhXMjk0cFl6d3Z3RG9TSjBrQnZZS1AwZ2VUek8zekFacjMxdDJBM3BSWDFnYndLYU5oay1R0gHPAUFVX3lxTE5HbFNDWWZlNVR5MU1GVU1OYU1zcXEtNmd0RTJteUtpVE9EWU8wbXNxRU1vTkxnNzNTVjZyYUlzRUxtakx3TUllU1AzQXFBR3Fhb0p2N1NReU1PbHVCYlA0LXM2ZEdSemUtUUV4SDVXaVJCeVdZYnlob3p3V0VDZ3NCUW80SEp4cVdTTWFBc2t5VE85RzY3TFBNNjlsUEJqX2o3WEpxRnJXOVdVb0I1MFd6bmxNZkdraHlETmNhbS1kR3d0VmNDMmlJd2EtejlJaw?oc=5",
         "domain": "news.mongabay.com",
@@ -66,6 +96,46 @@
         "publisher_url": "https://news.mongabay.com",
         "language": "",
         "seendate": "20261216T071818Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Sudan’s private sector amidst conflict",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzRvRlR2TFRJTUR0M0ZhNExmNHVVRTNXV3FURWRiYkVEY2pFa00zaXhRal9JRVdJbE1vZDJYZUMzVFMySXdpeXdkOVdBdlFJTWJuWHhwbjJQakVqWUlRRnVfSkdsd014eW5SNUc0UUtmb2JmSTNTTllkX3pmdng2aHVQZw?oc=5",
+        "domain": "www.clingendael.org",
+        "publisher": "Clingendael",
+        "publisher_url": "https://www.clingendael.org",
+        "language": "",
+        "seendate": "20261216T112753Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Security Council, 10300th Meeting (AM & PM) Leadership and Partnerships to Prevent a Return to Conflict",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vcmlvek1iQXYybFhEeThLSi1oRDV5WHlqaVpBYWN5S2hhNVVzMGIwSlFmVy1qT05iR3BSVm9nRVE5MnNVaXZhY09nSDY?oc=5",
+        "domain": "press.un.org",
+        "publisher": "UN Meetings Coverage and Press Releases",
+        "publisher_url": "https://press.un.org",
+        "language": "",
+        "seendate": "20261216T120000Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "The Persistent U.S. Position on Precautions for Civilians in Armed Conflict",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTRRWXJqaS16dlRULXhNZnVtajJxWjhGeWJwYVhKaGUtN0tidlZSdTJ6czFHakVqVE5maTBPYURUZldfWTAxSjFzd0c5Q2Y4X2xkdDRUUkRwOFpLX0ZZRURSYzlUWVBPRTdaU3pITzF5cmlNZWxVT241NDg1LVVEeDlLUXR1NkpMRU5oT0dKTjI1dmtvVGVHekRMLUQ?oc=5",
+        "domain": "www.justsecurity.org",
+        "publisher": "Just Security",
+        "publisher_url": "https://www.justsecurity.org",
+        "language": "",
+        "seendate": "20261216T150751Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Why Civilians in Conflict Need Veto Restraint More Than Ever",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWW1LYmo2M1MwczdhNzdtOUZjejBpVlBzUFkyb3Q2WDFWLVhCUDBuVmNJR2YyODJtdXFyajBRSGI2MmhpN3VOd0VycFdpZE1SdXRmWmQzSFVMZVZfanJUMGdQSkFremJTUlBZWDREeHQ1WENwVlh3MTRQcHB3UjVIREJZYmxGSzI0b1Y5eXRfYWNuQy1XLUhod1hydXhHak9kREE?oc=5",
+        "domain": "www.globalr2p.org",
+        "publisher": "Global Centre for the Responsibility to Protect",
+        "publisher_url": "https://www.globalr2p.org",
+        "language": "",
+        "seendate": "20261215T080000Z",
         "source": "GoogleNews"
       },
       {
@@ -79,13 +149,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxYlJOZzZsNUFBT09aSlRWQ0tGd0I0RzZWUjhnVE44QVg2ZVZIYkduR0FmMHNrZFI2ZzIxcHNCZjZxM2F4ekxEa3NoYWpMVHhYbS1jSWZHZw?oc=5",
-        "domain": "news.un.org",
-        "publisher": "UN News",
-        "publisher_url": "https://news.un.org",
+        "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDMtLUc0N1pkeEQxdFhYOFVxN0FveEpjSkhlU1NMcUFqSnBvN1hMWGZUN2labFAxQ1oyRkRKNGMzRm5OVjBFMGpDNnNDZDJhcDlWOE8zeVZ6RWl6azhZbng2ZkE4TnduYzZkRUtNbjFaXzZrZ0hITmF2YnhydmktOHZCVW9McktvYnZ0SGt4eU5sN1pYTWZiTG9LMi1YLVJ4Q2M4VTJLdXNvOU5sS0Jr0gG0AUFVX3lxTE9mZS1ENFpGbTVyN01HQzBXNE5mY0pQM3NsSkpuSHhVZzBrNExRZC1fQ1hpVWoyUkFWXzhoSzd1ckx1emNRM2xpODV0Umt3bVhoZG9xWmhJSG1uelRQSUE0WDBjU1FkVmVnWGh6aVFvT0xHSXRuUHl0Wk5oQ1NDS2tiLURrTmpYOU1MUTl2RjdxMWJoYVpjTkNEYU44dXJJZURZVUJKTVlHamhlY0liYXdKb1F5bA?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261215T161752Z",
+        "seendate": "20261216T125316Z",
         "source": "GoogleNews"
       },
       {
@@ -99,16 +169,6 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Why Civilians in Conflict Need Veto Restraint More Than Ever",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVR1VGcGlzaDFTMmptTXZTdmpMUGlNU05EUFRSOUNrMHdaenB2N3FpTUlvN2tJaS1JbnpkSzBzREpER1JxWUt4TERpRENPUzVIWDJFcHJTVTM0WVVWcUxmdlBJZGQ2WVVqamZXRDFHWl9nT3NzRjh6UWk2UmY?oc=5",
-        "domain": "theglobalobservatory.org",
-        "publisher": "IPI Global Observatory",
-        "publisher_url": "https://theglobalobservatory.org",
-        "language": "",
-        "seendate": "20261215T194105Z",
-        "source": "GoogleNews"
-      },
-      {
         "title": "The Armed Conflict Survey 2026 : Editor’s Introduction",
         "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVJqcTd2RkZuMXdwTW1tcWlTWG9EcWFuZ3dscmJNRlpwVnZkVEt5TE54U3F5Ym9MUzdZeEJlUDJ5M0NFMGo3dkdMbG9HOGlEbGVkTUMzTnd1MWp3dVZLbDFCMXF6M05Xd1hyQURKSGRIbHdhbUdvX2R1dlpVNFFGQ0IzdzhoRzFZejB6NUxrckM2MHM0dVlEZG1KOUI1Yk94MFAyNmE2cWpPOURrZHc?oc=5",
         "domain": "www.iiss.org",
@@ -119,53 +179,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
+        "title": "Strengthening Cooperation with the Organisation of Islamic Cooperation on Children and Armed Conflict mandate",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeTk0cjNQR1owZ0VGOUd4SHd5d2REUzlXVTVSNnNqWEtMMHRTQjdWY00ybmdRbHJId2FKNkt4cnlvMm9PbHdfYjd2V1M3WUdFNi1YODMyc3h5Vkx0RXFJcEVOZFYxMEM0VkhGZUtXUWVkMmg0Q2xJQVVBVDZHWnJZSDY4UUhxd3NIWGRFaFJzS3R2ZWhGX2x3eU5HMEhEU29WdnFSVFhhTW5ZN3RKLVg3c1hKc19TdU16c0ptaXFWNUNYT1FyQjdTNVZKeWNHSHNGbnNhLUhsY3dsUQ?oc=5",
+        "domain": "childrenandarmedconflict.un.org",
+        "publisher": "Welcome to the United Nations",
+        "publisher_url": "https://childrenandarmedconflict.un.org",
         "language": "",
-        "seendate": "20261215T213222Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "States must work together to protect civil aviation as conflict zones multiply and shift",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNU43MU5FdmhWbm9QaEo1dXJVWU5xZ2kwVENFcVFxMWhvNnFCUUNuOV82S2puYnNuU3kyWm9Gamdja2d4eW5jaUQ4TmFRWmFYQU9SbGpBeXFrWi15N0tydXNkdlJvRVpqNTJmWUYwZWdHU3FZZmpXcWd1OFNmYUx3WkRwVmRSRTgxUU0yZmxCbkI3Zk9UbmVkUXlGUGJwTll6RjF4WGhyV1F2eUxlb2s0?oc=5",
-        "domain": "www.icao.int",
-        "publisher": "International Civil Aviation Organization",
-        "publisher_url": "https://www.icao.int",
-        "language": "",
-        "seendate": "20261215T154403Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Inside the BLF effort to bring women into the Baloch insurgency",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzdnX0Nfd0lNZ2ZTbzg1Vk1DSFc4Wnh4NlZEbk5IWm45YVpPMGtXVTljcS1CbDZuSVVSUzI5MFdMQmRRRm15X0o4UmZyTF84emhYT1R4Nm53ZmZxREJDMGFkazVsb1hTcC13V0VWX3hjYTM3MTk5SUUtaUxMSl91Umxrdjl1S0RoMmd5ZFcxREFVbldydF8tXzd1U3Y0WndGOGRYb01qZw?oc=5",
-        "domain": "smallwarsjournal.com",
-        "publisher": "Small Wars Journal",
-        "publisher_url": "https://smallwarsjournal.com",
-        "language": "",
-        "seendate": "20261216T061814Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2lLYUtnSFNhcmJad2dWVHNOX1VwcHViN1g5M1ZkWU8zQXR6SUZSQ05FVm8wY2hXQVpPY3FYYm0wYTctVG5QRDg2YnlGSmJoZWY3MF9tYkc0TEUwYTNQRzIxWXJhZGR1V2V1S0FTQ2RGWXNoVUwxNzYwenZuZnBrbUIxUHEyUk1IdWd3TDZOYUNQSUhFR1psV01VZFZWNGQ4ZjE2ZzlrOGxOTVpKcUJBalZFbEN6alpLRnVJ0gHAAUFVX3lxTE0yUlB3SkhIdUNDYmstYnByRmMwNDBjWFVrcW9nODdxeVhfVVlSd0t3VTlsU0tXVVFZNC1PQVI4cjk3bXJ0NmRES1F1QmlPa2swRjdzVnNsWFQ3U2xvc1kwQzRrbkUxbW8xTnVlb2JHYTZ4V0dGenotRzRPeVlZNkRhaXVSSXhWakQxVjVlRkszTU5ET0lhSHJfVGRUUl9oaFJyOW43RWdxckJBYVc5SEdNeXBnR0s1d05SbEs3eE0tSg?oc=5",
-        "domain": "news.mongabay.com",
-        "publisher": "Mongabay",
-        "publisher_url": "https://news.mongabay.com",
-        "language": "",
-        "seendate": "20261216T011145Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Puppets, Proxies and Patriots: The Exploitation of Hacktivism in Inter-state Conflict",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcFZxTnNBWFBzdkIyYm41U3NOSGZJal9uUHVhcV9UWWJzdWNqT0hDYU5BbEljSTF2SjF2Mk5aX0NUMTFsMWhNVk84Nko1RkdNZnJtNjMtaEU4TEtqWFFQaURORmNJT1ZHSTJINDV0OVJRckJoM2xwLUh4M184UFNGbHlVbFlFM0V5SjFZQTNRNDBJRkJjOFB1bXh3SkJ0cmNMTlUyb0Z0VjljTEhYSlppOHNzZjJ2VlJHZElpa2NZNm9JLVltQjFr?oc=5",
-        "domain": "www.iiss.org",
-        "publisher": "The International Institute for Strategic Studies",
-        "publisher_url": "https://www.iiss.org",
-        "language": "",
-        "seendate": "20261215T112623Z",
+        "seendate": "20261216T154004Z",
         "source": "GoogleNews"
       },
       {
@@ -179,23 +199,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUGtzZTZLYk55ZlUtTWIwMXA0eWl5X3ZMbVNfeHVkcHlwUG9LQV9UMnRWc19wVDhxVk9RTWxobF92UEJmRWFDRjdQR0prX0U0Qmd6bFhiV3dTTXYyZkQ0SVRJVkdrOFN4R2dZNFQ4NGNQRXNaN25oeXBkYUtBR3BvOTB1c2pWTFRWOXVqTkJWU3p2TXRDcWpmWXFXMVNacXM4RUtWZEVXOTR3ODhl0gGyAUFVX3lxTE8yeFI2cG40dXMxbnNSZ1JTVDBmWEp1dnFoTktrNnY3VW52MWZwR2hRbkh4NFF2Sk1Tc3F6SnhKaURGZGloNGdwaUVLb0d5eVh3N0Q1dVJiNTBkZ1BLTUxlTVRHUXRIeGZlOFF3cDU2Z3o2Z0hQSG0xc0IyRWNQbE5reVRFQUs3WGJ5cnRIQU1rWGdTUXRHaXR3d2Q5S0p6UjJIQ3ZKWEtNOEt3R2VPakNjalE?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
+        "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxYlJOZzZsNUFBT09aSlRWQ0tGd0I0RzZWUjhnVE44QVg2ZVZIYkduR0FmMHNrZFI2ZzIxcHNCZjZxM2F4ekxEa3NoYWpMVHhYbS1jSWZHZw?oc=5",
+        "domain": "news.un.org",
+        "publisher": "UN News",
+        "publisher_url": "https://news.un.org",
         "language": "",
-        "seendate": "20261216T045233Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "From Armed Conflict to Complex Insecurity: Securitisation Under Trump and the Prospects for Sustainable Peace in Latin America",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaWt3R0tZNDJ5VDRaZ3ppMFZIeC1FcHRNdHNrRkcxZ3ZxLXppbURvbFNOUW4xNzNfUTBWajNFRTFzQ0hDMjhkcWJIeW1WMllNVkJubDNDWExBR2prbGVxbDlMSFdGYVNleDFXME54dmlYekVwQWVaWElzTUctZFg4YW9YdXZQRVpjNWFhV05Nb05jaEw2ekwxaDV0WGNYRFlIdFgyM0pHdXNBZG5aZ0tHYzNFLW40b28?oc=5",
-        "domain": "www.iiss.org",
-        "publisher": "The International Institute for Strategic Studies",
-        "publisher_url": "https://www.iiss.org",
-        "language": "",
-        "seendate": "20261215T130700Z",
+        "seendate": "20261215T161752Z",
         "source": "GoogleNews"
       },
       {
@@ -209,6 +219,16 @@
         "source": "GoogleNews"
       },
       {
+        "title": "Security Council LIVE: How do we make peace last?",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BZ2x2V085Y3ZBZndGWHNZMXZpQmN3ZXd3WU41MjJMaWljWkRfcUM2MFQ5THFuMG16cG0xVG5oZ0pWRWVFX29MVWRfM3NZVHFPaW1ZMnhFUQ?oc=5",
+        "domain": "news.un.org",
+        "publisher": "UN News",
+        "publisher_url": "https://news.un.org",
+        "language": "",
+        "seendate": "20261216T204936Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Myanmar: 2026 Conflict Index results",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1CSTREWGNyY0N5V21OXzBaeG9HaUtFZVdUSGhzRUo1MHpZRFVUNW8yTndFbTRTUFhseC1JTm5DeUR1bmFNWnNHbklacUFJdHNzM3NZVmFHTmV0SjdpVXpWNkhsYU4xbW1EM096NVF6TkdULWRpQU43Vg?oc=5",
         "domain": "acleddata.com",
@@ -216,6 +236,26 @@
         "publisher_url": "https://acleddata.com",
         "language": "",
         "seendate": "20261212T072142Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2lLYUtnSFNhcmJad2dWVHNOX1VwcHViN1g5M1ZkWU8zQXR6SUZSQ05FVm8wY2hXQVpPY3FYYm0wYTctVG5QRDg2YnlGSmJoZWY3MF9tYkc0TEUwYTNQRzIxWXJhZGR1V2V1S0FTQ2RGWXNoVUwxNzYwenZuZnBrbUIxUHEyUk1IdWd3TDZOYUNQSUhFR1psV01VZFZWNGQ4ZjE2ZzlrOGxOTVpKcUJBalZFbEN6alpLRnVJ0gHAAUFVX3lxTE0yUlB3SkhIdUNDYmstYnByRmMwNDBjWFVrcW9nODdxeVhfVVlSd0t3VTlsU0tXVVFZNC1PQVI4cjk3bXJ0NmRES1F1QmlPa2swRjdzVnNsWFQ3U2xvc1kwQzRrbkUxbW8xTnVlb2JHYTZ4V0dGenotRzRPeVlZNkRhaXVSSXhWakQxVjVlRkszTU5ET0lhSHJfVGRUUl9oaFJyOW43RWdxckJBYVc5SEdNeXBnR0s1d05SbEs3eE0tSg?oc=5",
+        "domain": "news.mongabay.com",
+        "publisher": "Mongabay",
+        "publisher_url": "https://news.mongabay.com",
+        "language": "",
+        "seendate": "20261216T011145Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Conflict and Civil Unrest Index & 2027 Watchlist",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03OWtJQlFQTTl3UW1yM05Rd0JWNUc3ckw5N3dxcEJ0Szd0RGhnTmlvLVF5Mlp4ZmJLbG5yUnNJWlpOd2dNXzRXU3lCN0ZiY3NKMHN2b3F0YnBNLTZ3aFY4T2tzUEt0bEhLYTMxZmpsWEpBZEZVOU53?oc=5",
+        "domain": "acleddata.com",
+        "publisher": "ACLED",
+        "publisher_url": "https://acleddata.com",
+        "language": "",
+        "seendate": "20261212T071939Z",
         "source": "GoogleNews"
       },
       {
@@ -229,13 +269,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Conflict and Civil Unrest Index & 2027 Watchlist",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03OWtJQlFQTTl3UW1yM05Rd0JWNUc3ckw5N3dxcEJ0Szd0RGhnTmlvLVF5Mlp4ZmJLbG5yUnNJWlpOd2dNXzRXU3lCN0ZiY3NKMHN2b3F0YnBNLTZ3aFY4T2tzUEt0bEhLYTMxZmpsWEpBZEZVOU53?oc=5",
-        "domain": "acleddata.com",
-        "publisher": "ACLED",
-        "publisher_url": "https://acleddata.com",
+        "title": "Inside the BLF effort to bring women into the Baloch insurgency",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzdnX0Nfd0lNZ2ZTbzg1Vk1DSFc4Wnh4NlZEbk5IWm45YVpPMGtXVTljcS1CbDZuSVVSUzI5MFdMQmRRRm15X0o4UmZyTF84emhYT1R4Nm53ZmZxREJDMGFkazVsb1hTcC13V0VWX3hjYTM3MTk5SUUtaUxMSl91Umxrdjl1S0RoMmd5ZFcxREFVbldydF8tXzd1U3Y0WndGOGRYb01qZw?oc=5",
+        "domain": "smallwarsjournal.com",
+        "publisher": "Small Wars Journal",
+        "publisher_url": "https://smallwarsjournal.com",
         "language": "",
-        "seendate": "20261212T071939Z",
+        "seendate": "20261216T061814Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "States must work together to protect civil aviation as conflict zones multiply and shift",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNU43MU5FdmhWbm9QaEo1dXJVWU5xZ2kwVENFcVFxMWhvNnFCUUNuOV82S2puYnNuU3kyWm9Gamdja2d4eW5jaUQ4TmFRWmFYQU9SbGpBeXFrWi15N0tydXNkdlJvRVpqNTJmWUYwZWdHU3FZZmpXcWd1OFNmYUx3WkRwVmRSRTgxUU0yZmxCbkI3Zk9UbmVkUXlGUGJwTll6RjF4WGhyV1F2eUxlb2s0?oc=5",
+        "domain": "www.icao.int",
+        "publisher": "International Civil Aviation Organization",
+        "publisher_url": "https://www.icao.int",
+        "language": "",
+        "seendate": "20261215T154403Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "European conflict, global values",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hR1JSSzdJeXFsQ3duZ1JVOC0yZnowZ3V0dE5LRjNHeTd2SzNQWXBtV2YwbnBYN0lOdmpiMDByWTRkeV9HNzdpS2lSOTgtbk40cVNvNzZFZk1VZUQ2aFRvSUd6U3FlTlJuRWc?oc=5",
+        "domain": "tribaltribune.org",
+        "publisher": "Tribal Tribune",
+        "publisher_url": "https://tribaltribune.org",
+        "language": "",
+        "seendate": "20261216T201949Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "OLAF investigation confirms unresolved conflict of interest in Czechia’s RRF project selection",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbXIxdG9CWjVFLUJLOVBpMDhFYTd1Y0lTV1BWQWNvZnBjV2RNMTBsWGljamlZOHEzZmZTU0JvajNxLW16S2RSSWgwRy13ZGVvUkYxLTQ5MU5kS01UdHY0eXVqY09qSW9Zd0JzMlB2RllMZGJRckdfNW14WlZRdVVmM1RPR3o5bHVpTTdJSUY2NG1idDQwdkRURkhZOHRGMFE5UDdra1A3US1JcVpjUUhlNldNTEpGSkdFeXRrb1FIb0ZQaWVYLWkyaGFHVVhMeWg2Z0ZvWTdlWTVYaDhIT0lsdmJjQWxuUQ?oc=5",
+        "domain": "anti-fraud.ec.europa.eu",
+        "publisher": "European Anti-Fraud Office",
+        "publisher_url": "https://anti-fraud.ec.europa.eu",
+        "language": "",
+        "seendate": "20261214T105534Z",
         "source": "GoogleNews"
       },
       {
@@ -259,23 +329,13 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Genocide is Israel’s crime, not Netanyahu’s alone",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUjQwbWc3MFlfbFh1MF9GZ3lZV09LSzJJS1ItN1RGOGFGbDhzTUV4Tkx5WkJfRkxwaXlJRlhXaFVkbmpLSUdEM1RkRV9lV1VvR2E2NzhFTGVNNkluRlVCUklWeXhEenNKWjM4OXlTT0FZbUxaLUdsYTA1amgza0JXSGpLWFNlNFp4SkoxRUdhS3E2U1l6aWpn0gGcAUFVX3lxTFBhVDFHNEF6N0dHRTJuSzhFNmptSzM4ZTRYNjdmZnVWR3BGQ0ZVSktBWUtySkJLajI5Zkp3X0N1Q0hQS0hnUjV1Rmlndy1uNWZBbDc3MjZ5cmVYMG05Rkh0QkgzVWlZY1JSZ3NqWENNbUdDMHVOMkVTdlVCMTByY3AxUzZWbmdJV1NkS0VlTFlPLUxTakZ3QWZGSTY1Zw?oc=5",
-        "domain": "www.aljazeera.com",
-        "publisher": "Al Jazeera",
-        "publisher_url": "https://www.aljazeera.com",
+        "title": "Mexico ranks as most dangerous country for journalists outside conflict zones worldwide: RSF",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQb1VOOW5iSjRvVjFxczRkTC05VGhwQXJBUlhFdWJRdVB0SmNGcGI2UTRsWlZRX1JmaGlYb3FlSnRWODNiM2wtNzdzdFFOS015WC1lODA4WVFhdy1fRlUzd2ZhcXN1alE4TU5hbFdEeDNHdTFNVl9qd0s5ZEdoTHN5OHNScGg5SFlpZmZWeUFpaU9qR2FSWjh6aEFFUnFrRjlDRzNiRzNGVnhnQ1NIOHlyN3dDMkdOLXZla1d5Tm9RMA?oc=5",
+        "domain": "aztecreports.com",
+        "publisher": "Aztec Reports",
+        "publisher_url": "https://aztecreports.com",
         "language": "",
-        "seendate": "20261216T080345Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Judge removes Ray County prosecutor from office after intimidation, conflict of interest claims",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQzQ5M0llWG8yanpTZ01tTm80RHM0SVpwakF6a2R1WUJ3YTAxa3gyekg2d0ZGZ2hCMkp3dXZlVGVFakhIOTFUbERiZnF5RDFDTDVNeVI5UE9tdGYxX1RzTEYwSWZJeklkSEFIaC14OTNiVENUd2xkLUlnWTdtaVZKYTFlbFEwRzE0N0RMeDhIbWpQb2xRSjdXS2FmMmY2cy0wdHVJMHh3THJRSUVFQldHRldid1k3SG9ucDRHVdIB0AFBVV95cUxQRVJ6MEx3XzBOS0dETHE2MEhTUWdfUnNtZ2pCSFZEZ1V0cG9xZ2xpbnl6MkhoMXFpRTRmc3E4S1dPNlhzV1FMQlpVYlg5cGdidTYtOTlicEdKMDJkazF5Z01ZQm9RcjBLQmdsQ01IajhtYjE1Smt3ZDRJamZTVlV2V052UmFZTVBqZkVtWFA5Z21hSE1GcUVnSnlJNFVubi10WW5GdW41YV9COC1TNk5QdGF4bktOR2pFMGNMaFBrV19TQ0pVLUtMYWhhTlZMSnpK?oc=5",
-        "domain": "www.kctv5.com",
-        "publisher": "KCTV",
-        "publisher_url": "https://www.kctv5.com",
-        "language": "",
-        "seendate": "20261216T000700Z",
+        "seendate": "20261216T193549Z",
         "source": "GoogleNews"
       },
       {
@@ -289,93 +349,33 @@
         "source": "GoogleNews"
       },
       {
-        "title": "District 97, 2 Irving parents in conflict over meeting behavior",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNTZkRDI3N20wX2x1QVdmZm9xTnA5bmpBV21MZHlTSUtyUG1RRVl6NFVBcENtWVhadWR4dGdTNjZNeEZKUGZRWkxaUlp1UmNITHpSc0hUQ0dxNXpadHVPczdDc3dzRlRNT0hoQVV1V1RoZjRTVm1TTmR0b0FMbTEtU1JURzRWREJC?oc=5",
-        "domain": "www.oakpark.com",
-        "publisher": "Wednesday Journal of Oak Park and River Forest",
-        "publisher_url": "https://www.oakpark.com",
+        "title": "After months of conflict, CDC changes US measles death total",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mUVRnYlZYemxZUXhCNU41bklNTFRPd3JCZW82TXZHejd4UkJUSFhtMjhTRzNUYUdTUUtjdDUzVDgzcXJaNGludVJmaFJXTmdRVktOUFBhaE5ha1BGdm85cFFiY2V1MV91cjdCeDZIRlBRTTRESFJDdkVtNlBqSXc?oc=5",
+        "domain": "www.theatlantavoice.com",
+        "publisher": "The Atlanta Voice",
+        "publisher_url": "https://www.theatlantavoice.com",
         "language": "",
-        "seendate": "20261215T171337Z",
+        "seendate": "20261216T192424Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Report shows only Ukraine has seen more than the 15,000-plus conflict deaths in Nigeria this past year",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGJsSFl0Vjc3Z1ZQNUlFUWZqcTNfam9jYWlMbW0zUk1OZC1zRm9NUE8tWktBdnAwRzNMSE8tbXhSYkJOb3hRU1dHd3EzVlk0R2hTejhUQTh3WDdKdzhaZmNJbWtMNURTLWlMUTR5WkJXZlhrakxHdTQ0Ni1rcVBKUzFMbEZhcE82aW1rc3R1d3JRaFUycE1VMtIBmAFBVV95cUxQa2VzMEtDS3pzaVNBN1RiZzEtb0d1UkdzNGs0Y29IVTJJb3I5dnBTOEJCdmtPa1BnazVYc3NYZ3hHT2loSkYwekphSm1lY0k5TzEwSlR3d3FwOTVVdFRwMC1FcWg2dlg1YkM3cGZzZXVucUl2SmFaZVJTVG1KZzk2VENockZ6dWNqZVZ6Z2tQSE93MWFuS2ZFdw?oc=5",
-        "domain": "www.dw.com",
-        "publisher": "DW.com",
-        "publisher_url": "https://www.dw.com",
+        "title": "Oklahoma basketball set to move Kentucky tipoff to avoid Citrus Bowl conflict",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMklKSGdpRE1rbHdlX2NTSUo0RGRrbF8tS3djUkVleVUxbEJ5MkZBVkVkLXFNdWd2MEM3OHhnTE50TU5EZ01lTkRWV1JqU2txQXExMjN2QWNENmxxZk0yYkQyNmJiVkRxV2lyelJ5TUNXbTJUVWtBcUFEWE9QNmxTdk1XYll3b3QxY1VHWnJXR1BqdDE2S3pGUE8xQlF4QzFkSzRUcXpDQ3JMeWRJd3lQTUs3eC1YalV4cGx0OWZBWFhQa21nVmh4emFRaFNfaGllOVE?oc=5",
+        "domain": "247sports.com",
+        "publisher": "247Sports",
+        "publisher_url": "https://247sports.com",
         "language": "",
-        "seendate": "20261215T014625Z",
+        "seendate": "20261216T160217Z",
         "source": "GoogleNews"
       },
       {
-        "title": "OLAF investigation confirms unresolved conflict of interest in Czechia’s RRF project selection",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbXIxdG9CWjVFLUJLOVBpMDhFYTd1Y0lTV1BWQWNvZnBjV2RNMTBsWGljamlZOHEzZmZTU0JvajNxLW16S2RSSWgwRy13ZGVvUkYxLTQ5MU5kS01UdHY0eXVqY09qSW9Zd0JzMlB2RllMZGJRckdfNW14WlZRdVVmM1RPR3o5bHVpTTdJSUY2NG1idDQwdkRURkhZOHRGMFE5UDdra1A3US1JcVpjUUhlNldNTEpGSkdFeXRrb1FIb0ZQaWVYLWkyaGFHVVhMeWg2Z0ZvWTdlWTVYaDhIT0lsdmJjQWxuUQ?oc=5",
-        "domain": "anti-fraud.ec.europa.eu",
-        "publisher": "European Anti-Fraud Office",
-        "publisher_url": "https://anti-fraud.ec.europa.eu",
+        "title": "ICAO urges global cooperation to protect civil aviation from conflict zone risks",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMEkzX2x0Uy1TYi15V2dEOExQMTJiRFpDX2k4eXJCZm9IYXlBbjRGd2ZkaHlsUHFjVzNyTGhvRnBUbnl1ZVZBaUVVdGpCWDRJVlNVTG9MWGhXYzBRZThVRHFodTVGbUYtTHBmLTc0N2RMMFV4SUI1emFkaHBnWGxZMVp6cjVkQlNnVTc1LTNPT1MwVDR6M3dDeGlIMmNPWGVHM1oxUVVRWld4SXdK?oc=5",
+        "domain": "traveltomorrow.com",
+        "publisher": "Travel Tomorrow",
+        "publisher_url": "https://traveltomorrow.com",
         "language": "",
-        "seendate": "20261214T105534Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Trustee Foley Responds to Claim of a Conflict of Interest on Freightway",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPU3hfaG4tMTBKVGllZEdrT01LNTF4Smp6dVlWOWdfNnN4RkdzVVhybEtYbkdyUHQ4b09uYWxfY1c3c1dtaDhxR0NONnBUdDFXRndzenR2NThFSDZWeWdZaURaMnhGdnc4a0RJOVFnZmM4RmRGdloxUU8tSnN0OWltN2hEQUgxbFdiWWI0Zkh5OXpUS1JqbU5WZmgtcFU1TkR0ZG8yd01kTExyS29DMVhPRzRWaGZST1FoczNhLWxWSzJVTUFKM2loWWpmTnFJdw?oc=5",
-        "domain": "scarsdale10583.com",
-        "publisher": "Scarsdale10583.com",
-        "publisher_url": "https://scarsdale10583.com",
-        "language": "",
-        "seendate": "20261216T011017Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Iraq targets militia stronghold with order to disband brigades",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDBpUGJrMWxWblhha2RRYXRiVHVVazBPVmppckF0ck1TcUdmeEZ1U3NzU3RMbzFOUHMxUFFLRkFfcXJsV01hZGJZcEtZbXVyVS10QmQxRmZ6T2dSa2NYcU5UX2hDZnhUSE95dmRpTzRHWjBhOFNzY2lWa3E3STl1Qm96blRub0E?oc=5",
-        "domain": "thearabweekly.com",
-        "publisher": "The Arab Weekly",
-        "publisher_url": "https://thearabweekly.com",
-        "language": "",
-        "seendate": "20261216T040353Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "As Whiting nears retirement, Space Command steps up planning for conflict in orbit",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWXd5TVIwSy1ydWY5Z3pHRDVmSlV5SEdMVnE2ODhVUE5HWnhhcW9SaVpsN3FlajExTG5fekhRTzBoZTJWNk14cDJ1dWhOekdsRDNsY3R0SXlXWW8yeWJ0WDdlVXVaVGNSWm41dzJ1eFdSdTQ4VWdfYkdrVV9KVmRaZkNYa1paV1VOTHI1R2pERjZTNFBpeWZCVXB4Y2VyMHFpRmxEYTdVNA?oc=5",
-        "domain": "spacenews.com",
-        "publisher": "SpaceNews",
-        "publisher_url": "https://spacenews.com",
-        "language": "",
-        "seendate": "20261215T140000Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Dealing With Conflict",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYng2Ry1Mek9FVG5kOW44NGhZeERWZW5KbmNUMEJpOGJDUnNlQTc5UmpMTnJwcWhLSXZEOXJuZVRjcDNITThTalhnZVNOSjRKRUtJWnB6bjRKTEdzNXZLTXR2Q2RwNExPNWF6MkZOSFFPTUYwZUZ4R1lSSHJNUHBIdGxqR3lDcEVDYXN3UQ?oc=5",
-        "domain": "newjersey.news12.com",
-        "publisher": "News12 | New Jersey",
-        "publisher_url": "https://newjersey.news12.com",
-        "language": "",
-        "seendate": "20261215T175053Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "This country is the deadliest in the world after Ukraine",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYkNQX2VxRkVOOGIyeGM1dmFKTmZSOVJ1VmlCaF83MXVNMHlsSTE3X01wTTg5dEZRX19Fcml5aUtpQXh6cEFvSU1fZl9vVEJyOEl4eEJBZEprOTMxVnhaTk5YRE04SzA0NHhyaWdaaEkzZW5CQ1UxOFN3cGc2X3JJa1F2RU15TGJoMDVLYU00UVllMy1yNGlKdlJDbWdtQWpVMk5pZ2JuZTBRU01xN0EtSUxsaw?oc=5",
-        "domain": "www.washingtonpost.com",
-        "publisher": "The Washington Post",
-        "publisher_url": "https://www.washingtonpost.com",
-        "language": "",
-        "seendate": "20261215T211500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Antonio Guterres laments global conflict in United Nations farewell speech",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lS2tmOGQ5WHF0MkhWMDh2Z3NLY2xQZlRuX0dUd2JNTnZpOXlHVFE0TUVQY0l1UmdSODdGS2dCR3FzOFZGVWdudGhBT2FFbERyRk9TZE9wRmp6YzA?oc=5",
-        "domain": "www.bbc.com",
-        "publisher": "BBC",
-        "publisher_url": "https://www.bbc.com",
-        "language": "",
-        "seendate": "20261215T021829Z",
+        "seendate": "20261216T153525Z",
         "source": "GoogleNews"
       },
       {
@@ -389,53 +389,43 @@
         "source": "GoogleNews"
       },
       {
-        "title": "From Mediator to Power Broker: Türkiye’s New Model of Intervention and Mediation",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYUlvRjF3bk9yRjlRY016dHVIWEYyb2M3d0JTLVF6WmdOWUpSWDJYaURaS2dPOFJ0Rk5UX3ctcWphREFiN1BEaTgxNk5qYmp2a1Brb3FscDhjNENISEVOejBMWUV2RGpzT0RPMHNwdVRfbmZxcHQyUVdtNEN3RHhjbHJLU3lPVmoxM2pjclBHVDR5N1pZbHZqR0RkbWh4NGFJblpXVzItTWsyenZuQ3RaQzZ4YXFoeHEzM1gtOU9IWEV3ck5SY2t3c2VfWGdYTGE5WWc?oc=5",
-        "domain": "www.iiss.org",
-        "publisher": "The International Institute for Strategic Studies",
-        "publisher_url": "https://www.iiss.org",
+        "title": "Iraq PM escalates push to disarm Kataib Hezbollah militia",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaDkwMWpYVTJxRVB3Skhlei12dmtNcUdKcGpqLTk1YmtjN24taWNEanF3ZUl2b3VmVDFNMkY4Y2U1VTg5LS1SZFpKVE9VbkxUZnpiMXcxSXZud2JGb09VYkVsbFhVNzVqbGppOU5uQ0hUSVlIWWdKTUlFSlotcmU1RWowQ2pyU2NUUWpJ0gGQAUFVX3lxTE15ckdWZmxtTXQ3ZjFaeUs0NjVoR181RjhZZTc3TFdoMENnT3V0S0YzU0VPSXZjbTlqaDBkeGpjN1BWa1pqX0ZpdER3Y2hLWGpzT1l4aDhOZEV3ZnNKaWRDNlM4ZUpzeTVSSkhVWExNYVB1NXY4ampJVzBoWmJLazFfQUNyOFlDU3RQb1RIelc3WQ?oc=5",
+        "domain": "www.newarab.com",
+        "publisher": "The New Arab",
+        "publisher_url": "https://www.newarab.com",
         "language": "",
-        "seendate": "20261215T130657Z",
+        "seendate": "20261216T135936Z",
         "source": "GoogleNews"
       },
       {
-        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+        "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
         "domain": "www.aljazeera.com",
         "publisher": "Al Jazeera",
         "publisher_url": "https://www.aljazeera.com",
         "language": "",
-        "seendate": "20261214T191847Z",
+        "seendate": "20261215T213222Z",
         "source": "GoogleNews"
       },
       {
-        "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWktFZlkzTDhNbkdYNlF5YXFrcVpNLWRlOVViUm0zRUxUenlfNTRRazk0OElpUnAyZWJPX0QxV0FtSW9sREFyYUthc0lOSFhUZ2NrdTFobmlVYk9WN3EtUmhrOVVsY3ZyaVJqU25SdURLTlBKMHRPTTZxLThRTUVFVnJXV0hhMU9qLTVNTmFVUEZlT19kcDlwOXV5Rm5zeEVMajVrd1JpMlhDR1ZzMVMwUnY3NkJZZGlNZFR3?oc=5",
-        "domain": "www.theguardian.com",
-        "publisher": "The Guardian",
-        "publisher_url": "https://www.theguardian.com",
+        "title": "Realism and Cyber Conflict: Security in the Digital Age",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aVE9CdnFIZzJMd3JWMThDOG1lWjRIZFdXR3YwTHljR2NOYzhta3dzZ0JLcFAzVGFIaDV3RHFjckgya1M1MkhEQUwxMnpMOXhMUS1JMHhEQVBONmNNZGUxZFdmOThRdC1fV0E?oc=5",
+        "domain": "www.e-ir.org",
+        "publisher": "E-International Relations",
+        "publisher_url": "https://www.e-ir.org",
         "language": "",
-        "seendate": "20261213T060700Z",
+        "seendate": "20261216T123329Z",
         "source": "GoogleNews"
       },
       {
-        "title": "Docsvault v19 Enhances Document Management with Duplicate Detection, Conflict Check and Reusable Templates",
-        "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRDd6V3ktMW5kOHVyVXJNaVNxOUV3OWxPdElzR2cwRUREMFprVkN1MG1VN0dZU3ZsSi0wTW1vSFpMTWlwQVRtS0VhcHFycy1uZi1IdGRwVXJrOGhCTTJmU1JSZkpLVWFPZmI1SF8yVTZGbVRlTktBa3JvcUl3dlhQbEo2dnBkLTdYOFRoc2pOVDRSWDZPTEZHVzViRjUwczB5UklodkNLaXFtaDIzajVnYmNZcTZxdHpzV3R6U3E3S1FGb2JKM0JjdWhGVkN0SHVqZnFFQlVVNlZiaEMzT3BEN05tTXJHd2ZUQkJIckpoNGktZVdlbmJuUUxEVFU3d2M?oc=5",
-        "domain": "www.democratandchronicle.com",
-        "publisher": "Democrat and Chronicle",
-        "publisher_url": "https://www.democratandchronicle.com",
+        "title": "Nigeria Battles Insurgency, Banditry As Conflict Deaths Exceed 15,000 #trusttvnews",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qa3RqTlIybEg3SUtKanBnMjR4MW9UcG1yeV9ycDNBMWF1X2dmVG1KT3FNenNFRlhabHlaWjk3eFZlSkJ5Y0tQcHVVUUZwMVc0dDVnODNB?oc=5",
+        "domain": "www.instagram.com",
+        "publisher": "Instagram",
+        "publisher_url": "https://www.instagram.com",
         "language": "",
-        "seendate": "20261216T013428Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Lebanon Unrest Is Golden Chance to Crack Hezbollah’s Immunity — Or Restore It",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPd2R5ZlJOYWExcEg3Ynl2Q3E2TWxIQTZNX2ZMd2dUazJ6TGdUUUJzaE1IYTVPSjdpMGRKSDR0YXlBQTh6NmFqWWQ2dnd4dHBMR1h1S2lQM3dQVVAxdEsxTUVuN0syVmRVMjFRME1zMTJMSTZOMVpJQWhsb2pPYUhYMzhhQ1FfV1o5WU84S2hCNnJ6WWNOZlRWNGZWT1hQaTRMZDR2QXJQQTVseHU4SkE?oc=5",
-        "domain": "www.meforum.org",
-        "publisher": "Middle East Forum",
-        "publisher_url": "https://www.meforum.org",
-        "language": "",
-        "seendate": "20261215T160826Z",
+        "seendate": "20261216T095902Z",
         "source": "GoogleNews"
       },
       {
@@ -449,6 +439,56 @@
         "source": "GoogleNews"
       },
       {
+        "title": "OPEC can deal with instability from conflict in Iran and Yemen: Al Ghais",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2pScWsxcFhYVTR4NGN6WGhEODM1N0tlVG5SR1poV3RMYkN2cmEycGdfeVljMWUtRzJNdUJxQjRUdHlsSEJtSUlnY3JXaEEtcmx3YXdzcjNVZTVDU192VmVPX2J0dVhCWTVVNkt4OWhNcEJLN19GdXN4OHRPbWd6QmJYTGIxWjFkVnl0ZS1QV2pPVV9BUzhZVmMwUUpaV1o3TFBEaUJFNHZGbzNXSDFYaFpDONIBuAFBVV95cUxQc3pVcWJCakIyNDFScjBoRUFHbXlMdTlwS3BMeXhaU0xBY29ycTdpMEhtVElUNm1PTWc0UFlreThIQ1dNbDhldThqZXZKZ3FCMEZzcDJ1T2xVQUMzd0FzREpxUkhwOXFaZ3RkM1MzLUVlbS1iZVd1VkhLLThMaXV3eHNGdUdZZV9FbFlBVXVNc3BEbHBKMlgzaGs2ZENYOXBUVUprZ1Rnc3FrUGRDUEVDbVc2OFJCeUpQ?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261214T191847Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Antonio Guterres laments global conflict in United Nations farewell speech",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lS2tmOGQ5WHF0MkhWMDh2Z3NLY2xQZlRuX0dUd2JNTnZpOXlHVFE0TUVQY0l1UmdSODdGS2dCR3FzOFZGVWdudGhBT2FFbERyRk9TZE9wRmp6YzA?oc=5",
+        "domain": "www.bbc.com",
+        "publisher": "BBC",
+        "publisher_url": "https://www.bbc.com",
+        "language": "",
+        "seendate": "20261215T021829Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "SEC adjusts start time of Kentucky vs. Oklahoma to avoid conflict with Citrus Bowl",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQTEyTjVMcXBSdm01bHlpbzRzMXBCMjVaLVRkdmJ3ZndSMEdWeE5MT0lLck1wREYyeVE1NlNYdXh4ZU1DdG5BVWlsOXJTaFVmZkFBajdxX3Ntbmt5bzV5bnoySzdsR1VyWHNJZk5WM2R1TXgzNVNFU3czV2E3RllmaTBBWmNuV3pOSVNHb0Z1RjdxWlpXR0Jlc3QwU2V6MFZrczc5aEZvQ3BPM3hR?oc=5",
+        "domain": "www.on3.com",
+        "publisher": "On3",
+        "publisher_url": "https://www.on3.com",
+        "language": "",
+        "seendate": "20261216T163539Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Conjoined babies die as Israeli restrictions delay Gaza evacuation",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOajh5X0RQRlJXZHVwZUVkNXFoQ253RjBvSHVKc3JGMk04NFJsdTBlNWRkdUctWktwdDBKd1hrQnFZR0w0blpVeUQ3eGJXaGVzV3daOEFWNHVpeXZvOHk2RUNFODBtTWJKcHlsLXNJQ2dNa2Z6M3ExbzRvZnJtRE9Ual9qSGhUUklaYmpyS3k4SGw4Q0I0WDlHZFg4UTd6VWhDd0w5bmszY1ZjYjVIYXlNN2xHVVRKTmxNM0NB0gHAAUFVX3lxTE5VeW1RN0g2Um5RODF6S3lCOWRuWGJkN0R0dWltZ0lhVGdDMld0Q2puRjgyOEFXWmN4NFhmUXd3eDlOd0MzNUFiWEktV2M3dzJjdXFZMlAwTm45QVdNZk1pcVdNWDBtTml1M1R3aDk5X2xnZDJTU0NKN1FkMG5nLVNvcWZIVlJzVlVkamVxYWlmSW05N0Y5MklZR2xoSldQSG5FSU5RcFdVTldjOHVyeXNjcTNJOWxMcGhaRGxMUVFLeA?oc=5",
+        "domain": "www.aljazeera.com",
+        "publisher": "Al Jazeera",
+        "publisher_url": "https://www.aljazeera.com",
+        "language": "",
+        "seendate": "20261216T191106Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Preventing Regional War in the Horn of Africa",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00RG94b3p5YmEtREcxc2x3WTRUYUw4LUl3a2RwSm00Mkg1LUp0NTVYazZ2djlsZEJRVWxWUGV5Tm9WQ3NaV21oTDJTcGtwQnJNLXV0NUhXOWxveHVyTEhtcUlITnJnUGRyMmpwMllyS2FEdnN3Z3NEakhyM2RfZw?oc=5",
+        "domain": "www.cfr.org",
+        "publisher": "Council on Foreign Relations",
+        "publisher_url": "https://www.cfr.org",
+        "language": "",
+        "seendate": "20261214T162348Z",
+        "source": "GoogleNews"
+      },
+      {
         "title": "Yemen: Authorities Curb Information During Conflict",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeW1ZY1NQd1RweEVuYjNLX1QxMGRObDFZWmlCSUd4NFZmdmRkVDllbWEwTzluNVJWQW16YTNRNUU2bmppenVOcG1uRXg0dVZWcEdYXzFQb0tvUnJFUlFHckdRYmVoUG9sbmw5d3pKbHotVUlHdGVURi1pbFQ2NmxlN210NVlyME0zV2czYk11QQ?oc=5",
         "domain": "www.hrw.org",
@@ -459,13 +499,23 @@
         "source": "GoogleNews"
       },
       {
-        "title": "Dealing with Conflict",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9pcEwzTE5uMGpob3pidkZrS1ZGY01wTnNyTWVFVTVUcVc1bkx0LTl2bFA3bXZxYThQLVc2c0JKTkVQcFUtNjc5MXUtOWtTT0dtbnhXS2dHOTBlNTVDWlJCVzBn?oc=5",
-        "domain": "westchester.news12.com",
-        "publisher": "News12 | Westchester",
-        "publisher_url": "https://westchester.news12.com",
+        "title": "Tips for conflict resolution around the holidays",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUjZqZFpxRmh2OTJCczFJMTVYTGVsTWZzU0s2X1hPM1hQVUdCSlZJTXVkY04zcURGZ2hWRWRuT3F3RXNvS3A4ZXRSRks1NXR1WjNPeERNb25jSWdYa1VaYk5wZExOdUxZSW43YklLYmk1NFJZNUVFZEJpRzR1VGtpS0wtR1JKWG1aem5HSTJETzY2b1N2akRUMFZySVVhWGdyOGh4RVZrem1QRkdaRTN6Tm5FX0xDajJDTTdfZFJiN0FiR19DSEN3b2JB?oc=5",
+        "domain": "www.kvrr.com",
+        "publisher": "kvrr.com",
+        "publisher_url": "https://www.kvrr.com",
         "language": "",
-        "seendate": "20261215T170541Z",
+        "seendate": "20261216T182600Z",
+        "source": "GoogleNews"
+      },
+      {
+        "title": "Nigeria second deadliest conflict-hit country after Ukraine in 2026, monitor says",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXZoRWhncl9iTDF5N2FjdFJsYld4eUhNV1E1ZjlrLWFDem1zbzhaTFhIbUFSZlFrXzdXTkJRaDBHUUpOQTdxbWNfaWt0WEdpOWNMT3NZNmJrelk2THJKTEdvQ1UwZi1iVnhqV1lJVV9IR3UzNkstWEh5amNtYkdQTDNZVFhtcmFmYmpGVzdOM1g2TzZxUTZmSk5GblBzWDhCVWlTRE5SaFh6WkFlUWNSdEp3UHVQaFU?oc=5",
+        "domain": "www.euronews.com",
+        "publisher": "Euronews",
+        "publisher_url": "https://www.euronews.com",
+        "language": "",
+        "seendate": "20261214T102739Z",
         "source": "GoogleNews"
       },
       {
@@ -477,70 +527,10 @@
         "language": "",
         "seendate": "20261215T050000Z",
         "source": "GoogleNews"
-      },
-      {
-        "title": "Iraq PM piles further pressure on Iran-backed militia",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzBKbVpFOVpDNlJrRHNocWJldVd5eWltWjJOaUM4LVBsMUxUUVp4djhrMlVsZ0VYa2xHZ3hyY184S285Sm5hdHB0Vmo4dGNSU2xxVVg4TW1NVVdqLU1HcXpJUlc5S0x1UV9ONW1hRWZZOFM1TnBieG9NXzVZNFlmY3ZXRktIU2JOMElWYmUtRy11VVBmdkZMLUQzVm9Eb2Y2cDNQMFFWR0psNlFyZDBv0gG0AUFVX3lxTFB1YTFXSDFmRGZGbmk3amV2MWtBVUhkWGpubDlwXzZOQVdTYWxCWXhTR05reTV5NVdqMDZPRUZnRjFtSGdPdlB6NVBqdVJCLWU2ZTIzcDVsYS1UNHZxbF9UZms0UzB2NHFpMnZvTXZDYnZGS08tZmVOS1NiaTg4RzBucmNrX3dQX3JPcHo1Uzc1X0VjQTZ2VFhBTF9SWDYwZnJBaERkdndqMjc1cUx3eFpwLXphaw?oc=5",
-        "domain": "english.alarabiya.net",
-        "publisher": "Al Arabiya English",
-        "publisher_url": "https://english.alarabiya.net",
-        "language": "",
-        "seendate": "20261215T213500Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "The Gulf States in Africa: Mediators or Meddlers?",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOY2R0eFQ0cVQxUWNsbkp1YldtSnlmdjF6TURvZVYxQS1CQTFUTk5sSHNIMHhOZ0lQOEtrdnRNeGRyeDJRdTdNR2xRem5vUVI4aXpReXZ2UFZIWEFlalYtemVTd0hVeDgyYjhaVG9CalA0SnM5RXBnMncxbTJRZzVKZzlHMVFac2syNmhDVjgyb1ZTY0NuckVOVkhybFFtQ1UzSFhNbDJqLVc1UHAzVmVwUnZUa2lVcGlKY1NiVnByT3ZHLWtT?oc=5",
-        "domain": "www.iiss.org",
-        "publisher": "The International Institute for Strategic Studies",
-        "publisher_url": "https://www.iiss.org",
-        "language": "",
-        "seendate": "20261215T130657Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Our man in Bogotá: De la Espriella escalates the Colombian conflict in the interests of Washington",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9heDNSVFpLNkVfMXZfdTJDOGp4cnB3RWJvRC1LVlNCTG54XzBBRkNPT2lKX2wzbmRMWm5JV0dmRFhGOEdEd1VHeDFzUkEwUkFCYzFZOEtENmhtNVA1dkt1Tk54WTNnajZR?oc=5",
-        "domain": "www.wsws.org",
-        "publisher": "World Socialist Web Site",
-        "publisher_url": "https://www.wsws.org",
-        "language": "",
-        "seendate": "20261216T025748Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Aid group criticizes G20 for ignoring conflict proliferation",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ1N0SjEyVmFJWHpMMENBRDU5UHZDcUxJZzhZU0c2dDB0N3lJUG5OTzlRNDljRkNHanVidkUzVloxZ0NRMklfMDJNRHFtMHZrZkpYandqZlZ5SEEwSG4wY3RsV3l5YWVhM0JsMDBrZnlRbVlsWDJrMW1nWWEyQjM0RFIySl83el9yQ3NiVjcwTzVWeHUwMFY5RHZyTFFtRTF0X09N?oc=5",
-        "domain": "www.reuters.com",
-        "publisher": "Reuters",
-        "publisher_url": "https://www.reuters.com",
-        "language": "",
-        "seendate": "20261215T050946Z",
-        "source": "GoogleNews"
-      },
-      {
-        "title": "Nigeria ranked second deadliest country in the world by conflict watchdog",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmFWXzVINEtVQzBlMGw0Wmg1emJkU1NJcFNKQ201OGNhWHhoVmVFa19wOHNXWlU0WWd5SmVBT2J2NlZLY25hQnZqUXczMFV2ZDZtdzlBQzJ2V3RPME53eFZrdjZXVHFadTVLd05ZSGJxU1FMMzdzX1B5aWlNTk4wMURUUjFlVFZMWEZQRkdHX0FNWUE0MDZ1ZWZYMTVzT21QczVQRA?oc=5",
-        "domain": "premierchristian.news",
-        "publisher": "Premier Christian News",
-        "publisher_url": "https://premierchristian.news",
-        "language": "",
-        "seendate": "20261216T031946Z",
-        "source": "GoogleNews"
       }
     ]
   },
   "events": [
-    {
-      "title": "Lebanon: Unrest challenges government’s pledge to disarm Hezbollah",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwenNqdVdDUDZXMXl6a1MzbEt3SEZFY3E4WThIYWc5d3VTeDRIbDBtcGpUMFpyb3B6Unc1S2N3WVNrY1JhYjBtSS1jSVRFNUtuZ2JCVnoydkNkOVk?oc=5",
-      "domain": "www.bbc.com",
-      "publisher": "BBC",
-      "publisher_url": "https://www.bbc.com",
-      "language": "",
-      "seendate": "20261216T055655Z",
-      "source": "GoogleNews"
-    },
     {
       "title": "How Sudan’s Conflict Explains the World",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WZ29hYkVGVF8tTXdLejRQZF9fS0RGNXdRV1lmRUNUNUFJcEJoWExVLTRlekNFMjFpT1VPMUJTME1RUmRDc1ljVGJacUk1RGNiTzlWcDZscmxTWGd3b05jOHJqbExETDh6RDBCY0Zmd29pVXM?oc=5",
@@ -562,6 +552,46 @@
       "source": "GoogleNews"
     },
     {
+      "title": "Conflict, Cooperation, and the Economics of Getting Along",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOG5seUtIWWVNMGhOSzhpLWRhR19pTE9ZNmFYT0ZLYXlYRkxQbnltWkwxZ2htY0tYU1k5WnFNMlU5UlJnLW9ST0pCYjlxVVRLLTFubWxncmhxbDVEcGdqbXBYTENQTW5KWmhaSFJtSXVxeFJ6S21KZXNfbWhUYW5IWjdnZUd3VG03NWc?oc=5",
+      "domain": "www.gsb.stanford.edu",
+      "publisher": "Stanford Graduate School of Business",
+      "publisher_url": "https://www.gsb.stanford.edu",
+      "language": "",
+      "seendate": "20261216T175034Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Lebanon: Unrest challenges government’s pledge to disarm Hezbollah",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwenNqdVdDUDZXMXl6a1MzbEt3SEZFY3E4WThIYWc5d3VTeDRIbDBtcGpUMFpyb3B6Unc1S2N3WVNrY1JhYjBtSS1jSVRFNUtuZ2JCVnoydkNkOVk?oc=5",
+      "domain": "www.bbc.com",
+      "publisher": "BBC",
+      "publisher_url": "https://www.bbc.com",
+      "language": "",
+      "seendate": "20261216T060913Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "At a Crossroads: Renewed Conflict and Uncertainty, Fall 2026",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUxETlZ0aTVJU0xDNEtMdlV6cDR4NHBCNDZzNXpsTzBjZkE3WFQ1YWVwUkRMY2ljZUZqWENSYTdCOHFLRGlKRDk1cF9tc19TLUo3NkxjNHY2a0RlZzFUQUxwZEVqcHg5SEN5VU1RR2MxZDZZaERITVBPd2JDWWdsMVBkOEhBWndmV0FQU3RseUxpUQ?oc=5",
+      "domain": "reliefweb.int",
+      "publisher": "ReliefWeb",
+      "publisher_url": "https://reliefweb.int",
+      "language": "",
+      "seendate": "20261216T143759Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Iraq moves to dissolve powerful Iran-backed Kataib Hezbollah militia",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcEMxZ1pOTmZsMURXc1dEcktBaE04N0NyRjU0OUgzWTNnam5fcnRhcnpjWVJGNlVIc09EczF4RWJrWGl3QzlWQ2otZDFLZU81M09sX1VBaU5qamYxY3NCb0xZME4wenNVVWVFdW0xUHFQV0k4a1hOMWVvd1JxR1NUYW1CM2J2Q1g4bnRHUlU4NFhXR0ltYUlqTTBPX1hNMmFaS3hGZHU3NDBnNnZpd1Z3LUxBYVlWM3hhVTVPbA?oc=5",
+      "domain": "www.longwarjournal.org",
+      "publisher": "FDD's Long War Journal",
+      "publisher_url": "https://www.longwarjournal.org",
+      "language": "",
+      "seendate": "20261216T150553Z",
+      "source": "GoogleNews"
+    },
+    {
       "title": "In Ethiopia, elephant conflict measures offer some relief, with locals awaiting lasting solutions",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZ0doZWpjT0t5RUljZWVZTlFHOXJBaUg3Nk45R0M4ZHEyUjdZQnRjU2QxWHltQlRrVEdjV041OXpXdWp3cWJhRjZTRFFEaHJyZUxNVENYTmh5VFhXZWQwbE1qN2FRYXpwRkJZcHZ4MklGWkZIWUZ2S21NUU5abUlRM081bENGbGVRNmhZRkZXS0RrMDJVcmhXMjk0cFl6d3Z3RG9TSjBrQnZZS1AwZ2VUek8zekFacjMxdDJBM3BSWDFnYndLYU5oay1R0gHPAUFVX3lxTE5HbFNDWWZlNVR5MU1GVU1OYU1zcXEtNmd0RTJteUtpVE9EWU8wbXNxRU1vTkxnNzNTVjZyYUlzRUxtakx3TUllU1AzQXFBR3Fhb0p2N1NReU1PbHVCYlA0LXM2ZEdSemUtUUV4SDVXaVJCeVdZYnlob3p3V0VDZ3NCUW80SEp4cVdTTWFBc2t5VE85RzY3TFBNNjlsUEJqX2o3WEpxRnJXOVdVb0I1MFd6bmxNZkdraHlETmNhbS1kR3d0VmNDMmlJd2EtejlJaw?oc=5",
       "domain": "news.mongabay.com",
@@ -569,6 +599,46 @@
       "publisher_url": "https://news.mongabay.com",
       "language": "",
       "seendate": "20261216T071818Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Sudan’s private sector amidst conflict",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMzRvRlR2TFRJTUR0M0ZhNExmNHVVRTNXV3FURWRiYkVEY2pFa00zaXhRal9JRVdJbE1vZDJYZUMzVFMySXdpeXdkOVdBdlFJTWJuWHhwbjJQakVqWUlRRnVfSkdsd014eW5SNUc0UUtmb2JmSTNTTllkX3pmdng2aHVQZw?oc=5",
+      "domain": "www.clingendael.org",
+      "publisher": "Clingendael",
+      "publisher_url": "https://www.clingendael.org",
+      "language": "",
+      "seendate": "20261216T112753Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Security Council, 10300th Meeting (AM & PM) Leadership and Partnerships to Prevent a Return to Conflict",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vcmlvek1iQXYybFhEeThLSi1oRDV5WHlqaVpBYWN5S2hhNVVzMGIwSlFmVy1qT05iR3BSVm9nRVE5MnNVaXZhY09nSDY?oc=5",
+      "domain": "press.un.org",
+      "publisher": "UN Meetings Coverage and Press Releases",
+      "publisher_url": "https://press.un.org",
+      "language": "",
+      "seendate": "20261216T120000Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "The Persistent U.S. Position on Precautions for Civilians in Armed Conflict",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTTRRWXJqaS16dlRULXhNZnVtajJxWjhGeWJwYVhKaGUtN0tidlZSdTJ6czFHakVqVE5maTBPYURUZldfWTAxSjFzd0c5Q2Y4X2xkdDRUUkRwOFpLX0ZZRURSYzlUWVBPRTdaU3pITzF5cmlNZWxVT241NDg1LVVEeDlLUXR1NkpMRU5oT0dKTjI1dmtvVGVHekRMLUQ?oc=5",
+      "domain": "www.justsecurity.org",
+      "publisher": "Just Security",
+      "publisher_url": "https://www.justsecurity.org",
+      "language": "",
+      "seendate": "20261216T150751Z",
+      "source": "GoogleNews"
+    },
+    {
+      "title": "Why Civilians in Conflict Need Veto Restraint More Than Ever",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWW1LYmo2M1MwczdhNzdtOUZjejBpVlBzUFkyb3Q2WDFWLVhCUDBuVmNJR2YyODJtdXFyajBRSGI2MmhpN3VOd0VycFdpZE1SdXRmWmQzSFVMZVZfanJUMGdQSkFremJTUlBZWDREeHQ1WENwVlh3MTRQcHB3UjVIREJZYmxGSzI0b1Y5eXRfYWNuQy1XLUhod1hydXhHak9kREE?oc=5",
+      "domain": "www.globalr2p.org",
+      "publisher": "Global Centre for the Responsibility to Protect",
+      "publisher_url": "https://www.globalr2p.org",
+      "language": "",
+      "seendate": "20261215T080000Z",
       "source": "GoogleNews"
     },
     {
@@ -582,13 +652,13 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Security Council LIVE: ‘Libya must not become an arena for external conflict’",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxYlJOZzZsNUFBT09aSlRWQ0tGd0I0RzZWUjhnVE44QVg2ZVZIYkduR0FmMHNrZFI2ZzIxcHNCZjZxM2F4ekxEa3NoYWpMVHhYbS1jSWZHZw?oc=5",
-      "domain": "news.un.org",
-      "publisher": "UN News",
-      "publisher_url": "https://news.un.org",
+      "title": "Modi accused of ‘clear conflict of interest’ over diaspora rally funding",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNDMtLUc0N1pkeEQxdFhYOFVxN0FveEpjSkhlU1NMcUFqSnBvN1hMWGZUN2labFAxQ1oyRkRKNGMzRm5OVjBFMGpDNnNDZDJhcDlWOE8zeVZ6RWl6azhZbng2ZkE4TnduYzZkRUtNbjFaXzZrZ0hITmF2YnhydmktOHZCVW9McktvYnZ0SGt4eU5sN1pYTWZiTG9LMi1YLVJ4Q2M4VTJLdXNvOU5sS0Jr0gG0AUFVX3lxTE9mZS1ENFpGbTVyN01HQzBXNE5mY0pQM3NsSkpuSHhVZzBrNExRZC1fQ1hpVWoyUkFWXzhoSzd1ckx1emNRM2xpODV0Umt3bVhoZG9xWmhJSG1uelRQSUE0WDBjU1FkVmVnWGh6aVFvT0xHSXRuUHl0Wk5oQ1NDS2tiLURrTmpYOU1MUTl2RjdxMWJoYVpjTkNEYU44dXJJZURZVUJKTVlHamhlY0liYXdKb1F5bA?oc=5",
+      "domain": "www.aljazeera.com",
+      "publisher": "Al Jazeera",
+      "publisher_url": "https://www.aljazeera.com",
       "language": "",
-      "seendate": "20261215T161752Z",
+      "seendate": "20261216T125316Z",
       "source": "GoogleNews"
     },
     {
@@ -602,16 +672,6 @@
       "source": "GoogleNews"
     },
     {
-      "title": "Why Civilians in Conflict Need Veto Restraint More Than Ever",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBVR1VGcGlzaDFTMmptTXZTdmpMUGlNU05EUFRSOUNrMHdaenB2N3FpTUlvN2tJaS1JbnpkSzBzREpER1JxWUt4TERpRENPUzVIWDJFcHJTVTM0WVVWcUxmdlBJZGQ2WVVqamZXRDFHWl9nT3NzRjh6UWk2UmY?oc=5",
-      "domain": "theglobalobservatory.org",
-      "publisher": "IPI Global Observatory",
-      "publisher_url": "https://theglobalobservatory.org",
-      "language": "",
-      "seendate": "20261215T194105Z",
-      "source": "GoogleNews"
-    },
-    {
       "title": "The Armed Conflict Survey 2026 : Editor’s Introduction",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVJqcTd2RkZuMXdwTW1tcWlTWG9EcWFuZ3dscmJNRlpwVnZkVEt5TE54U3F5Ym9MUzdZeEJlUDJ5M0NFMGo3dkdMbG9HOGlEbGVkTUMzTnd1MWp3dVZLbDFCMXF6M05Xd1hyQURKSGRIbHdhbUdvX2R1dlpVNFFGQ0IzdzhoRzFZejB6NUxrckM2MHM0dVlEZG1KOUI1Yk94MFAyNmE2cWpPOURrZHc?oc=5",
       "domain": "www.iiss.org",
@@ -619,66 +679,6 @@
       "publisher_url": "https://www.iiss.org",
       "language": "",
       "seendate": "20261215T130658Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Could Sudan’s war spill into a wider conflict in the Horn of Africa?",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeWlzbnViMUdlVnMxN3BXWGk1a21tSTdIeDVscXJZcGVKZTRLaF8wYmE1MXhrbEk1Skp3UlVkRmFVY1dYSHF4VlZHYnNtNm5JVHRGLWRyWHJPNWNFb0VWbjlDdFhVRTlLa2lyejgtc0lFMTU4UlUzT3o3R04yejQ2d0l4dVdRUHJ2ZkhabHVYNXpyVHBUZ2dZMnU1WUZZX2Y5cExKM1JkNWFRMkxN0gGyAUFVX3lxTE5DVkp0c1Ntdi0wLTByNmZQc1pWVng3RUZYVkE1UXMxWk1QU2o5UFZ1ckxtbU9BZ0xDbkEyNHF5c29Tbk1NZHZGdDBidnQybGx6aUcteldqZVl6aDdsMk51RnNNTXlPUVRfeVNJeTdWSjJyazBuTkdreU5IelEwckZSRDc5RDBTTVRtSkRHQmpQMzNZQ0xIRHlidHJXY2F4UlkzYVViZXNqX3FJZ014SllBcUE?oc=5",
-      "domain": "www.aljazeera.com",
-      "publisher": "Al Jazeera",
-      "publisher_url": "https://www.aljazeera.com",
-      "language": "",
-      "seendate": "20261215T213222Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "States must work together to protect civil aviation as conflict zones multiply and shift",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNU43MU5FdmhWbm9QaEo1dXJVWU5xZ2kwVENFcVFxMWhvNnFCUUNuOV82S2puYnNuU3kyWm9Gamdja2d4eW5jaUQ4TmFRWmFYQU9SbGpBeXFrWi15N0tydXNkdlJvRVpqNTJmWUYwZWdHU3FZZmpXcWd1OFNmYUx3WkRwVmRSRTgxUU0yZmxCbkI3Zk9UbmVkUXlGUGJwTll6RjF4WGhyV1F2eUxlb2s0?oc=5",
-      "domain": "www.icao.int",
-      "publisher": "International Civil Aviation Organization",
-      "publisher_url": "https://www.icao.int",
-      "language": "",
-      "seendate": "20261215T154403Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Inside the BLF effort to bring women into the Baloch insurgency",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTzdnX0Nfd0lNZ2ZTbzg1Vk1DSFc4Wnh4NlZEbk5IWm45YVpPMGtXVTljcS1CbDZuSVVSUzI5MFdMQmRRRm15X0o4UmZyTF84emhYT1R4Nm53ZmZxREJDMGFkazVsb1hTcC13V0VWX3hjYTM3MTk5SUUtaUxMSl91Umxrdjl1S0RoMmd5ZFcxREFVbldydF8tXzd1U3Y0WndGOGRYb01qZw?oc=5",
-      "domain": "smallwarsjournal.com",
-      "publisher": "Small Wars Journal",
-      "publisher_url": "https://smallwarsjournal.com",
-      "language": "",
-      "seendate": "20261216T061814Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS2lLYUtnSFNhcmJad2dWVHNOX1VwcHViN1g5M1ZkWU8zQXR6SUZSQ05FVm8wY2hXQVpPY3FYYm0wYTctVG5QRDg2YnlGSmJoZWY3MF9tYkc0TEUwYTNQRzIxWXJhZGR1V2V1S0FTQ2RGWXNoVUwxNzYwenZuZnBrbUIxUHEyUk1IdWd3TDZOYUNQSUhFR1psV01VZFZWNGQ4ZjE2ZzlrOGxOTVpKcUJBalZFbEN6alpLRnVJ0gHAAUFVX3lxTE0yUlB3SkhIdUNDYmstYnByRmMwNDBjWFVrcW9nODdxeVhfVVlSd0t3VTlsU0tXVVFZNC1PQVI4cjk3bXJ0NmRES1F1QmlPa2swRjdzVnNsWFQ3U2xvc1kwQzRrbkUxbW8xTnVlb2JHYTZ4V0dGenotRzRPeVlZNkRhaXVSSXhWakQxVjVlRkszTU5ET0lhSHJfVGRUUl9oaFJyOW43RWdxckJBYVc5SEdNeXBnR0s1d05SbEs3eE0tSg?oc=5",
-      "domain": "news.mongabay.com",
-      "publisher": "Mongabay",
-      "publisher_url": "https://news.mongabay.com",
-      "language": "",
-      "seendate": "20261216T011145Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "Puppets, Proxies and Patriots: The Exploitation of Hacktivism in Inter-state Conflict",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcFZxTnNBWFBzdkIyYm41U3NOSGZJal9uUHVhcV9UWWJzdWNqT0hDYU5BbEljSTF2SjF2Mk5aX0NUMTFsMWhNVk84Nko1RkdNZnJtNjMtaEU4TEtqWFFQaURORmNJT1ZHSTJINDV0OVJRckJoM2xwLUh4M184UFNGbHlVbFlFM0V5SjFZQTNRNDBJRkJjOFB1bXh3SkJ0cmNMTlUyb0Z0VjljTEhYSlppOHNzZjJ2VlJHZElpa2NZNm9JLVltQjFr?oc=5",
-      "domain": "www.iiss.org",
-      "publisher": "The International Institute for Strategic Studies",
-      "publisher_url": "https://www.iiss.org",
-      "language": "",
-      "seendate": "20261215T112623Z",
-      "source": "GoogleNews"
-    },
-    {
-      "title": "As conflict spreads, groups are tapping into the conflict labor market to carry out violence",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RXbkpRMkVEaXI3dUtnWFY4elJTSzU0TmI3bHFVbTREZTZwMjVsdDczVVlvR0Y2NlJKQTJnR1RmejQyR3c4S0EtVERWa29jeDNKcDQ2QWZRMVdtZURaQXdtNnU4Tm9LZjNFN2dwekthTEdTeDhXRldTbW5rVk5mT3RfRWV6MkxxV1NUOGxGeENJeWxKcG8zU0RZWlRqcTh0dVFZeXljU2I?oc=5",
-      "domain": "acleddata.com",
-      "publisher": "ACLED",
-      "publisher_url": "https://acleddata.com",
-      "language": "",
-      "seendate": "20261214T071940Z",
       "source": "GoogleNews"
     }
   ],
